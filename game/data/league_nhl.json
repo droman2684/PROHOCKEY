@@ -1,0 +1,10277 @@
+{
+ "league": "NHL",
+ "teams": [
+  {
+   "id": "ana",
+   "city": "Anaheim",
+   "name": "Ducks",
+   "abbr": "ANA",
+   "colors": {
+    "home": [
+     252,
+     76,
+     2
+    ],
+    "trim": [
+     17,
+     17,
+     17
+    ],
+    "accent": [
+     17,
+     17,
+     17
+    ]
+   },
+   "players": [
+    {
+     "name": "Otto Kowal",
+     "pos": "C",
+     "ratings": {
+      "speed": 93,
+      "shot_power": 82,
+      "shot_accuracy": 66,
+      "passing": 71,
+      "puck_control": 80,
+      "checking": 91,
+      "defense": 75,
+      "endurance": 64
+     },
+     "number": 12
+    },
+    {
+     "name": "Ben Renfrew",
+     "pos": "LW",
+     "ratings": {
+      "speed": 79,
+      "shot_power": 78,
+      "shot_accuracy": 63,
+      "passing": 83,
+      "puck_control": 69,
+      "checking": 77,
+      "defense": 78,
+      "endurance": 73
+     },
+     "number": 84
+    },
+    {
+     "name": "Gus Orlov",
+     "pos": "RW",
+     "ratings": {
+      "speed": 81,
+      "shot_power": 88,
+      "shot_accuracy": 58,
+      "passing": 71,
+      "puck_control": 86,
+      "checking": 64,
+      "defense": 88,
+      "endurance": 81
+     },
+     "number": 63
+    },
+    {
+     "name": "Ben Gagnon",
+     "pos": "C",
+     "ratings": {
+      "speed": 62,
+      "shot_power": 80,
+      "shot_accuracy": 71,
+      "passing": 76,
+      "puck_control": 76,
+      "checking": 67,
+      "defense": 93,
+      "endurance": 40
+     },
+     "number": 24
+    },
+    {
+     "name": "Jake Westergard",
+     "pos": "LW",
+     "ratings": {
+      "speed": 74,
+      "shot_power": 57,
+      "shot_accuracy": 62,
+      "passing": 60,
+      "puck_control": 66,
+      "checking": 69,
+      "defense": 81,
+      "endurance": 66
+     },
+     "number": 69
+    },
+    {
+     "name": "Jake Kowal",
+     "pos": "RW",
+     "ratings": {
+      "speed": 85,
+      "shot_power": 59,
+      "shot_accuracy": 74,
+      "passing": 68,
+      "puck_control": 79,
+      "checking": 72,
+      "defense": 66,
+      "endurance": 70
+     },
+     "number": 2
+    },
+    {
+     "name": "Jake Quist",
+     "pos": "C",
+     "ratings": {
+      "speed": 59,
+      "shot_power": 63,
+      "shot_accuracy": 56,
+      "passing": 73,
+      "puck_control": 42,
+      "checking": 57,
+      "defense": 64,
+      "endurance": 72
+     },
+     "number": 49
+    },
+    {
+     "name": "Vic Falk",
+     "pos": "LW",
+     "ratings": {
+      "speed": 57,
+      "shot_power": 71,
+      "shot_accuracy": 63,
+      "passing": 54,
+      "puck_control": 60,
+      "checking": 65,
+      "defense": 69,
+      "endurance": 61
+     },
+     "number": 50
+    },
+    {
+     "name": "Rolf Nyquist",
+     "pos": "RW",
+     "ratings": {
+      "speed": 66,
+      "shot_power": 84,
+      "shot_accuracy": 89,
+      "passing": 76,
+      "puck_control": 77,
+      "checking": 63,
+      "defense": 56,
+      "endurance": 65
+     },
+     "number": 74
+    },
+    {
+     "name": "Ty Engstrom",
+     "pos": "C",
+     "ratings": {
+      "speed": 45,
+      "shot_power": 58,
+      "shot_accuracy": 67,
+      "passing": 51,
+      "puck_control": 59,
+      "checking": 74,
+      "defense": 83,
+      "endurance": 52
+     },
+     "number": 31
+    },
+    {
+     "name": "Hank Vasko",
+     "pos": "LW",
+     "ratings": {
+      "speed": 59,
+      "shot_power": 64,
+      "shot_accuracy": 48,
+      "passing": 46,
+      "puck_control": 50,
+      "checking": 55,
+      "defense": 57,
+      "endurance": 78
+     },
+     "number": 10
+    },
+    {
+     "name": "Alex Paquin",
+     "pos": "RW",
+     "ratings": {
+      "speed": 70,
+      "shot_power": 69,
+      "shot_accuracy": 72,
+      "passing": 53,
+      "puck_control": 66,
+      "checking": 73,
+      "defense": 53,
+      "endurance": 54
+     },
+     "number": 91
+    },
+    {
+     "name": "Rolf Delorme",
+     "pos": "LD",
+     "ratings": {
+      "speed": 70,
+      "shot_power": 64,
+      "shot_accuracy": 47,
+      "passing": 80,
+      "puck_control": 81,
+      "checking": 78,
+      "defense": 82,
+      "endurance": 53
+     },
+     "number": 53
+    },
+    {
+     "name": "Rolf Grummet",
+     "pos": "RD",
+     "ratings": {
+      "speed": 68,
+      "shot_power": 57,
+      "shot_accuracy": 58,
+      "passing": 70,
+      "puck_control": 67,
+      "checking": 97,
+      "defense": 76,
+      "endurance": 81
+     },
+     "number": 14
+    },
+    {
+     "name": "Sam Farrow",
+     "pos": "LD",
+     "ratings": {
+      "speed": 75,
+      "shot_power": 46,
+      "shot_accuracy": 79,
+      "passing": 62,
+      "puck_control": 46,
+      "checking": 85,
+      "defense": 63,
+      "endurance": 76
+     },
+     "number": 7
+    },
+    {
+     "name": "Nils Cloutier",
+     "pos": "RD",
+     "ratings": {
+      "speed": 70,
+      "shot_power": 58,
+      "shot_accuracy": 58,
+      "passing": 62,
+      "puck_control": 73,
+      "checking": 71,
+      "defense": 68,
+      "endurance": 60
+     },
+     "number": 17
+    },
+    {
+     "name": "Alex Engstrom",
+     "pos": "LD",
+     "ratings": {
+      "speed": 57,
+      "shot_power": 75,
+      "shot_accuracy": 50,
+      "passing": 66,
+      "puck_control": 40,
+      "checking": 72,
+      "defense": 73,
+      "endurance": 70
+     },
+     "number": 29
+    },
+    {
+     "name": "Ben Westergard",
+     "pos": "RD",
+     "ratings": {
+      "speed": 57,
+      "shot_power": 50,
+      "shot_accuracy": 68,
+      "passing": 68,
+      "puck_control": 60,
+      "checking": 77,
+      "defense": 81,
+      "endurance": 43
+     },
+     "number": 87
+    },
+    {
+     "name": "Reid Pellerin",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 89,
+      "positioning": 81,
+      "glove": 68,
+      "blocker": 73,
+      "rebound_control": 72,
+      "endurance": 71
+     },
+     "number": 1
+    },
+    {
+     "name": "Cal Kowal",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 71,
+      "positioning": 65,
+      "glove": 72,
+      "blocker": 63,
+      "rebound_control": 84,
+      "endurance": 68
+     },
+     "number": 33
+    }
+   ]
+  },
+  {
+   "id": "bos",
+   "city": "Boston",
+   "name": "Bruins",
+   "abbr": "BOS",
+   "colors": {
+    "home": [
+     20,
+     20,
+     20
+    ],
+    "trim": [
+     252,
+     181,
+     20
+    ],
+    "accent": [
+     20,
+     20,
+     20
+    ]
+   },
+   "players": [
+    {
+     "name": "Jake Brunell",
+     "pos": "C",
+     "ratings": {
+      "speed": 82,
+      "shot_power": 80,
+      "shot_accuracy": 77,
+      "passing": 78,
+      "puck_control": 68,
+      "checking": 83,
+      "defense": 62,
+      "endurance": 69
+     },
+     "number": 47
+    },
+    {
+     "name": "Owen Tolliver",
+     "pos": "LW",
+     "ratings": {
+      "speed": 60,
+      "shot_power": 66,
+      "shot_accuracy": 61,
+      "passing": 67,
+      "puck_control": 52,
+      "checking": 58,
+      "defense": 55,
+      "endurance": 74
+     },
+     "number": 20
+    },
+    {
+     "name": "Mats Gagnon",
+     "pos": "RW",
+     "ratings": {
+      "speed": 77,
+      "shot_power": 71,
+      "shot_accuracy": 69,
+      "passing": 65,
+      "puck_control": 69,
+      "checking": 62,
+      "defense": 57,
+      "endurance": 68
+     },
+     "number": 36
+    },
+    {
+     "name": "Vic Fenwick",
+     "pos": "C",
+     "ratings": {
+      "speed": 67,
+      "shot_power": 67,
+      "shot_accuracy": 63,
+      "passing": 79,
+      "puck_control": 61,
+      "checking": 73,
+      "defense": 56,
+      "endurance": 75
+     },
+     "number": 38
+    },
+    {
+     "name": "Ty Brunell",
+     "pos": "LW",
+     "ratings": {
+      "speed": 62,
+      "shot_power": 47,
+      "shot_accuracy": 66,
+      "passing": 56,
+      "puck_control": 61,
+      "checking": 61,
+      "defense": 82,
+      "endurance": 52
+     },
+     "number": 82
+    },
+    {
+     "name": "Cal Vasko",
+     "pos": "RW",
+     "ratings": {
+      "speed": 56,
+      "shot_power": 53,
+      "shot_accuracy": 64,
+      "passing": 61,
+      "puck_control": 64,
+      "checking": 48,
+      "defense": 70,
+      "endurance": 60
+     },
+     "number": 3
+    },
+    {
+     "name": "Hugo Dufresne",
+     "pos": "C",
+     "ratings": {
+      "speed": 69,
+      "shot_power": 83,
+      "shot_accuracy": 56,
+      "passing": 50,
+      "puck_control": 78,
+      "checking": 41,
+      "defense": 72,
+      "endurance": 76
+     },
+     "number": 18
+    },
+    {
+     "name": "Emil Lundqvar",
+     "pos": "LW",
+     "ratings": {
+      "speed": 54,
+      "shot_power": 62,
+      "shot_accuracy": 43,
+      "passing": 41,
+      "puck_control": 71,
+      "checking": 58,
+      "defense": 69,
+      "endurance": 49
+     },
+     "number": 11
+    },
+    {
+     "name": "Ivan Thibault",
+     "pos": "RW",
+     "ratings": {
+      "speed": 57,
+      "shot_power": 63,
+      "shot_accuracy": 70,
+      "passing": 64,
+      "puck_control": 61,
+      "checking": 63,
+      "defense": 61,
+      "endurance": 51
+     },
+     "number": 19
+    },
+    {
+     "name": "Sven Lindell",
+     "pos": "C",
+     "ratings": {
+      "speed": 45,
+      "shot_power": 49,
+      "shot_accuracy": 60,
+      "passing": 64,
+      "puck_control": 50,
+      "checking": 68,
+      "defense": 68,
+      "endurance": 41
+     },
+     "number": 93
+    },
+    {
+     "name": "Mats Brunell",
+     "pos": "LW",
+     "ratings": {
+      "speed": 58,
+      "shot_power": 60,
+      "shot_accuracy": 62,
+      "passing": 40,
+      "puck_control": 58,
+      "checking": 57,
+      "defense": 46,
+      "endurance": 78
+     },
+     "number": 90
+    },
+    {
+     "name": "Ty Thibault",
+     "pos": "RW",
+     "ratings": {
+      "speed": 56,
+      "shot_power": 44,
+      "shot_accuracy": 68,
+      "passing": 63,
+      "puck_control": 68,
+      "checking": 54,
+      "defense": 43,
+      "endurance": 55
+     },
+     "number": 29
+    },
+    {
+     "name": "Milo Paquin",
+     "pos": "LD",
+     "ratings": {
+      "speed": 62,
+      "shot_power": 65,
+      "shot_accuracy": 56,
+      "passing": 76,
+      "puck_control": 61,
+      "checking": 91,
+      "defense": 61,
+      "endurance": 61
+     },
+     "number": 21
+    },
+    {
+     "name": "Drew Paquin",
+     "pos": "RD",
+     "ratings": {
+      "speed": 66,
+      "shot_power": 68,
+      "shot_accuracy": 50,
+      "passing": 63,
+      "puck_control": 53,
+      "checking": 67,
+      "defense": 66,
+      "endurance": 60
+     },
+     "number": 64
+    },
+    {
+     "name": "Lars Norberg",
+     "pos": "LD",
+     "ratings": {
+      "speed": 70,
+      "shot_power": 52,
+      "shot_accuracy": 63,
+      "passing": 63,
+      "puck_control": 80,
+      "checking": 54,
+      "defense": 84,
+      "endurance": 59
+     },
+     "number": 81
+    },
+    {
+     "name": "Jon Holloway",
+     "pos": "RD",
+     "ratings": {
+      "speed": 65,
+      "shot_power": 70,
+      "shot_accuracy": 62,
+      "passing": 67,
+      "puck_control": 47,
+      "checking": 57,
+      "defense": 83,
+      "endurance": 43
+     },
+     "number": 76
+    },
+    {
+     "name": "Finn Brisbois",
+     "pos": "LD",
+     "ratings": {
+      "speed": 54,
+      "shot_power": 40,
+      "shot_accuracy": 42,
+      "passing": 65,
+      "puck_control": 54,
+      "checking": 62,
+      "defense": 55,
+      "endurance": 48
+     },
+     "number": 86
+    },
+    {
+     "name": "Nils Westergard",
+     "pos": "RD",
+     "ratings": {
+      "speed": 63,
+      "shot_power": 71,
+      "shot_accuracy": 49,
+      "passing": 73,
+      "puck_control": 61,
+      "checking": 58,
+      "defense": 65,
+      "endurance": 75
+     },
+     "number": 14
+    },
+    {
+     "name": "Vic Ulven",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 87,
+      "positioning": 76,
+      "glove": 67,
+      "blocker": 79,
+      "rebound_control": 73,
+      "endurance": 77
+     },
+     "number": 31
+    },
+    {
+     "name": "Jon Strand",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 55,
+      "positioning": 57,
+      "glove": 66,
+      "blocker": 53,
+      "rebound_control": 54,
+      "endurance": 71
+     },
+     "number": 40
+    }
+   ]
+  },
+  {
+   "id": "buf",
+   "city": "Buffalo",
+   "name": "Sabres",
+   "abbr": "BUF",
+   "colors": {
+    "home": [
+     0,
+     48,
+     135
+    ],
+    "trim": [
+     252,
+     181,
+     20
+    ],
+    "accent": [
+     0,
+     48,
+     135
+    ]
+   },
+   "players": [
+    {
+     "name": "Owen Vandal",
+     "pos": "C",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 73,
+      "shot_accuracy": 83,
+      "passing": 55,
+      "puck_control": 82,
+      "checking": 73,
+      "defense": 76,
+      "endurance": 75
+     },
+     "number": 18
+    },
+    {
+     "name": "Gabe Paquin",
+     "pos": "LW",
+     "ratings": {
+      "speed": 75,
+      "shot_power": 91,
+      "shot_accuracy": 83,
+      "passing": 79,
+      "puck_control": 75,
+      "checking": 72,
+      "defense": 60,
+      "endurance": 70
+     },
+     "number": 57
+    },
+    {
+     "name": "Alex Norberg",
+     "pos": "RW",
+     "ratings": {
+      "speed": 84,
+      "shot_power": 71,
+      "shot_accuracy": 97,
+      "passing": 61,
+      "puck_control": 62,
+      "checking": 63,
+      "defense": 64,
+      "endurance": 81
+     },
+     "number": 25
+    },
+    {
+     "name": "Abe Haldane",
+     "pos": "C",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 70,
+      "shot_accuracy": 55,
+      "passing": 48,
+      "puck_control": 73,
+      "checking": 70,
+      "defense": 75,
+      "endurance": 72
+     },
+     "number": 97
+    },
+    {
+     "name": "Wes Iverson",
+     "pos": "LW",
+     "ratings": {
+      "speed": 56,
+      "shot_power": 58,
+      "shot_accuracy": 72,
+      "passing": 60,
+      "puck_control": 68,
+      "checking": 66,
+      "defense": 77,
+      "endurance": 67
+     },
+     "number": 41
+    },
+    {
+     "name": "Hank Tolliver",
+     "pos": "RW",
+     "ratings": {
+      "speed": 72,
+      "shot_power": 80,
+      "shot_accuracy": 74,
+      "passing": 64,
+      "puck_control": 74,
+      "checking": 58,
+      "defense": 81,
+      "endurance": 46
+     },
+     "number": 32
+    },
+    {
+     "name": "Zach Holloway",
+     "pos": "C",
+     "ratings": {
+      "speed": 77,
+      "shot_power": 69,
+      "shot_accuracy": 75,
+      "passing": 49,
+      "puck_control": 70,
+      "checking": 42,
+      "defense": 60,
+      "endurance": 59
+     },
+     "number": 65
+    },
+    {
+     "name": "Hank Gagnon",
+     "pos": "LW",
+     "ratings": {
+      "speed": 68,
+      "shot_power": 43,
+      "shot_accuracy": 63,
+      "passing": 67,
+      "puck_control": 64,
+      "checking": 40,
+      "defense": 87,
+      "endurance": 60
+     },
+     "number": 89
+    },
+    {
+     "name": "Cal Grummet",
+     "pos": "RW",
+     "ratings": {
+      "speed": 72,
+      "shot_power": 67,
+      "shot_accuracy": 69,
+      "passing": 58,
+      "puck_control": 68,
+      "checking": 60,
+      "defense": 54,
+      "endurance": 58
+     },
+     "number": 91
+    },
+    {
+     "name": "Cal Quist",
+     "pos": "C",
+     "ratings": {
+      "speed": 58,
+      "shot_power": 44,
+      "shot_accuracy": 52,
+      "passing": 47,
+      "puck_control": 58,
+      "checking": 55,
+      "defense": 68,
+      "endurance": 59
+     },
+     "number": 45
+    },
+    {
+     "name": "Finn Zeller",
+     "pos": "LW",
+     "ratings": {
+      "speed": 59,
+      "shot_power": 54,
+      "shot_accuracy": 44,
+      "passing": 43,
+      "puck_control": 73,
+      "checking": 59,
+      "defense": 45,
+      "endurance": 59
+     },
+     "number": 61
+    },
+    {
+     "name": "Otto Falk",
+     "pos": "RW",
+     "ratings": {
+      "speed": 50,
+      "shot_power": 72,
+      "shot_accuracy": 68,
+      "passing": 54,
+      "puck_control": 53,
+      "checking": 56,
+      "defense": 64,
+      "endurance": 65
+     },
+     "number": 81
+    },
+    {
+     "name": "Vic Jarvi",
+     "pos": "LD",
+     "ratings": {
+      "speed": 67,
+      "shot_power": 74,
+      "shot_accuracy": 62,
+      "passing": 68,
+      "puck_control": 66,
+      "checking": 81,
+      "defense": 86,
+      "endurance": 71
+     },
+     "number": 11
+    },
+    {
+     "name": "Owen Hedberg",
+     "pos": "RD",
+     "ratings": {
+      "speed": 72,
+      "shot_power": 83,
+      "shot_accuracy": 61,
+      "passing": 60,
+      "puck_control": 79,
+      "checking": 79,
+      "defense": 79,
+      "endurance": 63
+     },
+     "number": 47
+    },
+    {
+     "name": "Nick Cloutier",
+     "pos": "LD",
+     "ratings": {
+      "speed": 54,
+      "shot_power": 63,
+      "shot_accuracy": 70,
+      "passing": 73,
+      "puck_control": 63,
+      "checking": 83,
+      "defense": 78,
+      "endurance": 54
+     },
+     "number": 86
+    },
+    {
+     "name": "Paul Grummet",
+     "pos": "RD",
+     "ratings": {
+      "speed": 66,
+      "shot_power": 76,
+      "shot_accuracy": 60,
+      "passing": 57,
+      "puck_control": 62,
+      "checking": 72,
+      "defense": 81,
+      "endurance": 68
+     },
+     "number": 62
+    },
+    {
+     "name": "Nick Delorme",
+     "pos": "LD",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 67,
+      "shot_accuracy": 60,
+      "passing": 72,
+      "puck_control": 65,
+      "checking": 56,
+      "defense": 61,
+      "endurance": 59
+     },
+     "number": 46
+    },
+    {
+     "name": "Otto Corrigan",
+     "pos": "RD",
+     "ratings": {
+      "speed": 57,
+      "shot_power": 80,
+      "shot_accuracy": 49,
+      "passing": 51,
+      "puck_control": 79,
+      "checking": 55,
+      "defense": 74,
+      "endurance": 72
+     },
+     "number": 23
+    },
+    {
+     "name": "Jake Fenwick",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 88,
+      "positioning": 82,
+      "glove": 65,
+      "blocker": 74,
+      "rebound_control": 71,
+      "endurance": 72
+     },
+     "number": 35
+    },
+    {
+     "name": "Reid Lundqvar",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 66,
+      "positioning": 69,
+      "glove": 50,
+      "blocker": 57,
+      "rebound_control": 55,
+      "endurance": 73
+     },
+     "number": 33
+    }
+   ]
+  },
+  {
+   "id": "cgy",
+   "city": "Calgary",
+   "name": "Flames",
+   "abbr": "CGY",
+   "colors": {
+    "home": [
+     200,
+     16,
+     46
+    ],
+    "trim": [
+     241,
+     190,
+     72
+    ],
+    "accent": [
+     20,
+     20,
+     20
+    ]
+   },
+   "players": [
+    {
+     "name": "Ben Jansky",
+     "pos": "C",
+     "ratings": {
+      "speed": 80,
+      "shot_power": 76,
+      "shot_accuracy": 99,
+      "passing": 90,
+      "puck_control": 83,
+      "checking": 57,
+      "defense": 79,
+      "endurance": 61
+     },
+     "number": 91
+    },
+    {
+     "name": "Cal Strand",
+     "pos": "LW",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 74,
+      "shot_accuracy": 58,
+      "passing": 67,
+      "puck_control": 90,
+      "checking": 76,
+      "defense": 59,
+      "endurance": 55
+     },
+     "number": 32
+    },
+    {
+     "name": "Rolf Renfrew",
+     "pos": "RW",
+     "ratings": {
+      "speed": 76,
+      "shot_power": 77,
+      "shot_accuracy": 71,
+      "passing": 81,
+      "puck_control": 79,
+      "checking": 71,
+      "defense": 81,
+      "endurance": 77
+     },
+     "number": 65
+    },
+    {
+     "name": "Kurt Hedberg",
+     "pos": "C",
+     "ratings": {
+      "speed": 70,
+      "shot_power": 56,
+      "shot_accuracy": 76,
+      "passing": 79,
+      "puck_control": 68,
+      "checking": 64,
+      "defense": 65,
+      "endurance": 68
+     },
+     "number": 87
+    },
+    {
+     "name": "Reid Falk",
+     "pos": "LW",
+     "ratings": {
+      "speed": 63,
+      "shot_power": 69,
+      "shot_accuracy": 87,
+      "passing": 67,
+      "puck_control": 82,
+      "checking": 67,
+      "defense": 72,
+      "endurance": 56
+     },
+     "number": 75
+    },
+    {
+     "name": "Quinn Renfrew",
+     "pos": "RW",
+     "ratings": {
+      "speed": 71,
+      "shot_power": 63,
+      "shot_accuracy": 93,
+      "passing": 46,
+      "puck_control": 81,
+      "checking": 40,
+      "defense": 70,
+      "endurance": 61
+     },
+     "number": 36
+    },
+    {
+     "name": "Mats Corrigan",
+     "pos": "C",
+     "ratings": {
+      "speed": 83,
+      "shot_power": 81,
+      "shot_accuracy": 67,
+      "passing": 87,
+      "puck_control": 73,
+      "checking": 51,
+      "defense": 50,
+      "endurance": 61
+     },
+     "number": 19
+    },
+    {
+     "name": "Zach Oakley",
+     "pos": "LW",
+     "ratings": {
+      "speed": 53,
+      "shot_power": 61,
+      "shot_accuracy": 80,
+      "passing": 77,
+      "puck_control": 58,
+      "checking": 71,
+      "defense": 78,
+      "endurance": 61
+     },
+     "number": 42
+    },
+    {
+     "name": "Kyle Paquin",
+     "pos": "RW",
+     "ratings": {
+      "speed": 53,
+      "shot_power": 83,
+      "shot_accuracy": 54,
+      "passing": 56,
+      "puck_control": 65,
+      "checking": 65,
+      "defense": 62,
+      "endurance": 60
+     },
+     "number": 92
+    },
+    {
+     "name": "Milo Rasko",
+     "pos": "C",
+     "ratings": {
+      "speed": 50,
+      "shot_power": 50,
+      "shot_accuracy": 53,
+      "passing": 70,
+      "puck_control": 50,
+      "checking": 61,
+      "defense": 67,
+      "endurance": 57
+     },
+     "number": 3
+    },
+    {
+     "name": "Theo Fenwick",
+     "pos": "LW",
+     "ratings": {
+      "speed": 49,
+      "shot_power": 54,
+      "shot_accuracy": 71,
+      "passing": 52,
+      "puck_control": 70,
+      "checking": 60,
+      "defense": 45,
+      "endurance": 41
+     },
+     "number": 44
+    },
+    {
+     "name": "Gabe Norberg",
+     "pos": "RW",
+     "ratings": {
+      "speed": 61,
+      "shot_power": 68,
+      "shot_accuracy": 63,
+      "passing": 71,
+      "puck_control": 74,
+      "checking": 77,
+      "defense": 56,
+      "endurance": 51
+     },
+     "number": 16
+    },
+    {
+     "name": "Otto Quist",
+     "pos": "LD",
+     "ratings": {
+      "speed": 74,
+      "shot_power": 92,
+      "shot_accuracy": 78,
+      "passing": 65,
+      "puck_control": 72,
+      "checking": 59,
+      "defense": 97,
+      "endurance": 65
+     },
+     "number": 86
+    },
+    {
+     "name": "Gus Vasko",
+     "pos": "RD",
+     "ratings": {
+      "speed": 62,
+      "shot_power": 81,
+      "shot_accuracy": 67,
+      "passing": 95,
+      "puck_control": 84,
+      "checking": 83,
+      "defense": 82,
+      "endurance": 64
+     },
+     "number": 11
+    },
+    {
+     "name": "Milo Yarrow",
+     "pos": "LD",
+     "ratings": {
+      "speed": 54,
+      "shot_power": 68,
+      "shot_accuracy": 53,
+      "passing": 67,
+      "puck_control": 60,
+      "checking": 84,
+      "defense": 74,
+      "endurance": 69
+     },
+     "number": 82
+    },
+    {
+     "name": "Bo Pellerin",
+     "pos": "RD",
+     "ratings": {
+      "speed": 61,
+      "shot_power": 50,
+      "shot_accuracy": 68,
+      "passing": 71,
+      "puck_control": 70,
+      "checking": 72,
+      "defense": 82,
+      "endurance": 68
+     },
+     "number": 89
+    },
+    {
+     "name": "Abe Engstrom",
+     "pos": "LD",
+     "ratings": {
+      "speed": 56,
+      "shot_power": 77,
+      "shot_accuracy": 57,
+      "passing": 51,
+      "puck_control": 67,
+      "checking": 51,
+      "defense": 54,
+      "endurance": 59
+     },
+     "number": 27
+    },
+    {
+     "name": "Nick Renfrew",
+     "pos": "RD",
+     "ratings": {
+      "speed": 71,
+      "shot_power": 44,
+      "shot_accuracy": 71,
+      "passing": 54,
+      "puck_control": 71,
+      "checking": 66,
+      "defense": 56,
+      "endurance": 58
+     },
+     "number": 28
+    },
+    {
+     "name": "Sven Dufresne",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 75,
+      "positioning": 85,
+      "glove": 69,
+      "blocker": 80,
+      "rebound_control": 75,
+      "endurance": 84
+     },
+     "number": 30
+    },
+    {
+     "name": "Kyle Orlov",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 77,
+      "positioning": 62,
+      "glove": 65,
+      "blocker": 73,
+      "rebound_control": 78,
+      "endurance": 69
+     },
+     "number": 34
+    }
+   ]
+  },
+  {
+   "id": "car",
+   "city": "Carolina",
+   "name": "Hurricanes",
+   "abbr": "CAR",
+   "colors": {
+    "home": [
+     206,
+     17,
+     38
+    ],
+    "trim": [
+     20,
+     20,
+     20
+    ],
+    "accent": [
+     20,
+     20,
+     20
+    ]
+   },
+   "players": [
+    {
+     "name": "Quinn Lundqvar",
+     "pos": "C",
+     "ratings": {
+      "speed": 42,
+      "shot_power": 56,
+      "shot_accuracy": 76,
+      "passing": 62,
+      "puck_control": 90,
+      "checking": 63,
+      "defense": 77,
+      "endurance": 76
+     },
+     "number": 6
+    },
+    {
+     "name": "Alex Lindell",
+     "pos": "LW",
+     "ratings": {
+      "speed": 50,
+      "shot_power": 75,
+      "shot_accuracy": 71,
+      "passing": 63,
+      "puck_control": 79,
+      "checking": 67,
+      "defense": 70,
+      "endurance": 58
+     },
+     "number": 42
+    },
+    {
+     "name": "Ty Gagnon",
+     "pos": "RW",
+     "ratings": {
+      "speed": 72,
+      "shot_power": 86,
+      "shot_accuracy": 71,
+      "passing": 88,
+      "puck_control": 67,
+      "checking": 67,
+      "defense": 67,
+      "endurance": 63
+     },
+     "number": 86
+    },
+    {
+     "name": "Gabe Delorme",
+     "pos": "C",
+     "ratings": {
+      "speed": 54,
+      "shot_power": 55,
+      "shot_accuracy": 62,
+      "passing": 58,
+      "puck_control": 67,
+      "checking": 75,
+      "defense": 52,
+      "endurance": 61
+     },
+     "number": 72
+    },
+    {
+     "name": "Zach Kessling",
+     "pos": "LW",
+     "ratings": {
+      "speed": 54,
+      "shot_power": 66,
+      "shot_accuracy": 73,
+      "passing": 41,
+      "puck_control": 54,
+      "checking": 57,
+      "defense": 58,
+      "endurance": 75
+     },
+     "number": 98
+    },
+    {
+     "name": "Theo Ahlberg",
+     "pos": "RW",
+     "ratings": {
+      "speed": 53,
+      "shot_power": 67,
+      "shot_accuracy": 63,
+      "passing": 59,
+      "puck_control": 50,
+      "checking": 77,
+      "defense": 63,
+      "endurance": 63
+     },
+     "number": 58
+    },
+    {
+     "name": "Owen Paquin",
+     "pos": "C",
+     "ratings": {
+      "speed": 49,
+      "shot_power": 66,
+      "shot_accuracy": 53,
+      "passing": 68,
+      "puck_control": 64,
+      "checking": 49,
+      "defense": 51,
+      "endurance": 66
+     },
+     "number": 69
+    },
+    {
+     "name": "Pete Westergard",
+     "pos": "LW",
+     "ratings": {
+      "speed": 41,
+      "shot_power": 41,
+      "shot_accuracy": 61,
+      "passing": 50,
+      "puck_control": 51,
+      "checking": 56,
+      "defense": 49,
+      "endurance": 86
+     },
+     "number": 64
+    },
+    {
+     "name": "Milo Kessling",
+     "pos": "RW",
+     "ratings": {
+      "speed": 54,
+      "shot_power": 47,
+      "shot_accuracy": 53,
+      "passing": 57,
+      "puck_control": 64,
+      "checking": 53,
+      "defense": 63,
+      "endurance": 56
+     },
+     "number": 48
+    },
+    {
+     "name": "Hugo Ekholt",
+     "pos": "C",
+     "ratings": {
+      "speed": 41,
+      "shot_power": 47,
+      "shot_accuracy": 40,
+      "passing": 64,
+      "puck_control": 58,
+      "checking": 72,
+      "defense": 52,
+      "endurance": 45
+     },
+     "number": 61
+    },
+    {
+     "name": "Nick Nyquist",
+     "pos": "LW",
+     "ratings": {
+      "speed": 49,
+      "shot_power": 54,
+      "shot_accuracy": 49,
+      "passing": 63,
+      "puck_control": 55,
+      "checking": 42,
+      "defense": 40,
+      "endurance": 57
+     },
+     "number": 82
+    },
+    {
+     "name": "Kurt Orlov",
+     "pos": "RW",
+     "ratings": {
+      "speed": 63,
+      "shot_power": 54,
+      "shot_accuracy": 67,
+      "passing": 48,
+      "puck_control": 75,
+      "checking": 53,
+      "defense": 64,
+      "endurance": 44
+     },
+     "number": 55
+    },
+    {
+     "name": "Eli Corrigan",
+     "pos": "LD",
+     "ratings": {
+      "speed": 48,
+      "shot_power": 75,
+      "shot_accuracy": 51,
+      "passing": 66,
+      "puck_control": 61,
+      "checking": 66,
+      "defense": 80,
+      "endurance": 68
+     },
+     "number": 44
+    },
+    {
+     "name": "Sam Rasko",
+     "pos": "RD",
+     "ratings": {
+      "speed": 76,
+      "shot_power": 81,
+      "shot_accuracy": 59,
+      "passing": 64,
+      "puck_control": 43,
+      "checking": 87,
+      "defense": 94,
+      "endurance": 68
+     },
+     "number": 43
+    },
+    {
+     "name": "Cal Marchand",
+     "pos": "LD",
+     "ratings": {
+      "speed": 66,
+      "shot_power": 58,
+      "shot_accuracy": 59,
+      "passing": 70,
+      "puck_control": 69,
+      "checking": 53,
+      "defense": 68,
+      "endurance": 64
+     },
+     "number": 53
+    },
+    {
+     "name": "Dane Orlov",
+     "pos": "RD",
+     "ratings": {
+      "speed": 46,
+      "shot_power": 51,
+      "shot_accuracy": 48,
+      "passing": 43,
+      "puck_control": 70,
+      "checking": 84,
+      "defense": 69,
+      "endurance": 55
+     },
+     "number": 54
+    },
+    {
+     "name": "Bo Norberg",
+     "pos": "LD",
+     "ratings": {
+      "speed": 49,
+      "shot_power": 47,
+      "shot_accuracy": 40,
+      "passing": 47,
+      "puck_control": 80,
+      "checking": 47,
+      "defense": 63,
+      "endurance": 51
+     },
+     "number": 83
+    },
+    {
+     "name": "Wes Orlov",
+     "pos": "RD",
+     "ratings": {
+      "speed": 40,
+      "shot_power": 57,
+      "shot_accuracy": 61,
+      "passing": 64,
+      "puck_control": 66,
+      "checking": 57,
+      "defense": 72,
+      "endurance": 67
+     },
+     "number": 3
+    },
+    {
+     "name": "Kurt Marchand",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 64,
+      "positioning": 80,
+      "glove": 75,
+      "blocker": 71,
+      "rebound_control": 62,
+      "endurance": 70
+     },
+     "number": 35
+    },
+    {
+     "name": "Quinn Pellerin",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 67,
+      "positioning": 51,
+      "glove": 60,
+      "blocker": 68,
+      "rebound_control": 59,
+      "endurance": 40
+     },
+     "number": 34
+    }
+   ]
+  },
+  {
+   "id": "chi",
+   "city": "Chicago",
+   "name": "Blackhawks",
+   "abbr": "CHI",
+   "colors": {
+    "home": [
+     207,
+     10,
+     44
+    ],
+    "trim": [
+     20,
+     20,
+     20
+    ],
+    "accent": [
+     20,
+     20,
+     20
+    ]
+   },
+   "players": [
+    {
+     "name": "Drew Brisbois",
+     "pos": "C",
+     "ratings": {
+      "speed": 72,
+      "shot_power": 69,
+      "shot_accuracy": 77,
+      "passing": 73,
+      "puck_control": 79,
+      "checking": 73,
+      "defense": 72,
+      "endurance": 66
+     },
+     "number": 25
+    },
+    {
+     "name": "Hugo Kowal",
+     "pos": "LW",
+     "ratings": {
+      "speed": 52,
+      "shot_power": 63,
+      "shot_accuracy": 70,
+      "passing": 61,
+      "puck_control": 69,
+      "checking": 82,
+      "defense": 75,
+      "endurance": 45
+     },
+     "number": 96
+    },
+    {
+     "name": "Milo Jarvi",
+     "pos": "RW",
+     "ratings": {
+      "speed": 67,
+      "shot_power": 70,
+      "shot_accuracy": 62,
+      "passing": 65,
+      "puck_control": 73,
+      "checking": 67,
+      "defense": 70,
+      "endurance": 80
+     },
+     "number": 39
+    },
+    {
+     "name": "Kurt Corrigan",
+     "pos": "C",
+     "ratings": {
+      "speed": 76,
+      "shot_power": 59,
+      "shot_accuracy": 50,
+      "passing": 56,
+      "puck_control": 74,
+      "checking": 59,
+      "defense": 72,
+      "endurance": 62
+     },
+     "number": 12
+    },
+    {
+     "name": "Wes Rasko",
+     "pos": "LW",
+     "ratings": {
+      "speed": 66,
+      "shot_power": 57,
+      "shot_accuracy": 54,
+      "passing": 61,
+      "puck_control": 59,
+      "checking": 63,
+      "defense": 52,
+      "endurance": 54
+     },
+     "number": 24
+    },
+    {
+     "name": "Gus Cloutier",
+     "pos": "RW",
+     "ratings": {
+      "speed": 48,
+      "shot_power": 57,
+      "shot_accuracy": 89,
+      "passing": 59,
+      "puck_control": 49,
+      "checking": 55,
+      "defense": 63,
+      "endurance": 58
+     },
+     "number": 77
+    },
+    {
+     "name": "Ivan Ekholt",
+     "pos": "C",
+     "ratings": {
+      "speed": 60,
+      "shot_power": 60,
+      "shot_accuracy": 70,
+      "passing": 53,
+      "puck_control": 61,
+      "checking": 60,
+      "defense": 52,
+      "endurance": 40
+     },
+     "number": 40
+    },
+    {
+     "name": "Vic Renfrew",
+     "pos": "LW",
+     "ratings": {
+      "speed": 54,
+      "shot_power": 67,
+      "shot_accuracy": 59,
+      "passing": 67,
+      "puck_control": 61,
+      "checking": 49,
+      "defense": 43,
+      "endurance": 61
+     },
+     "number": 50
+    },
+    {
+     "name": "Jake Rasko",
+     "pos": "RW",
+     "ratings": {
+      "speed": 71,
+      "shot_power": 52,
+      "shot_accuracy": 60,
+      "passing": 50,
+      "puck_control": 61,
+      "checking": 40,
+      "defense": 61,
+      "endurance": 58
+     },
+     "number": 70
+    },
+    {
+     "name": "Bo Ekholt",
+     "pos": "C",
+     "ratings": {
+      "speed": 43,
+      "shot_power": 41,
+      "shot_accuracy": 54,
+      "passing": 57,
+      "puck_control": 41,
+      "checking": 70,
+      "defense": 46,
+      "endurance": 50
+     },
+     "number": 95
+    },
+    {
+     "name": "Lars Dunmore",
+     "pos": "LW",
+     "ratings": {
+      "speed": 56,
+      "shot_power": 54,
+      "shot_accuracy": 60,
+      "passing": 40,
+      "puck_control": 68,
+      "checking": 63,
+      "defense": 73,
+      "endurance": 64
+     },
+     "number": 38
+    },
+    {
+     "name": "Sven Falk",
+     "pos": "RW",
+     "ratings": {
+      "speed": 75,
+      "shot_power": 46,
+      "shot_accuracy": 65,
+      "passing": 61,
+      "puck_control": 42,
+      "checking": 40,
+      "defense": 60,
+      "endurance": 45
+     },
+     "number": 13
+    },
+    {
+     "name": "Vic Kessling",
+     "pos": "LD",
+     "ratings": {
+      "speed": 66,
+      "shot_power": 61,
+      "shot_accuracy": 63,
+      "passing": 77,
+      "puck_control": 62,
+      "checking": 77,
+      "defense": 63,
+      "endurance": 78
+     },
+     "number": 17
+    },
+    {
+     "name": "Gus Haldane",
+     "pos": "RD",
+     "ratings": {
+      "speed": 61,
+      "shot_power": 71,
+      "shot_accuracy": 65,
+      "passing": 56,
+      "puck_control": 70,
+      "checking": 81,
+      "defense": 58,
+      "endurance": 60
+     },
+     "number": 63
+    },
+    {
+     "name": "Eli Farrow",
+     "pos": "LD",
+     "ratings": {
+      "speed": 72,
+      "shot_power": 40,
+      "shot_accuracy": 46,
+      "passing": 62,
+      "puck_control": 53,
+      "checking": 65,
+      "defense": 59,
+      "endurance": 70
+     },
+     "number": 5
+    },
+    {
+     "name": "Kyle Kessling",
+     "pos": "RD",
+     "ratings": {
+      "speed": 65,
+      "shot_power": 61,
+      "shot_accuracy": 54,
+      "passing": 54,
+      "puck_control": 58,
+      "checking": 74,
+      "defense": 62,
+      "endurance": 59
+     },
+     "number": 86
+    },
+    {
+     "name": "Quinn Oakley",
+     "pos": "LD",
+     "ratings": {
+      "speed": 55,
+      "shot_power": 50,
+      "shot_accuracy": 49,
+      "passing": 64,
+      "puck_control": 58,
+      "checking": 55,
+      "defense": 55,
+      "endurance": 64
+     },
+     "number": 44
+    },
+    {
+     "name": "Finn Strand",
+     "pos": "RD",
+     "ratings": {
+      "speed": 44,
+      "shot_power": 60,
+      "shot_accuracy": 57,
+      "passing": 76,
+      "puck_control": 50,
+      "checking": 53,
+      "defense": 63,
+      "endurance": 58
+     },
+     "number": 78
+    },
+    {
+     "name": "Ben Grummet",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 77,
+      "positioning": 82,
+      "glove": 63,
+      "blocker": 54,
+      "rebound_control": 72,
+      "endurance": 63
+     },
+     "number": 1
+    },
+    {
+     "name": "Alex Jansky",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 65,
+      "positioning": 41,
+      "glove": 58,
+      "blocker": 71,
+      "rebound_control": 59,
+      "endurance": 63
+     },
+     "number": 33
+    }
+   ]
+  },
+  {
+   "id": "col",
+   "city": "Colorado",
+   "name": "Avalanche",
+   "abbr": "COL",
+   "colors": {
+    "home": [
+     111,
+     38,
+     61
+    ],
+    "trim": [
+     35,
+     97,
+     146
+    ],
+    "accent": [
+     111,
+     38,
+     61
+    ]
+   },
+   "players": [
+    {
+     "name": "Kurt Vandal",
+     "pos": "C",
+     "ratings": {
+      "speed": 66,
+      "shot_power": 63,
+      "shot_accuracy": 69,
+      "passing": 70,
+      "puck_control": 70,
+      "checking": 79,
+      "defense": 75,
+      "endurance": 87
+     },
+     "number": 6
+    },
+    {
+     "name": "Mats Brisbois",
+     "pos": "LW",
+     "ratings": {
+      "speed": 74,
+      "shot_power": 71,
+      "shot_accuracy": 71,
+      "passing": 78,
+      "puck_control": 64,
+      "checking": 61,
+      "defense": 70,
+      "endurance": 60
+     },
+     "number": 44
+    },
+    {
+     "name": "Eli Ahlberg",
+     "pos": "RW",
+     "ratings": {
+      "speed": 40,
+      "shot_power": 59,
+      "shot_accuracy": 66,
+      "passing": 80,
+      "puck_control": 74,
+      "checking": 75,
+      "defense": 79,
+      "endurance": 75
+     },
+     "number": 65
+    },
+    {
+     "name": "Emil Strand",
+     "pos": "C",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 58,
+      "shot_accuracy": 61,
+      "passing": 63,
+      "puck_control": 72,
+      "checking": 62,
+      "defense": 54,
+      "endurance": 59
+     },
+     "number": 93
+    },
+    {
+     "name": "Kurt Lindell",
+     "pos": "LW",
+     "ratings": {
+      "speed": 54,
+      "shot_power": 54,
+      "shot_accuracy": 64,
+      "passing": 52,
+      "puck_control": 72,
+      "checking": 57,
+      "defense": 74,
+      "endurance": 57
+     },
+     "number": 49
+    },
+    {
+     "name": "Theo Vandal",
+     "pos": "RW",
+     "ratings": {
+      "speed": 79,
+      "shot_power": 72,
+      "shot_accuracy": 83,
+      "passing": 62,
+      "puck_control": 79,
+      "checking": 78,
+      "defense": 52,
+      "endurance": 49
+     },
+     "number": 66
+    },
+    {
+     "name": "Eli Holloway",
+     "pos": "C",
+     "ratings": {
+      "speed": 41,
+      "shot_power": 42,
+      "shot_accuracy": 79,
+      "passing": 53,
+      "puck_control": 64,
+      "checking": 65,
+      "defense": 62,
+      "endurance": 58
+     },
+     "number": 92
+    },
+    {
+     "name": "Sven Lundqvar",
+     "pos": "LW",
+     "ratings": {
+      "speed": 54,
+      "shot_power": 60,
+      "shot_accuracy": 61,
+      "passing": 54,
+      "puck_control": 59,
+      "checking": 53,
+      "defense": 55,
+      "endurance": 44
+     },
+     "number": 37
+    },
+    {
+     "name": "Theo Grummet",
+     "pos": "RW",
+     "ratings": {
+      "speed": 58,
+      "shot_power": 84,
+      "shot_accuracy": 40,
+      "passing": 58,
+      "puck_control": 70,
+      "checking": 53,
+      "defense": 49,
+      "endurance": 57
+     },
+     "number": 53
+    },
+    {
+     "name": "Otto Fenwick",
+     "pos": "C",
+     "ratings": {
+      "speed": 47,
+      "shot_power": 41,
+      "shot_accuracy": 67,
+      "passing": 45,
+      "puck_control": 41,
+      "checking": 42,
+      "defense": 48,
+      "endurance": 72
+     },
+     "number": 43
+    },
+    {
+     "name": "Jon Brisbois",
+     "pos": "LW",
+     "ratings": {
+      "speed": 59,
+      "shot_power": 54,
+      "shot_accuracy": 57,
+      "passing": 45,
+      "puck_control": 52,
+      "checking": 40,
+      "defense": 42,
+      "endurance": 55
+     },
+     "number": 38
+    },
+    {
+     "name": "Pete Brunell",
+     "pos": "RW",
+     "ratings": {
+      "speed": 66,
+      "shot_power": 55,
+      "shot_accuracy": 67,
+      "passing": 59,
+      "puck_control": 51,
+      "checking": 58,
+      "defense": 52,
+      "endurance": 49
+     },
+     "number": 34
+    },
+    {
+     "name": "Ben Cloutier",
+     "pos": "LD",
+     "ratings": {
+      "speed": 81,
+      "shot_power": 61,
+      "shot_accuracy": 72,
+      "passing": 74,
+      "puck_control": 62,
+      "checking": 73,
+      "defense": 72,
+      "endurance": 58
+     },
+     "number": 64
+    },
+    {
+     "name": "Vic Iverson",
+     "pos": "RD",
+     "ratings": {
+      "speed": 70,
+      "shot_power": 74,
+      "shot_accuracy": 66,
+      "passing": 82,
+      "puck_control": 65,
+      "checking": 87,
+      "defense": 76,
+      "endurance": 78
+     },
+     "number": 68
+    },
+    {
+     "name": "Gabe Zeller",
+     "pos": "LD",
+     "ratings": {
+      "speed": 69,
+      "shot_power": 50,
+      "shot_accuracy": 49,
+      "passing": 75,
+      "puck_control": 40,
+      "checking": 55,
+      "defense": 55,
+      "endurance": 67
+     },
+     "number": 77
+    },
+    {
+     "name": "Vic Pellerin",
+     "pos": "RD",
+     "ratings": {
+      "speed": 77,
+      "shot_power": 67,
+      "shot_accuracy": 40,
+      "passing": 71,
+      "puck_control": 71,
+      "checking": 62,
+      "defense": 60,
+      "endurance": 84
+     },
+     "number": 52
+    },
+    {
+     "name": "Ben Iverson",
+     "pos": "LD",
+     "ratings": {
+      "speed": 57,
+      "shot_power": 58,
+      "shot_accuracy": 53,
+      "passing": 83,
+      "puck_control": 55,
+      "checking": 47,
+      "defense": 54,
+      "endurance": 65
+     },
+     "number": 74
+    },
+    {
+     "name": "Rolf Tolliver",
+     "pos": "RD",
+     "ratings": {
+      "speed": 61,
+      "shot_power": 56,
+      "shot_accuracy": 40,
+      "passing": 50,
+      "puck_control": 46,
+      "checking": 62,
+      "defense": 63,
+      "endurance": 76
+     },
+     "number": 5
+    },
+    {
+     "name": "Lars Ekholt",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 63,
+      "positioning": 59,
+      "glove": 68,
+      "blocker": 63,
+      "rebound_control": 88,
+      "endurance": 78
+     },
+     "number": 35
+    },
+    {
+     "name": "Jon Haldane",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 67,
+      "positioning": 47,
+      "glove": 58,
+      "blocker": 60,
+      "rebound_control": 54,
+      "endurance": 67
+     },
+     "number": 33
+    }
+   ]
+  },
+  {
+   "id": "cbj",
+   "city": "Columbus",
+   "name": "Blue Jackets",
+   "abbr": "CBJ",
+   "colors": {
+    "home": [
+     0,
+     38,
+     84
+    ],
+    "trim": [
+     206,
+     17,
+     38
+    ],
+    "accent": [
+     0,
+     38,
+     84
+    ]
+   },
+   "players": [
+    {
+     "name": "Finn Fenwick",
+     "pos": "C",
+     "ratings": {
+      "speed": 86,
+      "shot_power": 67,
+      "shot_accuracy": 80,
+      "passing": 82,
+      "puck_control": 82,
+      "checking": 77,
+      "defense": 78,
+      "endurance": 73
+     },
+     "number": 43
+    },
+    {
+     "name": "Drew Vandal",
+     "pos": "LW",
+     "ratings": {
+      "speed": 63,
+      "shot_power": 81,
+      "shot_accuracy": 62,
+      "passing": 91,
+      "puck_control": 69,
+      "checking": 70,
+      "defense": 95,
+      "endurance": 68
+     },
+     "number": 71
+    },
+    {
+     "name": "Jake Kessling",
+     "pos": "RW",
+     "ratings": {
+      "speed": 82,
+      "shot_power": 83,
+      "shot_accuracy": 90,
+      "passing": 67,
+      "puck_control": 74,
+      "checking": 91,
+      "defense": 77,
+      "endurance": 58
+     },
+     "number": 7
+    },
+    {
+     "name": "Reid Oakley",
+     "pos": "C",
+     "ratings": {
+      "speed": 67,
+      "shot_power": 79,
+      "shot_accuracy": 87,
+      "passing": 69,
+      "puck_control": 88,
+      "checking": 73,
+      "defense": 69,
+      "endurance": 75
+     },
+     "number": 54
+    },
+    {
+     "name": "Nick Rasko",
+     "pos": "LW",
+     "ratings": {
+      "speed": 71,
+      "shot_power": 83,
+      "shot_accuracy": 90,
+      "passing": 83,
+      "puck_control": 82,
+      "checking": 54,
+      "defense": 65,
+      "endurance": 64
+     },
+     "number": 37
+    },
+    {
+     "name": "Bo Brisbois",
+     "pos": "RW",
+     "ratings": {
+      "speed": 72,
+      "shot_power": 63,
+      "shot_accuracy": 86,
+      "passing": 59,
+      "puck_control": 76,
+      "checking": 63,
+      "defense": 74,
+      "endurance": 68
+     },
+     "number": 19
+    },
+    {
+     "name": "Pete Gillis",
+     "pos": "C",
+     "ratings": {
+      "speed": 51,
+      "shot_power": 77,
+      "shot_accuracy": 70,
+      "passing": 66,
+      "puck_control": 59,
+      "checking": 84,
+      "defense": 52,
+      "endurance": 69
+     },
+     "number": 87
+    },
+    {
+     "name": "Jake Dufresne",
+     "pos": "LW",
+     "ratings": {
+      "speed": 77,
+      "shot_power": 62,
+      "shot_accuracy": 60,
+      "passing": 47,
+      "puck_control": 85,
+      "checking": 62,
+      "defense": 80,
+      "endurance": 48
+     },
+     "number": 96
+    },
+    {
+     "name": "Jake Corrigan",
+     "pos": "RW",
+     "ratings": {
+      "speed": 60,
+      "shot_power": 65,
+      "shot_accuracy": 66,
+      "passing": 61,
+      "puck_control": 66,
+      "checking": 73,
+      "defense": 59,
+      "endurance": 72
+     },
+     "number": 60
+    },
+    {
+     "name": "Quinn Dufresne",
+     "pos": "C",
+     "ratings": {
+      "speed": 55,
+      "shot_power": 63,
+      "shot_accuracy": 72,
+      "passing": 70,
+      "puck_control": 63,
+      "checking": 62,
+      "defense": 50,
+      "endurance": 80
+     },
+     "number": 83
+    },
+    {
+     "name": "Wes Holloway",
+     "pos": "LW",
+     "ratings": {
+      "speed": 65,
+      "shot_power": 68,
+      "shot_accuracy": 73,
+      "passing": 66,
+      "puck_control": 66,
+      "checking": 69,
+      "defense": 63,
+      "endurance": 64
+     },
+     "number": 40
+    },
+    {
+     "name": "Lars Westergard",
+     "pos": "RW",
+     "ratings": {
+      "speed": 70,
+      "shot_power": 74,
+      "shot_accuracy": 87,
+      "passing": 61,
+      "puck_control": 73,
+      "checking": 68,
+      "defense": 40,
+      "endurance": 56
+     },
+     "number": 38
+    },
+    {
+     "name": "Gabe Haldane",
+     "pos": "LD",
+     "ratings": {
+      "speed": 72,
+      "shot_power": 68,
+      "shot_accuracy": 67,
+      "passing": 78,
+      "puck_control": 76,
+      "checking": 84,
+      "defense": 73,
+      "endurance": 98
+     },
+     "number": 82
+    },
+    {
+     "name": "Gus Norberg",
+     "pos": "RD",
+     "ratings": {
+      "speed": 99,
+      "shot_power": 70,
+      "shot_accuracy": 66,
+      "passing": 63,
+      "puck_control": 82,
+      "checking": 58,
+      "defense": 92,
+      "endurance": 66
+     },
+     "number": 59
+    },
+    {
+     "name": "Quinn Dunmore",
+     "pos": "LD",
+     "ratings": {
+      "speed": 62,
+      "shot_power": 74,
+      "shot_accuracy": 51,
+      "passing": 67,
+      "puck_control": 93,
+      "checking": 67,
+      "defense": 75,
+      "endurance": 65
+     },
+     "number": 84
+    },
+    {
+     "name": "Ben Falk",
+     "pos": "RD",
+     "ratings": {
+      "speed": 65,
+      "shot_power": 71,
+      "shot_accuracy": 65,
+      "passing": 66,
+      "puck_control": 68,
+      "checking": 80,
+      "defense": 92,
+      "endurance": 81
+     },
+     "number": 63
+    },
+    {
+     "name": "Gus Zeller",
+     "pos": "LD",
+     "ratings": {
+      "speed": 62,
+      "shot_power": 49,
+      "shot_accuracy": 68,
+      "passing": 76,
+      "puck_control": 67,
+      "checking": 77,
+      "defense": 59,
+      "endurance": 56
+     },
+     "number": 23
+    },
+    {
+     "name": "Cal Engstrom",
+     "pos": "RD",
+     "ratings": {
+      "speed": 58,
+      "shot_power": 77,
+      "shot_accuracy": 59,
+      "passing": 56,
+      "puck_control": 88,
+      "checking": 57,
+      "defense": 72,
+      "endurance": 81
+     },
+     "number": 80
+    },
+    {
+     "name": "Liam Brunell",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 67,
+      "positioning": 65,
+      "glove": 83,
+      "blocker": 81,
+      "rebound_control": 82,
+      "endurance": 75
+     },
+     "number": 30
+    },
+    {
+     "name": "Cal Westergard",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 65,
+      "positioning": 70,
+      "glove": 72,
+      "blocker": 55,
+      "rebound_control": 66,
+      "endurance": 83
+     },
+     "number": 34
+    }
+   ]
+  },
+  {
+   "id": "dal",
+   "city": "Dallas",
+   "name": "Stars",
+   "abbr": "DAL",
+   "colors": {
+    "home": [
+     0,
+     104,
+     71
+    ],
+    "trim": [
+     143,
+     143,
+     140
+    ],
+    "accent": [
+     20,
+     20,
+     20
+    ]
+   },
+   "players": [
+    {
+     "name": "Bo Brunell",
+     "pos": "C",
+     "ratings": {
+      "speed": 81,
+      "shot_power": 72,
+      "shot_accuracy": 76,
+      "passing": 81,
+      "puck_control": 89,
+      "checking": 64,
+      "defense": 55,
+      "endurance": 83
+     },
+     "number": 27
+    },
+    {
+     "name": "Kurt Tolliver",
+     "pos": "LW",
+     "ratings": {
+      "speed": 70,
+      "shot_power": 62,
+      "shot_accuracy": 74,
+      "passing": 79,
+      "puck_control": 83,
+      "checking": 70,
+      "defense": 86,
+      "endurance": 83
+     },
+     "number": 20
+    },
+    {
+     "name": "Nick Dunmore",
+     "pos": "RW",
+     "ratings": {
+      "speed": 84,
+      "shot_power": 74,
+      "shot_accuracy": 66,
+      "passing": 68,
+      "puck_control": 86,
+      "checking": 89,
+      "defense": 85,
+      "endurance": 86
+     },
+     "number": 92
+    },
+    {
+     "name": "Bo Jarvi",
+     "pos": "C",
+     "ratings": {
+      "speed": 71,
+      "shot_power": 69,
+      "shot_accuracy": 91,
+      "passing": 86,
+      "puck_control": 67,
+      "checking": 67,
+      "defense": 57,
+      "endurance": 81
+     },
+     "number": 55
+    },
+    {
+     "name": "Quinn Orlov",
+     "pos": "LW",
+     "ratings": {
+      "speed": 67,
+      "shot_power": 79,
+      "shot_accuracy": 61,
+      "passing": 71,
+      "puck_control": 92,
+      "checking": 82,
+      "defense": 71,
+      "endurance": 78
+     },
+     "number": 17
+    },
+    {
+     "name": "Reid Strand",
+     "pos": "RW",
+     "ratings": {
+      "speed": 81,
+      "shot_power": 45,
+      "shot_accuracy": 69,
+      "passing": 67,
+      "puck_control": 74,
+      "checking": 61,
+      "defense": 66,
+      "endurance": 77
+     },
+     "number": 97
+    },
+    {
+     "name": "Kyle Gagnon",
+     "pos": "C",
+     "ratings": {
+      "speed": 59,
+      "shot_power": 68,
+      "shot_accuracy": 88,
+      "passing": 57,
+      "puck_control": 83,
+      "checking": 71,
+      "defense": 69,
+      "endurance": 72
+     },
+     "number": 22
+    },
+    {
+     "name": "Cole Marchand",
+     "pos": "LW",
+     "ratings": {
+      "speed": 71,
+      "shot_power": 49,
+      "shot_accuracy": 76,
+      "passing": 71,
+      "puck_control": 66,
+      "checking": 80,
+      "defense": 53,
+      "endurance": 68
+     },
+     "number": 74
+    },
+    {
+     "name": "Finn Whitlock",
+     "pos": "RW",
+     "ratings": {
+      "speed": 62,
+      "shot_power": 66,
+      "shot_accuracy": 69,
+      "passing": 59,
+      "puck_control": 64,
+      "checking": 79,
+      "defense": 62,
+      "endurance": 44
+     },
+     "number": 93
+    },
+    {
+     "name": "Otto Yarrow",
+     "pos": "C",
+     "ratings": {
+      "speed": 63,
+      "shot_power": 65,
+      "shot_accuracy": 63,
+      "passing": 40,
+      "puck_control": 79,
+      "checking": 73,
+      "defense": 67,
+      "endurance": 58
+     },
+     "number": 42
+    },
+    {
+     "name": "Milo Caskey",
+     "pos": "LW",
+     "ratings": {
+      "speed": 58,
+      "shot_power": 64,
+      "shot_accuracy": 80,
+      "passing": 69,
+      "puck_control": 50,
+      "checking": 59,
+      "defense": 46,
+      "endurance": 51
+     },
+     "number": 94
+    },
+    {
+     "name": "Eli Caskey",
+     "pos": "RW",
+     "ratings": {
+      "speed": 54,
+      "shot_power": 51,
+      "shot_accuracy": 61,
+      "passing": 64,
+      "puck_control": 67,
+      "checking": 62,
+      "defense": 71,
+      "endurance": 84
+     },
+     "number": 25
+    },
+    {
+     "name": "Pete Norberg",
+     "pos": "LD",
+     "ratings": {
+      "speed": 72,
+      "shot_power": 70,
+      "shot_accuracy": 67,
+      "passing": 75,
+      "puck_control": 68,
+      "checking": 94,
+      "defense": 74,
+      "endurance": 65
+     },
+     "number": 9
+    },
+    {
+     "name": "Eli Zeller",
+     "pos": "RD",
+     "ratings": {
+      "speed": 70,
+      "shot_power": 79,
+      "shot_accuracy": 64,
+      "passing": 87,
+      "puck_control": 74,
+      "checking": 64,
+      "defense": 83,
+      "endurance": 90
+     },
+     "number": 64
+    },
+    {
+     "name": "Gabe Hedberg",
+     "pos": "LD",
+     "ratings": {
+      "speed": 62,
+      "shot_power": 57,
+      "shot_accuracy": 53,
+      "passing": 60,
+      "puck_control": 88,
+      "checking": 93,
+      "defense": 80,
+      "endurance": 55
+     },
+     "number": 21
+    },
+    {
+     "name": "Dane Yarrow",
+     "pos": "RD",
+     "ratings": {
+      "speed": 73,
+      "shot_power": 63,
+      "shot_accuracy": 79,
+      "passing": 57,
+      "puck_control": 59,
+      "checking": 96,
+      "defense": 85,
+      "endurance": 60
+     },
+     "number": 80
+    },
+    {
+     "name": "Lars Vandal",
+     "pos": "LD",
+     "ratings": {
+      "speed": 78,
+      "shot_power": 72,
+      "shot_accuracy": 40,
+      "passing": 53,
+      "puck_control": 59,
+      "checking": 41,
+      "defense": 40,
+      "endurance": 81
+     },
+     "number": 6
+    },
+    {
+     "name": "Otto Jansky",
+     "pos": "RD",
+     "ratings": {
+      "speed": 71,
+      "shot_power": 56,
+      "shot_accuracy": 55,
+      "passing": 54,
+      "puck_control": 62,
+      "checking": 78,
+      "defense": 83,
+      "endurance": 76
+     },
+     "number": 2
+    },
+    {
+     "name": "Lars Kowal",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 62,
+      "positioning": 79,
+      "glove": 67,
+      "blocker": 68,
+      "rebound_control": 88,
+      "endurance": 88
+     },
+     "number": 30
+    },
+    {
+     "name": "Emil Iverson",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 73,
+      "positioning": 78,
+      "glove": 76,
+      "blocker": 61,
+      "rebound_control": 73,
+      "endurance": 62
+     },
+     "number": 34
+    }
+   ]
+  },
+  {
+   "id": "det",
+   "city": "Detroit",
+   "name": "Red Wings",
+   "abbr": "DET",
+   "colors": {
+    "home": [
+     206,
+     17,
+     38
+    ],
+    "trim": [
+     250,
+     250,
+     250
+    ],
+    "accent": [
+     206,
+     17,
+     38
+    ]
+   },
+   "players": [
+    {
+     "name": "Wes Vasko",
+     "pos": "C",
+     "ratings": {
+      "speed": 52,
+      "shot_power": 72,
+      "shot_accuracy": 59,
+      "passing": 78,
+      "puck_control": 74,
+      "checking": 83,
+      "defense": 70,
+      "endurance": 74
+     },
+     "number": 74
+    },
+    {
+     "name": "Hank Rasko",
+     "pos": "LW",
+     "ratings": {
+      "speed": 86,
+      "shot_power": 62,
+      "shot_accuracy": 70,
+      "passing": 81,
+      "puck_control": 81,
+      "checking": 74,
+      "defense": 67,
+      "endurance": 73
+     },
+     "number": 32
+    },
+    {
+     "name": "Ben Farrow",
+     "pos": "RW",
+     "ratings": {
+      "speed": 67,
+      "shot_power": 70,
+      "shot_accuracy": 64,
+      "passing": 64,
+      "puck_control": 55,
+      "checking": 72,
+      "defense": 77,
+      "endurance": 87
+     },
+     "number": 5
+    },
+    {
+     "name": "Nils Norberg",
+     "pos": "C",
+     "ratings": {
+      "speed": 51,
+      "shot_power": 56,
+      "shot_accuracy": 76,
+      "passing": 55,
+      "puck_control": 69,
+      "checking": 70,
+      "defense": 70,
+      "endurance": 64
+     },
+     "number": 66
+    },
+    {
+     "name": "Kyle Mercier",
+     "pos": "LW",
+     "ratings": {
+      "speed": 65,
+      "shot_power": 57,
+      "shot_accuracy": 63,
+      "passing": 52,
+      "puck_control": 61,
+      "checking": 66,
+      "defense": 41,
+      "endurance": 59
+     },
+     "number": 52
+    },
+    {
+     "name": "Eli Jarvi",
+     "pos": "RW",
+     "ratings": {
+      "speed": 78,
+      "shot_power": 62,
+      "shot_accuracy": 80,
+      "passing": 48,
+      "puck_control": 74,
+      "checking": 77,
+      "defense": 63,
+      "endurance": 52
+     },
+     "number": 57
+    },
+    {
+     "name": "Paul Westergard",
+     "pos": "C",
+     "ratings": {
+      "speed": 77,
+      "shot_power": 60,
+      "shot_accuracy": 43,
+      "passing": 59,
+      "puck_control": 69,
+      "checking": 68,
+      "defense": 51,
+      "endurance": 67
+     },
+     "number": 58
+    },
+    {
+     "name": "Paul Hedberg",
+     "pos": "LW",
+     "ratings": {
+      "speed": 57,
+      "shot_power": 54,
+      "shot_accuracy": 62,
+      "passing": 53,
+      "puck_control": 76,
+      "checking": 51,
+      "defense": 42,
+      "endurance": 63
+     },
+     "number": 79
+    },
+    {
+     "name": "Gus Gillis",
+     "pos": "RW",
+     "ratings": {
+      "speed": 55,
+      "shot_power": 43,
+      "shot_accuracy": 58,
+      "passing": 54,
+      "puck_control": 66,
+      "checking": 53,
+      "defense": 40,
+      "endurance": 57
+     },
+     "number": 24
+    },
+    {
+     "name": "Ty Oakley",
+     "pos": "C",
+     "ratings": {
+      "speed": 55,
+      "shot_power": 51,
+      "shot_accuracy": 67,
+      "passing": 74,
+      "puck_control": 77,
+      "checking": 49,
+      "defense": 44,
+      "endurance": 44
+     },
+     "number": 60
+    },
+    {
+     "name": "Vic Vasko",
+     "pos": "LW",
+     "ratings": {
+      "speed": 61,
+      "shot_power": 47,
+      "shot_accuracy": 83,
+      "passing": 53,
+      "puck_control": 51,
+      "checking": 59,
+      "defense": 49,
+      "endurance": 52
+     },
+     "number": 76
+    },
+    {
+     "name": "Dane Oakley",
+     "pos": "RW",
+     "ratings": {
+      "speed": 65,
+      "shot_power": 56,
+      "shot_accuracy": 40,
+      "passing": 63,
+      "puck_control": 63,
+      "checking": 65,
+      "defense": 59,
+      "endurance": 46
+     },
+     "number": 3
+    },
+    {
+     "name": "Jon Jansky",
+     "pos": "LD",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 85,
+      "shot_accuracy": 47,
+      "passing": 72,
+      "puck_control": 71,
+      "checking": 88,
+      "defense": 74,
+      "endurance": 75
+     },
+     "number": 29
+    },
+    {
+     "name": "Lars Oakley",
+     "pos": "RD",
+     "ratings": {
+      "speed": 69,
+      "shot_power": 67,
+      "shot_accuracy": 69,
+      "passing": 60,
+      "puck_control": 84,
+      "checking": 68,
+      "defense": 82,
+      "endurance": 44
+     },
+     "number": 27
+    },
+    {
+     "name": "Ivan Cloutier",
+     "pos": "LD",
+     "ratings": {
+      "speed": 73,
+      "shot_power": 53,
+      "shot_accuracy": 62,
+      "passing": 55,
+      "puck_control": 50,
+      "checking": 75,
+      "defense": 72,
+      "endurance": 64
+     },
+     "number": 93
+    },
+    {
+     "name": "Nils Lindell",
+     "pos": "RD",
+     "ratings": {
+      "speed": 66,
+      "shot_power": 77,
+      "shot_accuracy": 54,
+      "passing": 70,
+      "puck_control": 76,
+      "checking": 72,
+      "defense": 85,
+      "endurance": 62
+     },
+     "number": 18
+    },
+    {
+     "name": "Paul Caskey",
+     "pos": "LD",
+     "ratings": {
+      "speed": 46,
+      "shot_power": 49,
+      "shot_accuracy": 49,
+      "passing": 56,
+      "puck_control": 57,
+      "checking": 68,
+      "defense": 76,
+      "endurance": 73
+     },
+     "number": 2
+    },
+    {
+     "name": "Hank Norberg",
+     "pos": "RD",
+     "ratings": {
+      "speed": 58,
+      "shot_power": 45,
+      "shot_accuracy": 40,
+      "passing": 53,
+      "puck_control": 45,
+      "checking": 54,
+      "defense": 68,
+      "endurance": 75
+     },
+     "number": 68
+    },
+    {
+     "name": "Alex Ahlberg",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 61,
+      "positioning": 66,
+      "glove": 63,
+      "blocker": 76,
+      "rebound_control": 74,
+      "endurance": 65
+     },
+     "number": 1
+    },
+    {
+     "name": "Hank Engstrom",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 77,
+      "positioning": 71,
+      "glove": 65,
+      "blocker": 69,
+      "rebound_control": 69,
+      "endurance": 57
+     },
+     "number": 40
+    }
+   ]
+  },
+  {
+   "id": "edm",
+   "city": "Edmonton",
+   "name": "Oilers",
+   "abbr": "EDM",
+   "colors": {
+    "home": [
+     4,
+     30,
+     66
+    ],
+    "trim": [
+     252,
+     76,
+     0
+    ],
+    "accent": [
+     4,
+     30,
+     66
+    ]
+   },
+   "players": [
+    {
+     "name": "Rolf Marchand",
+     "pos": "C",
+     "ratings": {
+      "speed": 83,
+      "shot_power": 84,
+      "shot_accuracy": 78,
+      "passing": 66,
+      "puck_control": 67,
+      "checking": 81,
+      "defense": 78,
+      "endurance": 52
+     },
+     "number": 88
+    },
+    {
+     "name": "Sam Jansky",
+     "pos": "LW",
+     "ratings": {
+      "speed": 71,
+      "shot_power": 78,
+      "shot_accuracy": 74,
+      "passing": 73,
+      "puck_control": 57,
+      "checking": 72,
+      "defense": 70,
+      "endurance": 66
+     },
+     "number": 91
+    },
+    {
+     "name": "Hank Vandal",
+     "pos": "RW",
+     "ratings": {
+      "speed": 78,
+      "shot_power": 50,
+      "shot_accuracy": 68,
+      "passing": 63,
+      "puck_control": 72,
+      "checking": 78,
+      "defense": 61,
+      "endurance": 81
+     },
+     "number": 33
+    },
+    {
+     "name": "Sam Falk",
+     "pos": "C",
+     "ratings": {
+      "speed": 77,
+      "shot_power": 58,
+      "shot_accuracy": 56,
+      "passing": 54,
+      "puck_control": 64,
+      "checking": 61,
+      "defense": 73,
+      "endurance": 73
+     },
+     "number": 26
+    },
+    {
+     "name": "Jake Haldane",
+     "pos": "LW",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 68,
+      "shot_accuracy": 69,
+      "passing": 80,
+      "puck_control": 70,
+      "checking": 74,
+      "defense": 81,
+      "endurance": 70
+     },
+     "number": 97
+    },
+    {
+     "name": "Finn Lindell",
+     "pos": "RW",
+     "ratings": {
+      "speed": 81,
+      "shot_power": 67,
+      "shot_accuracy": 59,
+      "passing": 62,
+      "puck_control": 77,
+      "checking": 69,
+      "defense": 57,
+      "endurance": 52
+     },
+     "number": 36
+    },
+    {
+     "name": "Gus Fenwick",
+     "pos": "C",
+     "ratings": {
+      "speed": 53,
+      "shot_power": 61,
+      "shot_accuracy": 73,
+      "passing": 44,
+      "puck_control": 60,
+      "checking": 75,
+      "defense": 51,
+      "endurance": 59
+     },
+     "number": 27
+    },
+    {
+     "name": "Wes Mercier",
+     "pos": "LW",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 69,
+      "shot_accuracy": 83,
+      "passing": 60,
+      "puck_control": 53,
+      "checking": 61,
+      "defense": 63,
+      "endurance": 63
+     },
+     "number": 54
+    },
+    {
+     "name": "Owen Delorme",
+     "pos": "RW",
+     "ratings": {
+      "speed": 78,
+      "shot_power": 58,
+      "shot_accuracy": 53,
+      "passing": 69,
+      "puck_control": 66,
+      "checking": 54,
+      "defense": 81,
+      "endurance": 50
+     },
+     "number": 77
+    },
+    {
+     "name": "Sam Mercier",
+     "pos": "C",
+     "ratings": {
+      "speed": 59,
+      "shot_power": 52,
+      "shot_accuracy": 55,
+      "passing": 62,
+      "puck_control": 56,
+      "checking": 70,
+      "defense": 69,
+      "endurance": 55
+     },
+     "number": 13
+    },
+    {
+     "name": "Nils Dunmore",
+     "pos": "LW",
+     "ratings": {
+      "speed": 73,
+      "shot_power": 52,
+      "shot_accuracy": 52,
+      "passing": 57,
+      "puck_control": 62,
+      "checking": 52,
+      "defense": 56,
+      "endurance": 75
+     },
+     "number": 45
+    },
+    {
+     "name": "Pete Brisbois",
+     "pos": "RW",
+     "ratings": {
+      "speed": 52,
+      "shot_power": 50,
+      "shot_accuracy": 68,
+      "passing": 50,
+      "puck_control": 62,
+      "checking": 48,
+      "defense": 59,
+      "endurance": 58
+     },
+     "number": 81
+    },
+    {
+     "name": "Nick Vandal",
+     "pos": "LD",
+     "ratings": {
+      "speed": 63,
+      "shot_power": 81,
+      "shot_accuracy": 54,
+      "passing": 78,
+      "puck_control": 71,
+      "checking": 77,
+      "defense": 69,
+      "endurance": 62
+     },
+     "number": 58
+    },
+    {
+     "name": "Nick Ulven",
+     "pos": "RD",
+     "ratings": {
+      "speed": 71,
+      "shot_power": 76,
+      "shot_accuracy": 52,
+      "passing": 67,
+      "puck_control": 58,
+      "checking": 81,
+      "defense": 74,
+      "endurance": 46
+     },
+     "number": 53
+    },
+    {
+     "name": "Paul Corrigan",
+     "pos": "LD",
+     "ratings": {
+      "speed": 72,
+      "shot_power": 71,
+      "shot_accuracy": 66,
+      "passing": 45,
+      "puck_control": 57,
+      "checking": 69,
+      "defense": 71,
+      "endurance": 55
+     },
+     "number": 59
+    },
+    {
+     "name": "Wes Brisbois",
+     "pos": "RD",
+     "ratings": {
+      "speed": 54,
+      "shot_power": 73,
+      "shot_accuracy": 63,
+      "passing": 55,
+      "puck_control": 81,
+      "checking": 71,
+      "defense": 70,
+      "endurance": 61
+     },
+     "number": 46
+    },
+    {
+     "name": "Ben Delorme",
+     "pos": "LD",
+     "ratings": {
+      "speed": 46,
+      "shot_power": 59,
+      "shot_accuracy": 64,
+      "passing": 50,
+      "puck_control": 46,
+      "checking": 74,
+      "defense": 69,
+      "endurance": 70
+     },
+     "number": 71
+    },
+    {
+     "name": "Owen Gillis",
+     "pos": "RD",
+     "ratings": {
+      "speed": 57,
+      "shot_power": 52,
+      "shot_accuracy": 50,
+      "passing": 59,
+      "puck_control": 60,
+      "checking": 48,
+      "defense": 69,
+      "endurance": 60
+     },
+     "number": 68
+    },
+    {
+     "name": "Mats Cloutier",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 78,
+      "positioning": 87,
+      "glove": 80,
+      "blocker": 72,
+      "rebound_control": 71,
+      "endurance": 67
+     },
+     "number": 30
+    },
+    {
+     "name": "Eli Mercier",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 65,
+      "positioning": 60,
+      "glove": 65,
+      "blocker": 58,
+      "rebound_control": 58,
+      "endurance": 65
+     },
+     "number": 40
+    }
+   ]
+  },
+  {
+   "id": "fla",
+   "city": "Florida",
+   "name": "Panthers",
+   "abbr": "FLA",
+   "colors": {
+    "home": [
+     200,
+     16,
+     46
+    ],
+    "trim": [
+     185,
+     151,
+     91
+    ],
+    "accent": [
+     4,
+     30,
+     66
+    ]
+   },
+   "players": [
+    {
+     "name": "Sam Whitlock",
+     "pos": "C",
+     "ratings": {
+      "speed": 78,
+      "shot_power": 67,
+      "shot_accuracy": 65,
+      "passing": 80,
+      "puck_control": 86,
+      "checking": 61,
+      "defense": 67,
+      "endurance": 75
+     },
+     "number": 56
+    },
+    {
+     "name": "Mats Farrow",
+     "pos": "LW",
+     "ratings": {
+      "speed": 47,
+      "shot_power": 73,
+      "shot_accuracy": 74,
+      "passing": 79,
+      "puck_control": 68,
+      "checking": 84,
+      "defense": 75,
+      "endurance": 69
+     },
+     "number": 88
+    },
+    {
+     "name": "Gabe Falk",
+     "pos": "RW",
+     "ratings": {
+      "speed": 60,
+      "shot_power": 72,
+      "shot_accuracy": 79,
+      "passing": 73,
+      "puck_control": 85,
+      "checking": 76,
+      "defense": 47,
+      "endurance": 58
+     },
+     "number": 34
+    },
+    {
+     "name": "Milo Ekholt",
+     "pos": "C",
+     "ratings": {
+      "speed": 68,
+      "shot_power": 56,
+      "shot_accuracy": 91,
+      "passing": 67,
+      "puck_control": 61,
+      "checking": 70,
+      "defense": 73,
+      "endurance": 74
+     },
+     "number": 11
+    },
+    {
+     "name": "Quinn Haldane",
+     "pos": "LW",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 60,
+      "shot_accuracy": 65,
+      "passing": 47,
+      "puck_control": 53,
+      "checking": 73,
+      "defense": 64,
+      "endurance": 78
+     },
+     "number": 46
+    },
+    {
+     "name": "Jon Jarvi",
+     "pos": "RW",
+     "ratings": {
+      "speed": 66,
+      "shot_power": 52,
+      "shot_accuracy": 81,
+      "passing": 68,
+      "puck_control": 91,
+      "checking": 83,
+      "defense": 60,
+      "endurance": 68
+     },
+     "number": 94
+    },
+    {
+     "name": "Milo Gagnon",
+     "pos": "C",
+     "ratings": {
+      "speed": 68,
+      "shot_power": 48,
+      "shot_accuracy": 75,
+      "passing": 63,
+      "puck_control": 78,
+      "checking": 62,
+      "defense": 78,
+      "endurance": 49
+     },
+     "number": 86
+    },
+    {
+     "name": "Otto Dufresne",
+     "pos": "LW",
+     "ratings": {
+      "speed": 62,
+      "shot_power": 58,
+      "shot_accuracy": 57,
+      "passing": 65,
+      "puck_control": 96,
+      "checking": 50,
+      "defense": 40,
+      "endurance": 72
+     },
+     "number": 20
+    },
+    {
+     "name": "Sven Norberg",
+     "pos": "RW",
+     "ratings": {
+      "speed": 48,
+      "shot_power": 62,
+      "shot_accuracy": 61,
+      "passing": 61,
+      "puck_control": 72,
+      "checking": 65,
+      "defense": 67,
+      "endurance": 67
+     },
+     "number": 18
+    },
+    {
+     "name": "Abe Caskey",
+     "pos": "C",
+     "ratings": {
+      "speed": 41,
+      "shot_power": 58,
+      "shot_accuracy": 67,
+      "passing": 47,
+      "puck_control": 74,
+      "checking": 57,
+      "defense": 64,
+      "endurance": 68
+     },
+     "number": 49
+    },
+    {
+     "name": "Lars Grummet",
+     "pos": "LW",
+     "ratings": {
+      "speed": 65,
+      "shot_power": 49,
+      "shot_accuracy": 70,
+      "passing": 52,
+      "puck_control": 67,
+      "checking": 49,
+      "defense": 67,
+      "endurance": 61
+     },
+     "number": 5
+    },
+    {
+     "name": "Finn Norberg",
+     "pos": "RW",
+     "ratings": {
+      "speed": 76,
+      "shot_power": 44,
+      "shot_accuracy": 62,
+      "passing": 40,
+      "puck_control": 63,
+      "checking": 44,
+      "defense": 56,
+      "endurance": 44
+     },
+     "number": 90
+    },
+    {
+     "name": "Bo Dufresne",
+     "pos": "LD",
+     "ratings": {
+      "speed": 63,
+      "shot_power": 61,
+      "shot_accuracy": 52,
+      "passing": 71,
+      "puck_control": 62,
+      "checking": 74,
+      "defense": 86,
+      "endurance": 64
+     },
+     "number": 79
+    },
+    {
+     "name": "Milo Thibault",
+     "pos": "RD",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 80,
+      "shot_accuracy": 75,
+      "passing": 72,
+      "puck_control": 78,
+      "checking": 76,
+      "defense": 78,
+      "endurance": 57
+     },
+     "number": 6
+    },
+    {
+     "name": "Pete Dufresne",
+     "pos": "LD",
+     "ratings": {
+      "speed": 63,
+      "shot_power": 83,
+      "shot_accuracy": 66,
+      "passing": 66,
+      "puck_control": 56,
+      "checking": 67,
+      "defense": 81,
+      "endurance": 63
+     },
+     "number": 53
+    },
+    {
+     "name": "Otto Caskey",
+     "pos": "RD",
+     "ratings": {
+      "speed": 61,
+      "shot_power": 65,
+      "shot_accuracy": 62,
+      "passing": 83,
+      "puck_control": 80,
+      "checking": 64,
+      "defense": 69,
+      "endurance": 63
+     },
+     "number": 68
+    },
+    {
+     "name": "Hugo Holloway",
+     "pos": "LD",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 66,
+      "shot_accuracy": 62,
+      "passing": 61,
+      "puck_control": 62,
+      "checking": 59,
+      "defense": 74,
+      "endurance": 61
+     },
+     "number": 60
+    },
+    {
+     "name": "Lars Sorenson",
+     "pos": "RD",
+     "ratings": {
+      "speed": 68,
+      "shot_power": 66,
+      "shot_accuracy": 75,
+      "passing": 61,
+      "puck_control": 58,
+      "checking": 61,
+      "defense": 63,
+      "endurance": 52
+     },
+     "number": 64
+    },
+    {
+     "name": "Eli Dunmore",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 69,
+      "positioning": 62,
+      "glove": 71,
+      "blocker": 68,
+      "rebound_control": 88,
+      "endurance": 82
+     },
+     "number": 1
+    },
+    {
+     "name": "Eli Orlov",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 62,
+      "positioning": 72,
+      "glove": 63,
+      "blocker": 86,
+      "rebound_control": 60,
+      "endurance": 65
+     },
+     "number": 40
+    }
+   ]
+  },
+  {
+   "id": "lak",
+   "city": "Los Angeles",
+   "name": "Kings",
+   "abbr": "LAK",
+   "colors": {
+    "home": [
+     20,
+     20,
+     20
+    ],
+    "trim": [
+     162,
+     170,
+     173
+    ],
+    "accent": [
+     20,
+     20,
+     20
+    ]
+   },
+   "players": [
+    {
+     "name": "Kurt Renfrew",
+     "pos": "C",
+     "ratings": {
+      "speed": 97,
+      "shot_power": 69,
+      "shot_accuracy": 76,
+      "passing": 70,
+      "puck_control": 99,
+      "checking": 92,
+      "defense": 65,
+      "endurance": 80
+     },
+     "number": 10
+    },
+    {
+     "name": "Jon Brunell",
+     "pos": "LW",
+     "ratings": {
+      "speed": 73,
+      "shot_power": 84,
+      "shot_accuracy": 78,
+      "passing": 67,
+      "puck_control": 74,
+      "checking": 72,
+      "defense": 78,
+      "endurance": 75
+     },
+     "number": 39
+    },
+    {
+     "name": "Emil Fenwick",
+     "pos": "RW",
+     "ratings": {
+      "speed": 92,
+      "shot_power": 88,
+      "shot_accuracy": 76,
+      "passing": 80,
+      "puck_control": 74,
+      "checking": 78,
+      "defense": 79,
+      "endurance": 75
+     },
+     "number": 13
+    },
+    {
+     "name": "Emil Gillis",
+     "pos": "C",
+     "ratings": {
+      "speed": 72,
+      "shot_power": 72,
+      "shot_accuracy": 68,
+      "passing": 55,
+      "puck_control": 75,
+      "checking": 67,
+      "defense": 66,
+      "endurance": 62
+     },
+     "number": 30
+    },
+    {
+     "name": "Cal Delorme",
+     "pos": "LW",
+     "ratings": {
+      "speed": 80,
+      "shot_power": 76,
+      "shot_accuracy": 68,
+      "passing": 62,
+      "puck_control": 76,
+      "checking": 71,
+      "defense": 96,
+      "endurance": 80
+     },
+     "number": 38
+    },
+    {
+     "name": "Ben Kessling",
+     "pos": "RW",
+     "ratings": {
+      "speed": 86,
+      "shot_power": 62,
+      "shot_accuracy": 72,
+      "passing": 64,
+      "puck_control": 69,
+      "checking": 78,
+      "defense": 73,
+      "endurance": 75
+     },
+     "number": 84
+    },
+    {
+     "name": "Alex Vasko",
+     "pos": "C",
+     "ratings": {
+      "speed": 47,
+      "shot_power": 58,
+      "shot_accuracy": 77,
+      "passing": 76,
+      "puck_control": 74,
+      "checking": 65,
+      "defense": 75,
+      "endurance": 68
+     },
+     "number": 88
+    },
+    {
+     "name": "Cal Mercier",
+     "pos": "LW",
+     "ratings": {
+      "speed": 67,
+      "shot_power": 69,
+      "shot_accuracy": 81,
+      "passing": 62,
+      "puck_control": 62,
+      "checking": 65,
+      "defense": 63,
+      "endurance": 45
+     },
+     "number": 60
+    },
+    {
+     "name": "Ivan Oakley",
+     "pos": "RW",
+     "ratings": {
+      "speed": 76,
+      "shot_power": 59,
+      "shot_accuracy": 64,
+      "passing": 66,
+      "puck_control": 81,
+      "checking": 67,
+      "defense": 51,
+      "endurance": 64
+     },
+     "number": 79
+    },
+    {
+     "name": "Lars Jarvi",
+     "pos": "C",
+     "ratings": {
+      "speed": 49,
+      "shot_power": 54,
+      "shot_accuracy": 68,
+      "passing": 79,
+      "puck_control": 70,
+      "checking": 64,
+      "defense": 52,
+      "endurance": 54
+     },
+     "number": 49
+    },
+    {
+     "name": "Vic Corrigan",
+     "pos": "LW",
+     "ratings": {
+      "speed": 53,
+      "shot_power": 59,
+      "shot_accuracy": 73,
+      "passing": 62,
+      "puck_control": 62,
+      "checking": 63,
+      "defense": 52,
+      "endurance": 68
+     },
+     "number": 55
+    },
+    {
+     "name": "Sven Westergard",
+     "pos": "RW",
+     "ratings": {
+      "speed": 51,
+      "shot_power": 71,
+      "shot_accuracy": 55,
+      "passing": 69,
+      "puck_control": 73,
+      "checking": 67,
+      "defense": 55,
+      "endurance": 40
+     },
+     "number": 46
+    },
+    {
+     "name": "Abe Brisbois",
+     "pos": "LD",
+     "ratings": {
+      "speed": 87,
+      "shot_power": 74,
+      "shot_accuracy": 66,
+      "passing": 85,
+      "puck_control": 70,
+      "checking": 78,
+      "defense": 74,
+      "endurance": 73
+     },
+     "number": 98
+    },
+    {
+     "name": "Sven Ahlberg",
+     "pos": "RD",
+     "ratings": {
+      "speed": 56,
+      "shot_power": 71,
+      "shot_accuracy": 70,
+      "passing": 73,
+      "puck_control": 73,
+      "checking": 80,
+      "defense": 80,
+      "endurance": 87
+     },
+     "number": 2
+    },
+    {
+     "name": "Theo Gillis",
+     "pos": "LD",
+     "ratings": {
+      "speed": 70,
+      "shot_power": 77,
+      "shot_accuracy": 65,
+      "passing": 66,
+      "puck_control": 63,
+      "checking": 69,
+      "defense": 95,
+      "endurance": 72
+     },
+     "number": 81
+    },
+    {
+     "name": "Paul Renfrew",
+     "pos": "RD",
+     "ratings": {
+      "speed": 59,
+      "shot_power": 70,
+      "shot_accuracy": 68,
+      "passing": 63,
+      "puck_control": 69,
+      "checking": 75,
+      "defense": 74,
+      "endurance": 79
+     },
+     "number": 8
+    },
+    {
+     "name": "Nils Lundqvar",
+     "pos": "LD",
+     "ratings": {
+      "speed": 65,
+      "shot_power": 49,
+      "shot_accuracy": 62,
+      "passing": 51,
+      "puck_control": 67,
+      "checking": 62,
+      "defense": 59,
+      "endurance": 74
+     },
+     "number": 42
+    },
+    {
+     "name": "Owen Fenwick",
+     "pos": "RD",
+     "ratings": {
+      "speed": 75,
+      "shot_power": 52,
+      "shot_accuracy": 58,
+      "passing": 61,
+      "puck_control": 48,
+      "checking": 58,
+      "defense": 82,
+      "endurance": 63
+     },
+     "number": 52
+    },
+    {
+     "name": "Mats Kessling",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 84,
+      "positioning": 86,
+      "glove": 81,
+      "blocker": 76,
+      "rebound_control": 77,
+      "endurance": 62
+     },
+     "number": 1
+    },
+    {
+     "name": "Kyle Oakley",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 75,
+      "positioning": 82,
+      "glove": 68,
+      "blocker": 73,
+      "rebound_control": 78,
+      "endurance": 65
+     },
+     "number": 29
+    }
+   ]
+  },
+  {
+   "id": "min",
+   "city": "Minnesota",
+   "name": "Wild",
+   "abbr": "MIN",
+   "colors": {
+    "home": [
+     21,
+     71,
+     52
+    ],
+    "trim": [
+     175,
+     35,
+     36
+    ],
+    "accent": [
+     21,
+     71,
+     52
+    ]
+   },
+   "players": [
+    {
+     "name": "Theo Barrow",
+     "pos": "C",
+     "ratings": {
+      "speed": 58,
+      "shot_power": 56,
+      "shot_accuracy": 61,
+      "passing": 90,
+      "puck_control": 64,
+      "checking": 89,
+      "defense": 69,
+      "endurance": 84
+     },
+     "number": 73
+    },
+    {
+     "name": "Kyle Engstrom",
+     "pos": "LW",
+     "ratings": {
+      "speed": 80,
+      "shot_power": 60,
+      "shot_accuracy": 89,
+      "passing": 83,
+      "puck_control": 65,
+      "checking": 47,
+      "defense": 59,
+      "endurance": 78
+     },
+     "number": 47
+    },
+    {
+     "name": "Kurt Jansky",
+     "pos": "RW",
+     "ratings": {
+      "speed": 67,
+      "shot_power": 59,
+      "shot_accuracy": 67,
+      "passing": 56,
+      "puck_control": 88,
+      "checking": 71,
+      "defense": 74,
+      "endurance": 65
+     },
+     "number": 55
+    },
+    {
+     "name": "Alex Gillis",
+     "pos": "C",
+     "ratings": {
+      "speed": 57,
+      "shot_power": 53,
+      "shot_accuracy": 65,
+      "passing": 53,
+      "puck_control": 58,
+      "checking": 79,
+      "defense": 64,
+      "endurance": 66
+     },
+     "number": 93
+    },
+    {
+     "name": "Drew Nyquist",
+     "pos": "LW",
+     "ratings": {
+      "speed": 63,
+      "shot_power": 66,
+      "shot_accuracy": 47,
+      "passing": 59,
+      "puck_control": 60,
+      "checking": 65,
+      "defense": 66,
+      "endurance": 69
+     },
+     "number": 57
+    },
+    {
+     "name": "Gus Westergard",
+     "pos": "RW",
+     "ratings": {
+      "speed": 57,
+      "shot_power": 56,
+      "shot_accuracy": 75,
+      "passing": 64,
+      "puck_control": 78,
+      "checking": 66,
+      "defense": 75,
+      "endurance": 66
+     },
+     "number": 29
+    },
+    {
+     "name": "Cole Mercier",
+     "pos": "C",
+     "ratings": {
+      "speed": 67,
+      "shot_power": 62,
+      "shot_accuracy": 81,
+      "passing": 78,
+      "puck_control": 70,
+      "checking": 72,
+      "defense": 60,
+      "endurance": 57
+     },
+     "number": 5
+    },
+    {
+     "name": "Milo Quist",
+     "pos": "LW",
+     "ratings": {
+      "speed": 59,
+      "shot_power": 82,
+      "shot_accuracy": 58,
+      "passing": 60,
+      "puck_control": 43,
+      "checking": 66,
+      "defense": 40,
+      "endurance": 59
+     },
+     "number": 15
+    },
+    {
+     "name": "Sam Westergard",
+     "pos": "RW",
+     "ratings": {
+      "speed": 57,
+      "shot_power": 48,
+      "shot_accuracy": 79,
+      "passing": 59,
+      "puck_control": 43,
+      "checking": 49,
+      "defense": 60,
+      "endurance": 46
+     },
+     "number": 45
+    },
+    {
+     "name": "Kyle Yarrow",
+     "pos": "C",
+     "ratings": {
+      "speed": 60,
+      "shot_power": 61,
+      "shot_accuracy": 76,
+      "passing": 50,
+      "puck_control": 57,
+      "checking": 63,
+      "defense": 71,
+      "endurance": 58
+     },
+     "number": 10
+    },
+    {
+     "name": "Liam Quist",
+     "pos": "LW",
+     "ratings": {
+      "speed": 50,
+      "shot_power": 60,
+      "shot_accuracy": 68,
+      "passing": 61,
+      "puck_control": 44,
+      "checking": 60,
+      "defense": 49,
+      "endurance": 40
+     },
+     "number": 44
+    },
+    {
+     "name": "Cal Pellerin",
+     "pos": "RW",
+     "ratings": {
+      "speed": 53,
+      "shot_power": 59,
+      "shot_accuracy": 55,
+      "passing": 50,
+      "puck_control": 65,
+      "checking": 72,
+      "defense": 51,
+      "endurance": 65
+     },
+     "number": 19
+    },
+    {
+     "name": "Theo Strand",
+     "pos": "LD",
+     "ratings": {
+      "speed": 77,
+      "shot_power": 77,
+      "shot_accuracy": 61,
+      "passing": 79,
+      "puck_control": 64,
+      "checking": 89,
+      "defense": 86,
+      "endurance": 43
+     },
+     "number": 7
+    },
+    {
+     "name": "Owen Zeller",
+     "pos": "RD",
+     "ratings": {
+      "speed": 75,
+      "shot_power": 48,
+      "shot_accuracy": 54,
+      "passing": 73,
+      "puck_control": 57,
+      "checking": 67,
+      "defense": 83,
+      "endurance": 81
+     },
+     "number": 33
+    },
+    {
+     "name": "Sam Hedberg",
+     "pos": "LD",
+     "ratings": {
+      "speed": 71,
+      "shot_power": 61,
+      "shot_accuracy": 61,
+      "passing": 40,
+      "puck_control": 62,
+      "checking": 73,
+      "defense": 69,
+      "endurance": 65
+     },
+     "number": 71
+    },
+    {
+     "name": "Sam Gagnon",
+     "pos": "RD",
+     "ratings": {
+      "speed": 68,
+      "shot_power": 60,
+      "shot_accuracy": 54,
+      "passing": 70,
+      "puck_control": 50,
+      "checking": 71,
+      "defense": 83,
+      "endurance": 85
+     },
+     "number": 76
+    },
+    {
+     "name": "Reid Gagnon",
+     "pos": "LD",
+     "ratings": {
+      "speed": 55,
+      "shot_power": 50,
+      "shot_accuracy": 58,
+      "passing": 68,
+      "puck_control": 60,
+      "checking": 65,
+      "defense": 68,
+      "endurance": 60
+     },
+     "number": 39
+    },
+    {
+     "name": "Pete Caskey",
+     "pos": "RD",
+     "ratings": {
+      "speed": 61,
+      "shot_power": 51,
+      "shot_accuracy": 55,
+      "passing": 61,
+      "puck_control": 69,
+      "checking": 84,
+      "defense": 70,
+      "endurance": 55
+     },
+     "number": 95
+    },
+    {
+     "name": "Liam Corrigan",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 77,
+      "positioning": 60,
+      "glove": 57,
+      "blocker": 72,
+      "rebound_control": 62,
+      "endurance": 71
+     },
+     "number": 35
+    },
+    {
+     "name": "Jon Rasko",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 70,
+      "positioning": 65,
+      "glove": 67,
+      "blocker": 75,
+      "rebound_control": 54,
+      "endurance": 60
+     },
+     "number": 34
+    }
+   ]
+  },
+  {
+   "id": "mtl",
+   "city": "Montreal",
+   "name": "Canadiens",
+   "abbr": "MTL",
+   "colors": {
+    "home": [
+     175,
+     30,
+     45
+    ],
+    "trim": [
+     25,
+     33,
+     104
+    ],
+    "accent": [
+     25,
+     33,
+     104
+    ]
+   },
+   "players": [
+    {
+     "name": "Ben Corrigan",
+     "pos": "C",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 65,
+      "shot_accuracy": 85,
+      "passing": 84,
+      "puck_control": 79,
+      "checking": 67,
+      "defense": 78,
+      "endurance": 72
+     },
+     "number": 4
+    },
+    {
+     "name": "Gabe Westergard",
+     "pos": "LW",
+     "ratings": {
+      "speed": 78,
+      "shot_power": 60,
+      "shot_accuracy": 75,
+      "passing": 72,
+      "puck_control": 73,
+      "checking": 73,
+      "defense": 62,
+      "endurance": 72
+     },
+     "number": 88
+    },
+    {
+     "name": "Dane Gagnon",
+     "pos": "RW",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 69,
+      "shot_accuracy": 64,
+      "passing": 96,
+      "puck_control": 74,
+      "checking": 66,
+      "defense": 84,
+      "endurance": 76
+     },
+     "number": 29
+    },
+    {
+     "name": "Pete Grummet",
+     "pos": "C",
+     "ratings": {
+      "speed": 71,
+      "shot_power": 54,
+      "shot_accuracy": 80,
+      "passing": 86,
+      "puck_control": 91,
+      "checking": 66,
+      "defense": 69,
+      "endurance": 56
+     },
+     "number": 30
+    },
+    {
+     "name": "Owen Quist",
+     "pos": "LW",
+     "ratings": {
+      "speed": 55,
+      "shot_power": 62,
+      "shot_accuracy": 70,
+      "passing": 68,
+      "puck_control": 76,
+      "checking": 84,
+      "defense": 64,
+      "endurance": 73
+     },
+     "number": 16
+    },
+    {
+     "name": "Zach Kowal",
+     "pos": "RW",
+     "ratings": {
+      "speed": 71,
+      "shot_power": 81,
+      "shot_accuracy": 64,
+      "passing": 66,
+      "puck_control": 78,
+      "checking": 80,
+      "defense": 75,
+      "endurance": 66
+     },
+     "number": 50
+    },
+    {
+     "name": "Hank Holloway",
+     "pos": "C",
+     "ratings": {
+      "speed": 60,
+      "shot_power": 65,
+      "shot_accuracy": 61,
+      "passing": 73,
+      "puck_control": 76,
+      "checking": 67,
+      "defense": 68,
+      "endurance": 60
+     },
+     "number": 82
+    },
+    {
+     "name": "Reid Brisbois",
+     "pos": "LW",
+     "ratings": {
+      "speed": 80,
+      "shot_power": 52,
+      "shot_accuracy": 68,
+      "passing": 52,
+      "puck_control": 46,
+      "checking": 70,
+      "defense": 64,
+      "endurance": 48
+     },
+     "number": 80
+    },
+    {
+     "name": "Pete Thibault",
+     "pos": "RW",
+     "ratings": {
+      "speed": 60,
+      "shot_power": 64,
+      "shot_accuracy": 67,
+      "passing": 81,
+      "puck_control": 78,
+      "checking": 48,
+      "defense": 63,
+      "endurance": 67
+     },
+     "number": 20
+    },
+    {
+     "name": "Ivan Jarvi",
+     "pos": "C",
+     "ratings": {
+      "speed": 69,
+      "shot_power": 58,
+      "shot_accuracy": 71,
+      "passing": 87,
+      "puck_control": 71,
+      "checking": 63,
+      "defense": 41,
+      "endurance": 53
+     },
+     "number": 54
+    },
+    {
+     "name": "Otto Renfrew",
+     "pos": "LW",
+     "ratings": {
+      "speed": 46,
+      "shot_power": 62,
+      "shot_accuracy": 72,
+      "passing": 40,
+      "puck_control": 67,
+      "checking": 60,
+      "defense": 51,
+      "endurance": 56
+     },
+     "number": 72
+    },
+    {
+     "name": "Zach Brisbois",
+     "pos": "RW",
+     "ratings": {
+      "speed": 50,
+      "shot_power": 70,
+      "shot_accuracy": 69,
+      "passing": 55,
+      "puck_control": 59,
+      "checking": 47,
+      "defense": 57,
+      "endurance": 76
+     },
+     "number": 23
+    },
+    {
+     "name": "Hank Nyquist",
+     "pos": "LD",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 74,
+      "shot_accuracy": 60,
+      "passing": 81,
+      "puck_control": 63,
+      "checking": 56,
+      "defense": 86,
+      "endurance": 54
+     },
+     "number": 34
+    },
+    {
+     "name": "Theo Mercier",
+     "pos": "RD",
+     "ratings": {
+      "speed": 62,
+      "shot_power": 76,
+      "shot_accuracy": 56,
+      "passing": 60,
+      "puck_control": 70,
+      "checking": 85,
+      "defense": 82,
+      "endurance": 66
+     },
+     "number": 63
+    },
+    {
+     "name": "Ty Grummet",
+     "pos": "LD",
+     "ratings": {
+      "speed": 72,
+      "shot_power": 79,
+      "shot_accuracy": 74,
+      "passing": 58,
+      "puck_control": 67,
+      "checking": 78,
+      "defense": 78,
+      "endurance": 83
+     },
+     "number": 77
+    },
+    {
+     "name": "Zach Rasko",
+     "pos": "RD",
+     "ratings": {
+      "speed": 62,
+      "shot_power": 54,
+      "shot_accuracy": 46,
+      "passing": 76,
+      "puck_control": 58,
+      "checking": 68,
+      "defense": 62,
+      "endurance": 67
+     },
+     "number": 91
+    },
+    {
+     "name": "Theo Nyquist",
+     "pos": "LD",
+     "ratings": {
+      "speed": 57,
+      "shot_power": 70,
+      "shot_accuracy": 61,
+      "passing": 74,
+      "puck_control": 66,
+      "checking": 63,
+      "defense": 69,
+      "endurance": 67
+     },
+     "number": 24
+    },
+    {
+     "name": "Kyle Haldane",
+     "pos": "RD",
+     "ratings": {
+      "speed": 63,
+      "shot_power": 67,
+      "shot_accuracy": 68,
+      "passing": 47,
+      "puck_control": 69,
+      "checking": 74,
+      "defense": 74,
+      "endurance": 46
+     },
+     "number": 90
+    },
+    {
+     "name": "Pete Falk",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 78,
+      "positioning": 71,
+      "glove": 80,
+      "blocker": 76,
+      "rebound_control": 73,
+      "endurance": 60
+     },
+     "number": 31
+    },
+    {
+     "name": "Finn Ulven",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 62,
+      "positioning": 80,
+      "glove": 75,
+      "blocker": 69,
+      "rebound_control": 50,
+      "endurance": 75
+     },
+     "number": 33
+    }
+   ]
+  },
+  {
+   "id": "nsh",
+   "city": "Nashville",
+   "name": "Predators",
+   "abbr": "NSH",
+   "colors": {
+    "home": [
+     255,
+     184,
+     28
+    ],
+    "trim": [
+     4,
+     30,
+     66
+    ],
+    "accent": [
+     4,
+     30,
+     66
+    ]
+   },
+   "players": [
+    {
+     "name": "Mats Ekholt",
+     "pos": "C",
+     "ratings": {
+      "speed": 84,
+      "shot_power": 71,
+      "shot_accuracy": 51,
+      "passing": 68,
+      "puck_control": 74,
+      "checking": 67,
+      "defense": 86,
+      "endurance": 83
+     },
+     "number": 78
+    },
+    {
+     "name": "Rolf Westergard",
+     "pos": "LW",
+     "ratings": {
+      "speed": 66,
+      "shot_power": 78,
+      "shot_accuracy": 77,
+      "passing": 87,
+      "puck_control": 99,
+      "checking": 58,
+      "defense": 89,
+      "endurance": 69
+     },
+     "number": 52
+    },
+    {
+     "name": "Cal Rasko",
+     "pos": "RW",
+     "ratings": {
+      "speed": 63,
+      "shot_power": 69,
+      "shot_accuracy": 80,
+      "passing": 87,
+      "puck_control": 76,
+      "checking": 69,
+      "defense": 59,
+      "endurance": 81
+     },
+     "number": 59
+    },
+    {
+     "name": "Quinn Ekholt",
+     "pos": "C",
+     "ratings": {
+      "speed": 72,
+      "shot_power": 46,
+      "shot_accuracy": 58,
+      "passing": 68,
+      "puck_control": 74,
+      "checking": 72,
+      "defense": 59,
+      "endurance": 70
+     },
+     "number": 65
+    },
+    {
+     "name": "Quinn Vasko",
+     "pos": "LW",
+     "ratings": {
+      "speed": 83,
+      "shot_power": 68,
+      "shot_accuracy": 62,
+      "passing": 72,
+      "puck_control": 65,
+      "checking": 58,
+      "defense": 71,
+      "endurance": 69
+     },
+     "number": 33
+    },
+    {
+     "name": "Ivan Jansky",
+     "pos": "RW",
+     "ratings": {
+      "speed": 87,
+      "shot_power": 60,
+      "shot_accuracy": 84,
+      "passing": 64,
+      "puck_control": 70,
+      "checking": 74,
+      "defense": 64,
+      "endurance": 56
+     },
+     "number": 48
+    },
+    {
+     "name": "Finn Holloway",
+     "pos": "C",
+     "ratings": {
+      "speed": 49,
+      "shot_power": 47,
+      "shot_accuracy": 50,
+      "passing": 58,
+      "puck_control": 67,
+      "checking": 52,
+      "defense": 53,
+      "endurance": 65
+     },
+     "number": 70
+    },
+    {
+     "name": "Gus Dunmore",
+     "pos": "LW",
+     "ratings": {
+      "speed": 75,
+      "shot_power": 64,
+      "shot_accuracy": 78,
+      "passing": 70,
+      "puck_control": 67,
+      "checking": 69,
+      "defense": 84,
+      "endurance": 83
+     },
+     "number": 45
+    },
+    {
+     "name": "Ivan Lundqvar",
+     "pos": "RW",
+     "ratings": {
+      "speed": 60,
+      "shot_power": 56,
+      "shot_accuracy": 40,
+      "passing": 63,
+      "puck_control": 78,
+      "checking": 65,
+      "defense": 60,
+      "endurance": 70
+     },
+     "number": 24
+    },
+    {
+     "name": "Finn Falk",
+     "pos": "C",
+     "ratings": {
+      "speed": 50,
+      "shot_power": 57,
+      "shot_accuracy": 71,
+      "passing": 60,
+      "puck_control": 77,
+      "checking": 54,
+      "defense": 47,
+      "endurance": 58
+     },
+     "number": 95
+    },
+    {
+     "name": "Cal Gagnon",
+     "pos": "LW",
+     "ratings": {
+      "speed": 54,
+      "shot_power": 64,
+      "shot_accuracy": 82,
+      "passing": 69,
+      "puck_control": 66,
+      "checking": 59,
+      "defense": 55,
+      "endurance": 52
+     },
+     "number": 87
+    },
+    {
+     "name": "Milo Grummet",
+     "pos": "RW",
+     "ratings": {
+      "speed": 50,
+      "shot_power": 43,
+      "shot_accuracy": 67,
+      "passing": 56,
+      "puck_control": 67,
+      "checking": 54,
+      "defense": 67,
+      "endurance": 59
+     },
+     "number": 28
+    },
+    {
+     "name": "Liam Whitlock",
+     "pos": "LD",
+     "ratings": {
+      "speed": 73,
+      "shot_power": 75,
+      "shot_accuracy": 66,
+      "passing": 85,
+      "puck_control": 88,
+      "checking": 71,
+      "defense": 85,
+      "endurance": 60
+     },
+     "number": 55
+    },
+    {
+     "name": "Liam Lindell",
+     "pos": "RD",
+     "ratings": {
+      "speed": 76,
+      "shot_power": 82,
+      "shot_accuracy": 80,
+      "passing": 82,
+      "puck_control": 81,
+      "checking": 75,
+      "defense": 76,
+      "endurance": 73
+     },
+     "number": 98
+    },
+    {
+     "name": "Ivan Grummet",
+     "pos": "LD",
+     "ratings": {
+      "speed": 68,
+      "shot_power": 51,
+      "shot_accuracy": 40,
+      "passing": 59,
+      "puck_control": 41,
+      "checking": 80,
+      "defense": 51,
+      "endurance": 85
+     },
+     "number": 86
+    },
+    {
+     "name": "Eli Brunell",
+     "pos": "RD",
+     "ratings": {
+      "speed": 54,
+      "shot_power": 67,
+      "shot_accuracy": 70,
+      "passing": 57,
+      "puck_control": 73,
+      "checking": 84,
+      "defense": 67,
+      "endurance": 57
+     },
+     "number": 34
+    },
+    {
+     "name": "Nick Caskey",
+     "pos": "LD",
+     "ratings": {
+      "speed": 53,
+      "shot_power": 40,
+      "shot_accuracy": 70,
+      "passing": 71,
+      "puck_control": 62,
+      "checking": 85,
+      "defense": 71,
+      "endurance": 58
+     },
+     "number": 71
+    },
+    {
+     "name": "Bo Yarrow",
+     "pos": "RD",
+     "ratings": {
+      "speed": 79,
+      "shot_power": 40,
+      "shot_accuracy": 51,
+      "passing": 66,
+      "puck_control": 62,
+      "checking": 86,
+      "defense": 59,
+      "endurance": 43
+     },
+     "number": 66
+    },
+    {
+     "name": "Theo Ekholt",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 76,
+      "positioning": 72,
+      "glove": 93,
+      "blocker": 72,
+      "rebound_control": 79,
+      "endurance": 72
+     },
+     "number": 31
+    },
+    {
+     "name": "Rolf Haldane",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 64,
+      "positioning": 69,
+      "glove": 69,
+      "blocker": 64,
+      "rebound_control": 70,
+      "endurance": 76
+     },
+     "number": 40
+    }
+   ]
+  },
+  {
+   "id": "njd",
+   "city": "New Jersey",
+   "name": "Devils",
+   "abbr": "NJD",
+   "colors": {
+    "home": [
+     206,
+     17,
+     38
+    ],
+    "trim": [
+     20,
+     20,
+     20
+    ],
+    "accent": [
+     20,
+     20,
+     20
+    ]
+   },
+   "players": [
+    {
+     "name": "Ty Marchand",
+     "pos": "C",
+     "ratings": {
+      "speed": 93,
+      "shot_power": 56,
+      "shot_accuracy": 68,
+      "passing": 83,
+      "puck_control": 82,
+      "checking": 63,
+      "defense": 74,
+      "endurance": 78
+     },
+     "number": 50
+    },
+    {
+     "name": "Drew Caskey",
+     "pos": "LW",
+     "ratings": {
+      "speed": 87,
+      "shot_power": 88,
+      "shot_accuracy": 99,
+      "passing": 83,
+      "puck_control": 68,
+      "checking": 87,
+      "defense": 80,
+      "endurance": 92
+     },
+     "number": 98
+    },
+    {
+     "name": "Kurt Sorenson",
+     "pos": "RW",
+     "ratings": {
+      "speed": 82,
+      "shot_power": 84,
+      "shot_accuracy": 54,
+      "passing": 75,
+      "puck_control": 73,
+      "checking": 88,
+      "defense": 76,
+      "endurance": 88
+     },
+     "number": 58
+    },
+    {
+     "name": "Sam Grummet",
+     "pos": "C",
+     "ratings": {
+      "speed": 59,
+      "shot_power": 63,
+      "shot_accuracy": 70,
+      "passing": 81,
+      "puck_control": 81,
+      "checking": 71,
+      "defense": 51,
+      "endurance": 80
+     },
+     "number": 21
+    },
+    {
+     "name": "Drew Orlov",
+     "pos": "LW",
+     "ratings": {
+      "speed": 75,
+      "shot_power": 68,
+      "shot_accuracy": 92,
+      "passing": 81,
+      "puck_control": 93,
+      "checking": 72,
+      "defense": 63,
+      "endurance": 64
+     },
+     "number": 45
+    },
+    {
+     "name": "Kyle Hedberg",
+     "pos": "RW",
+     "ratings": {
+      "speed": 65,
+      "shot_power": 70,
+      "shot_accuracy": 85,
+      "passing": 70,
+      "puck_control": 74,
+      "checking": 99,
+      "defense": 55,
+      "endurance": 68
+     },
+     "number": 38
+    },
+    {
+     "name": "Kurt Grummet",
+     "pos": "C",
+     "ratings": {
+      "speed": 51,
+      "shot_power": 58,
+      "shot_accuracy": 57,
+      "passing": 64,
+      "puck_control": 65,
+      "checking": 71,
+      "defense": 64,
+      "endurance": 68
+     },
+     "number": 68
+    },
+    {
+     "name": "Gabe Mercier",
+     "pos": "LW",
+     "ratings": {
+      "speed": 60,
+      "shot_power": 68,
+      "shot_accuracy": 82,
+      "passing": 78,
+      "puck_control": 70,
+      "checking": 49,
+      "defense": 84,
+      "endurance": 55
+     },
+     "number": 76
+    },
+    {
+     "name": "Sven Cloutier",
+     "pos": "RW",
+     "ratings": {
+      "speed": 59,
+      "shot_power": 58,
+      "shot_accuracy": 75,
+      "passing": 71,
+      "puck_control": 81,
+      "checking": 56,
+      "defense": 87,
+      "endurance": 65
+     },
+     "number": 96
+    },
+    {
+     "name": "Rolf Dunmore",
+     "pos": "C",
+     "ratings": {
+      "speed": 59,
+      "shot_power": 60,
+      "shot_accuracy": 81,
+      "passing": 63,
+      "puck_control": 68,
+      "checking": 76,
+      "defense": 48,
+      "endurance": 50
+     },
+     "number": 34
+    },
+    {
+     "name": "Drew Iverson",
+     "pos": "LW",
+     "ratings": {
+      "speed": 88,
+      "shot_power": 48,
+      "shot_accuracy": 70,
+      "passing": 55,
+      "puck_control": 67,
+      "checking": 55,
+      "defense": 56,
+      "endurance": 72
+     },
+     "number": 74
+    },
+    {
+     "name": "Nils Iverson",
+     "pos": "RW",
+     "ratings": {
+      "speed": 61,
+      "shot_power": 48,
+      "shot_accuracy": 53,
+      "passing": 57,
+      "puck_control": 75,
+      "checking": 47,
+      "defense": 51,
+      "endurance": 52
+     },
+     "number": 4
+    },
+    {
+     "name": "Owen Engstrom",
+     "pos": "LD",
+     "ratings": {
+      "speed": 87,
+      "shot_power": 92,
+      "shot_accuracy": 59,
+      "passing": 86,
+      "puck_control": 84,
+      "checking": 73,
+      "defense": 66,
+      "endurance": 53
+     },
+     "number": 20
+    },
+    {
+     "name": "Sven Gillis",
+     "pos": "RD",
+     "ratings": {
+      "speed": 63,
+      "shot_power": 99,
+      "shot_accuracy": 55,
+      "passing": 89,
+      "puck_control": 82,
+      "checking": 57,
+      "defense": 96,
+      "endurance": 83
+     },
+     "number": 81
+    },
+    {
+     "name": "Jon Corrigan",
+     "pos": "LD",
+     "ratings": {
+      "speed": 81,
+      "shot_power": 74,
+      "shot_accuracy": 55,
+      "passing": 71,
+      "puck_control": 64,
+      "checking": 80,
+      "defense": 67,
+      "endurance": 69
+     },
+     "number": 11
+    },
+    {
+     "name": "Quinn Quist",
+     "pos": "RD",
+     "ratings": {
+      "speed": 63,
+      "shot_power": 74,
+      "shot_accuracy": 57,
+      "passing": 64,
+      "puck_control": 81,
+      "checking": 79,
+      "defense": 81,
+      "endurance": 64
+     },
+     "number": 51
+    },
+    {
+     "name": "Quinn Cloutier",
+     "pos": "LD",
+     "ratings": {
+      "speed": 67,
+      "shot_power": 68,
+      "shot_accuracy": 56,
+      "passing": 65,
+      "puck_control": 65,
+      "checking": 59,
+      "defense": 83,
+      "endurance": 79
+     },
+     "number": 49
+    },
+    {
+     "name": "Cole Oakley",
+     "pos": "RD",
+     "ratings": {
+      "speed": 79,
+      "shot_power": 58,
+      "shot_accuracy": 48,
+      "passing": 65,
+      "puck_control": 87,
+      "checking": 83,
+      "defense": 58,
+      "endurance": 66
+     },
+     "number": 41
+    },
+    {
+     "name": "Pete Rasko",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 79,
+      "positioning": 78,
+      "glove": 83,
+      "blocker": 80,
+      "rebound_control": 60,
+      "endurance": 91
+     },
+     "number": 1
+    },
+    {
+     "name": "Otto Holloway",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 75,
+      "positioning": 69,
+      "glove": 62,
+      "blocker": 81,
+      "rebound_control": 77,
+      "endurance": 77
+     },
+     "number": 33
+    }
+   ]
+  },
+  {
+   "id": "nyi",
+   "city": "New York",
+   "name": "Islanders",
+   "abbr": "NYI",
+   "colors": {
+    "home": [
+     0,
+     83,
+     155
+    ],
+    "trim": [
+     244,
+     125,
+     48
+    ],
+    "accent": [
+     0,
+     83,
+     155
+    ]
+   },
+   "players": [
+    {
+     "name": "Emil Mercier",
+     "pos": "C",
+     "ratings": {
+      "speed": 71,
+      "shot_power": 76,
+      "shot_accuracy": 61,
+      "passing": 53,
+      "puck_control": 88,
+      "checking": 58,
+      "defense": 70,
+      "endurance": 67
+     },
+     "number": 38
+    },
+    {
+     "name": "Nick Brisbois",
+     "pos": "LW",
+     "ratings": {
+      "speed": 62,
+      "shot_power": 72,
+      "shot_accuracy": 65,
+      "passing": 67,
+      "puck_control": 57,
+      "checking": 72,
+      "defense": 65,
+      "endurance": 57
+     },
+     "number": 56
+    },
+    {
+     "name": "Jake Jansky",
+     "pos": "RW",
+     "ratings": {
+      "speed": 50,
+      "shot_power": 80,
+      "shot_accuracy": 78,
+      "passing": 86,
+      "puck_control": 71,
+      "checking": 65,
+      "defense": 57,
+      "endurance": 55
+     },
+     "number": 49
+    },
+    {
+     "name": "Quinn Westergard",
+     "pos": "C",
+     "ratings": {
+      "speed": 56,
+      "shot_power": 59,
+      "shot_accuracy": 50,
+      "passing": 58,
+      "puck_control": 66,
+      "checking": 56,
+      "defense": 76,
+      "endurance": 65
+     },
+     "number": 27
+    },
+    {
+     "name": "Hugo Sorenson",
+     "pos": "LW",
+     "ratings": {
+      "speed": 68,
+      "shot_power": 62,
+      "shot_accuracy": 72,
+      "passing": 63,
+      "puck_control": 67,
+      "checking": 64,
+      "defense": 59,
+      "endurance": 48
+     },
+     "number": 5
+    },
+    {
+     "name": "Finn Vasko",
+     "pos": "RW",
+     "ratings": {
+      "speed": 66,
+      "shot_power": 59,
+      "shot_accuracy": 63,
+      "passing": 64,
+      "puck_control": 69,
+      "checking": 57,
+      "defense": 63,
+      "endurance": 68
+     },
+     "number": 44
+    },
+    {
+     "name": "Theo Tolliver",
+     "pos": "C",
+     "ratings": {
+      "speed": 59,
+      "shot_power": 42,
+      "shot_accuracy": 64,
+      "passing": 74,
+      "puck_control": 58,
+      "checking": 55,
+      "defense": 52,
+      "endurance": 62
+     },
+     "number": 42
+    },
+    {
+     "name": "Sven Renfrew",
+     "pos": "LW",
+     "ratings": {
+      "speed": 69,
+      "shot_power": 67,
+      "shot_accuracy": 62,
+      "passing": 46,
+      "puck_control": 74,
+      "checking": 62,
+      "defense": 55,
+      "endurance": 85
+     },
+     "number": 2
+    },
+    {
+     "name": "Ivan Barrow",
+     "pos": "RW",
+     "ratings": {
+      "speed": 61,
+      "shot_power": 43,
+      "shot_accuracy": 58,
+      "passing": 52,
+      "puck_control": 83,
+      "checking": 51,
+      "defense": 61,
+      "endurance": 50
+     },
+     "number": 17
+    },
+    {
+     "name": "Gus Dufresne",
+     "pos": "C",
+     "ratings": {
+      "speed": 41,
+      "shot_power": 40,
+      "shot_accuracy": 50,
+      "passing": 63,
+      "puck_control": 72,
+      "checking": 55,
+      "defense": 52,
+      "endurance": 40
+     },
+     "number": 23
+    },
+    {
+     "name": "Milo Dunmore",
+     "pos": "LW",
+     "ratings": {
+      "speed": 68,
+      "shot_power": 53,
+      "shot_accuracy": 67,
+      "passing": 63,
+      "puck_control": 53,
+      "checking": 57,
+      "defense": 58,
+      "endurance": 40
+     },
+     "number": 36
+    },
+    {
+     "name": "Sven Grummet",
+     "pos": "RW",
+     "ratings": {
+      "speed": 50,
+      "shot_power": 68,
+      "shot_accuracy": 61,
+      "passing": 47,
+      "puck_control": 43,
+      "checking": 57,
+      "defense": 52,
+      "endurance": 71
+     },
+     "number": 43
+    },
+    {
+     "name": "Cal Ekholt",
+     "pos": "LD",
+     "ratings": {
+      "speed": 58,
+      "shot_power": 68,
+      "shot_accuracy": 54,
+      "passing": 71,
+      "puck_control": 71,
+      "checking": 61,
+      "defense": 85,
+      "endurance": 57
+     },
+     "number": 51
+    },
+    {
+     "name": "Gus Strand",
+     "pos": "RD",
+     "ratings": {
+      "speed": 72,
+      "shot_power": 68,
+      "shot_accuracy": 61,
+      "passing": 58,
+      "puck_control": 40,
+      "checking": 65,
+      "defense": 55,
+      "endurance": 79
+     },
+     "number": 45
+    },
+    {
+     "name": "Vic Yarrow",
+     "pos": "LD",
+     "ratings": {
+      "speed": 55,
+      "shot_power": 79,
+      "shot_accuracy": 52,
+      "passing": 77,
+      "puck_control": 59,
+      "checking": 57,
+      "defense": 80,
+      "endurance": 70
+     },
+     "number": 41
+    },
+    {
+     "name": "Theo Ulven",
+     "pos": "RD",
+     "ratings": {
+      "speed": 75,
+      "shot_power": 55,
+      "shot_accuracy": 40,
+      "passing": 70,
+      "puck_control": 61,
+      "checking": 61,
+      "defense": 76,
+      "endurance": 71
+     },
+     "number": 62
+    },
+    {
+     "name": "Finn Mercier",
+     "pos": "LD",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 55,
+      "shot_accuracy": 40,
+      "passing": 57,
+      "puck_control": 69,
+      "checking": 52,
+      "defense": 77,
+      "endurance": 68
+     },
+     "number": 79
+    },
+    {
+     "name": "Jon Fenwick",
+     "pos": "RD",
+     "ratings": {
+      "speed": 47,
+      "shot_power": 44,
+      "shot_accuracy": 40,
+      "passing": 72,
+      "puck_control": 61,
+      "checking": 59,
+      "defense": 77,
+      "endurance": 59
+     },
+     "number": 37
+    },
+    {
+     "name": "Ty Brisbois",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 68,
+      "positioning": 63,
+      "glove": 71,
+      "blocker": 67,
+      "rebound_control": 72,
+      "endurance": 61
+     },
+     "number": 30
+    },
+    {
+     "name": "Otto Paquin",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 59,
+      "positioning": 60,
+      "glove": 53,
+      "blocker": 66,
+      "rebound_control": 51,
+      "endurance": 61
+     },
+     "number": 34
+    }
+   ]
+  },
+  {
+   "id": "nyr",
+   "city": "New York",
+   "name": "Rangers",
+   "abbr": "NYR",
+   "colors": {
+    "home": [
+     0,
+     56,
+     168
+    ],
+    "trim": [
+     206,
+     17,
+     38
+    ],
+    "accent": [
+     0,
+     56,
+     168
+    ]
+   },
+   "players": [
+    {
+     "name": "Quinn Fenwick",
+     "pos": "C",
+     "ratings": {
+      "speed": 53,
+      "shot_power": 45,
+      "shot_accuracy": 73,
+      "passing": 64,
+      "puck_control": 65,
+      "checking": 83,
+      "defense": 50,
+      "endurance": 77
+     },
+     "number": 82
+    },
+    {
+     "name": "Owen Dufresne",
+     "pos": "LW",
+     "ratings": {
+      "speed": 63,
+      "shot_power": 74,
+      "shot_accuracy": 67,
+      "passing": 68,
+      "puck_control": 69,
+      "checking": 88,
+      "defense": 66,
+      "endurance": 64
+     },
+     "number": 45
+    },
+    {
+     "name": "Gus Ahlberg",
+     "pos": "RW",
+     "ratings": {
+      "speed": 50,
+      "shot_power": 61,
+      "shot_accuracy": 76,
+      "passing": 72,
+      "puck_control": 79,
+      "checking": 57,
+      "defense": 65,
+      "endurance": 60
+     },
+     "number": 51
+    },
+    {
+     "name": "Rolf Lindell",
+     "pos": "C",
+     "ratings": {
+      "speed": 61,
+      "shot_power": 71,
+      "shot_accuracy": 58,
+      "passing": 64,
+      "puck_control": 52,
+      "checking": 65,
+      "defense": 54,
+      "endurance": 68
+     },
+     "number": 41
+    },
+    {
+     "name": "Kurt Strand",
+     "pos": "LW",
+     "ratings": {
+      "speed": 51,
+      "shot_power": 65,
+      "shot_accuracy": 63,
+      "passing": 49,
+      "puck_control": 62,
+      "checking": 88,
+      "defense": 61,
+      "endurance": 61
+     },
+     "number": 47
+    },
+    {
+     "name": "Nils Fenwick",
+     "pos": "RW",
+     "ratings": {
+      "speed": 65,
+      "shot_power": 52,
+      "shot_accuracy": 61,
+      "passing": 66,
+      "puck_control": 71,
+      "checking": 71,
+      "defense": 70,
+      "endurance": 68
+     },
+     "number": 32
+    },
+    {
+     "name": "Otto Grummet",
+     "pos": "C",
+     "ratings": {
+      "speed": 57,
+      "shot_power": 41,
+      "shot_accuracy": 42,
+      "passing": 68,
+      "puck_control": 57,
+      "checking": 68,
+      "defense": 54,
+      "endurance": 65
+     },
+     "number": 80
+    },
+    {
+     "name": "Kyle Kowal",
+     "pos": "LW",
+     "ratings": {
+      "speed": 48,
+      "shot_power": 58,
+      "shot_accuracy": 50,
+      "passing": 66,
+      "puck_control": 65,
+      "checking": 75,
+      "defense": 64,
+      "endurance": 51
+     },
+     "number": 81
+    },
+    {
+     "name": "Reid Vandal",
+     "pos": "RW",
+     "ratings": {
+      "speed": 67,
+      "shot_power": 67,
+      "shot_accuracy": 61,
+      "passing": 74,
+      "puck_control": 72,
+      "checking": 56,
+      "defense": 67,
+      "endurance": 59
+     },
+     "number": 66
+    },
+    {
+     "name": "Liam Cloutier",
+     "pos": "C",
+     "ratings": {
+      "speed": 56,
+      "shot_power": 65,
+      "shot_accuracy": 64,
+      "passing": 54,
+      "puck_control": 44,
+      "checking": 40,
+      "defense": 44,
+      "endurance": 57
+     },
+     "number": 8
+    },
+    {
+     "name": "Lars Zeller",
+     "pos": "LW",
+     "ratings": {
+      "speed": 60,
+      "shot_power": 40,
+      "shot_accuracy": 63,
+      "passing": 55,
+      "puck_control": 61,
+      "checking": 46,
+      "defense": 61,
+      "endurance": 41
+     },
+     "number": 2
+    },
+    {
+     "name": "Abe Quist",
+     "pos": "RW",
+     "ratings": {
+      "speed": 56,
+      "shot_power": 60,
+      "shot_accuracy": 52,
+      "passing": 40,
+      "puck_control": 40,
+      "checking": 51,
+      "defense": 58,
+      "endurance": 40
+     },
+     "number": 37
+    },
+    {
+     "name": "Sven Tolliver",
+     "pos": "LD",
+     "ratings": {
+      "speed": 69,
+      "shot_power": 71,
+      "shot_accuracy": 61,
+      "passing": 70,
+      "puck_control": 89,
+      "checking": 68,
+      "defense": 88,
+      "endurance": 77
+     },
+     "number": 87
+    },
+    {
+     "name": "Dane Caskey",
+     "pos": "RD",
+     "ratings": {
+      "speed": 46,
+      "shot_power": 79,
+      "shot_accuracy": 54,
+      "passing": 85,
+      "puck_control": 49,
+      "checking": 71,
+      "defense": 54,
+      "endurance": 63
+     },
+     "number": 86
+    },
+    {
+     "name": "Nils Barrow",
+     "pos": "LD",
+     "ratings": {
+      "speed": 66,
+      "shot_power": 51,
+      "shot_accuracy": 40,
+      "passing": 56,
+      "puck_control": 58,
+      "checking": 80,
+      "defense": 63,
+      "endurance": 58
+     },
+     "number": 18
+    },
+    {
+     "name": "Ben Pellerin",
+     "pos": "RD",
+     "ratings": {
+      "speed": 52,
+      "shot_power": 50,
+      "shot_accuracy": 45,
+      "passing": 72,
+      "puck_control": 66,
+      "checking": 56,
+      "defense": 82,
+      "endurance": 41
+     },
+     "number": 38
+    },
+    {
+     "name": "Paul Strand",
+     "pos": "LD",
+     "ratings": {
+      "speed": 45,
+      "shot_power": 71,
+      "shot_accuracy": 49,
+      "passing": 63,
+      "puck_control": 67,
+      "checking": 67,
+      "defense": 68,
+      "endurance": 65
+     },
+     "number": 68
+    },
+    {
+     "name": "Ben Norberg",
+     "pos": "RD",
+     "ratings": {
+      "speed": 44,
+      "shot_power": 50,
+      "shot_accuracy": 58,
+      "passing": 59,
+      "puck_control": 53,
+      "checking": 40,
+      "defense": 62,
+      "endurance": 57
+     },
+     "number": 27
+    },
+    {
+     "name": "Gabe Gillis",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 67,
+      "positioning": 79,
+      "glove": 74,
+      "blocker": 63,
+      "rebound_control": 77,
+      "endurance": 61
+     },
+     "number": 35
+    },
+    {
+     "name": "Abe Ekholt",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 63,
+      "positioning": 75,
+      "glove": 76,
+      "blocker": 70,
+      "rebound_control": 60,
+      "endurance": 57
+     },
+     "number": 29
+    }
+   ]
+  },
+  {
+   "id": "ott",
+   "city": "Ottawa",
+   "name": "Senators",
+   "abbr": "OTT",
+   "colors": {
+    "home": [
+     200,
+     16,
+     46
+    ],
+    "trim": [
+     194,
+     145,
+     44
+    ],
+    "accent": [
+     20,
+     20,
+     20
+    ]
+   },
+   "players": [
+    {
+     "name": "Pete Tolliver",
+     "pos": "C",
+     "ratings": {
+      "speed": 75,
+      "shot_power": 64,
+      "shot_accuracy": 80,
+      "passing": 65,
+      "puck_control": 58,
+      "checking": 60,
+      "defense": 55,
+      "endurance": 79
+     },
+     "number": 43
+    },
+    {
+     "name": "Reid Grummet",
+     "pos": "LW",
+     "ratings": {
+      "speed": 73,
+      "shot_power": 62,
+      "shot_accuracy": 57,
+      "passing": 56,
+      "puck_control": 67,
+      "checking": 55,
+      "defense": 83,
+      "endurance": 88
+     },
+     "number": 67
+    },
+    {
+     "name": "Vic Haldane",
+     "pos": "RW",
+     "ratings": {
+      "speed": 70,
+      "shot_power": 75,
+      "shot_accuracy": 84,
+      "passing": 64,
+      "puck_control": 73,
+      "checking": 71,
+      "defense": 68,
+      "endurance": 89
+     },
+     "number": 18
+    },
+    {
+     "name": "Alex Oakley",
+     "pos": "C",
+     "ratings": {
+      "speed": 57,
+      "shot_power": 66,
+      "shot_accuracy": 70,
+      "passing": 66,
+      "puck_control": 80,
+      "checking": 46,
+      "defense": 52,
+      "endurance": 75
+     },
+     "number": 12
+    },
+    {
+     "name": "Mats Tolliver",
+     "pos": "LW",
+     "ratings": {
+      "speed": 65,
+      "shot_power": 68,
+      "shot_accuracy": 79,
+      "passing": 64,
+      "puck_control": 79,
+      "checking": 72,
+      "defense": 69,
+      "endurance": 66
+     },
+     "number": 68
+    },
+    {
+     "name": "Nils Vandal",
+     "pos": "RW",
+     "ratings": {
+      "speed": 68,
+      "shot_power": 65,
+      "shot_accuracy": 75,
+      "passing": 64,
+      "puck_control": 73,
+      "checking": 53,
+      "defense": 70,
+      "endurance": 78
+     },
+     "number": 89
+    },
+    {
+     "name": "Owen Yarrow",
+     "pos": "C",
+     "ratings": {
+      "speed": 53,
+      "shot_power": 59,
+      "shot_accuracy": 81,
+      "passing": 73,
+      "puck_control": 69,
+      "checking": 55,
+      "defense": 55,
+      "endurance": 77
+     },
+     "number": 9
+    },
+    {
+     "name": "Vic Tolliver",
+     "pos": "LW",
+     "ratings": {
+      "speed": 65,
+      "shot_power": 56,
+      "shot_accuracy": 49,
+      "passing": 74,
+      "puck_control": 45,
+      "checking": 53,
+      "defense": 59,
+      "endurance": 74
+     },
+     "number": 95
+    },
+    {
+     "name": "Kyle Delorme",
+     "pos": "RW",
+     "ratings": {
+      "speed": 62,
+      "shot_power": 59,
+      "shot_accuracy": 53,
+      "passing": 55,
+      "puck_control": 53,
+      "checking": 58,
+      "defense": 49,
+      "endurance": 72
+     },
+     "number": 31
+    },
+    {
+     "name": "Cole Whitlock",
+     "pos": "C",
+     "ratings": {
+      "speed": 72,
+      "shot_power": 66,
+      "shot_accuracy": 71,
+      "passing": 49,
+      "puck_control": 54,
+      "checking": 61,
+      "defense": 63,
+      "endurance": 51
+     },
+     "number": 86
+    },
+    {
+     "name": "Hank Delorme",
+     "pos": "LW",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 62,
+      "shot_accuracy": 69,
+      "passing": 49,
+      "puck_control": 54,
+      "checking": 66,
+      "defense": 47,
+      "endurance": 67
+     },
+     "number": 23
+    },
+    {
+     "name": "Otto Norberg",
+     "pos": "RW",
+     "ratings": {
+      "speed": 71,
+      "shot_power": 70,
+      "shot_accuracy": 63,
+      "passing": 62,
+      "puck_control": 59,
+      "checking": 62,
+      "defense": 57,
+      "endurance": 62
+     },
+     "number": 90
+    },
+    {
+     "name": "Pete Barrow",
+     "pos": "LD",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 84,
+      "shot_accuracy": 57,
+      "passing": 71,
+      "puck_control": 83,
+      "checking": 75,
+      "defense": 49,
+      "endurance": 76
+     },
+     "number": 63
+    },
+    {
+     "name": "Hank Barrow",
+     "pos": "RD",
+     "ratings": {
+      "speed": 61,
+      "shot_power": 70,
+      "shot_accuracy": 63,
+      "passing": 65,
+      "puck_control": 65,
+      "checking": 82,
+      "defense": 95,
+      "endurance": 59
+     },
+     "number": 87
+    },
+    {
+     "name": "Reid Quist",
+     "pos": "LD",
+     "ratings": {
+      "speed": 58,
+      "shot_power": 71,
+      "shot_accuracy": 68,
+      "passing": 67,
+      "puck_control": 68,
+      "checking": 67,
+      "defense": 70,
+      "endurance": 63
+     },
+     "number": 81
+    },
+    {
+     "name": "Reid Orlov",
+     "pos": "RD",
+     "ratings": {
+      "speed": 84,
+      "shot_power": 61,
+      "shot_accuracy": 66,
+      "passing": 61,
+      "puck_control": 64,
+      "checking": 79,
+      "defense": 77,
+      "endurance": 67
+     },
+     "number": 36
+    },
+    {
+     "name": "Alex Brunell",
+     "pos": "LD",
+     "ratings": {
+      "speed": 73,
+      "shot_power": 54,
+      "shot_accuracy": 65,
+      "passing": 51,
+      "puck_control": 70,
+      "checking": 78,
+      "defense": 63,
+      "endurance": 42
+     },
+     "number": 10
+    },
+    {
+     "name": "Nick Gillis",
+     "pos": "RD",
+     "ratings": {
+      "speed": 83,
+      "shot_power": 58,
+      "shot_accuracy": 49,
+      "passing": 65,
+      "puck_control": 59,
+      "checking": 61,
+      "defense": 45,
+      "endurance": 69
+     },
+     "number": 20
+    },
+    {
+     "name": "Dane Whitlock",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 66,
+      "positioning": 73,
+      "glove": 72,
+      "blocker": 72,
+      "rebound_control": 79,
+      "endurance": 79
+     },
+     "number": 1
+    },
+    {
+     "name": "Emil Vasko",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 64,
+      "positioning": 55,
+      "glove": 63,
+      "blocker": 66,
+      "rebound_control": 61,
+      "endurance": 56
+     },
+     "number": 34
+    }
+   ]
+  },
+  {
+   "id": "phi",
+   "city": "Philadelphia",
+   "name": "Flyers",
+   "abbr": "PHI",
+   "colors": {
+    "home": [
+     247,
+     73,
+     2
+    ],
+    "trim": [
+     20,
+     20,
+     20
+    ],
+    "accent": [
+     20,
+     20,
+     20
+    ]
+   },
+   "players": [
+    {
+     "name": "Milo Renfrew",
+     "pos": "C",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 74,
+      "shot_accuracy": 65,
+      "passing": 77,
+      "puck_control": 86,
+      "checking": 60,
+      "defense": 71,
+      "endurance": 54
+     },
+     "number": 90
+    },
+    {
+     "name": "Liam Strand",
+     "pos": "LW",
+     "ratings": {
+      "speed": 66,
+      "shot_power": 69,
+      "shot_accuracy": 68,
+      "passing": 94,
+      "puck_control": 70,
+      "checking": 82,
+      "defense": 60,
+      "endurance": 83
+     },
+     "number": 29
+    },
+    {
+     "name": "Paul Whitlock",
+     "pos": "RW",
+     "ratings": {
+      "speed": 60,
+      "shot_power": 67,
+      "shot_accuracy": 75,
+      "passing": 68,
+      "puck_control": 75,
+      "checking": 74,
+      "defense": 84,
+      "endurance": 73
+     },
+     "number": 28
+    },
+    {
+     "name": "Hank Quist",
+     "pos": "C",
+     "ratings": {
+      "speed": 65,
+      "shot_power": 56,
+      "shot_accuracy": 66,
+      "passing": 69,
+      "puck_control": 73,
+      "checking": 66,
+      "defense": 58,
+      "endurance": 58
+     },
+     "number": 98
+    },
+    {
+     "name": "Drew Ekholt",
+     "pos": "LW",
+     "ratings": {
+      "speed": 45,
+      "shot_power": 66,
+      "shot_accuracy": 69,
+      "passing": 67,
+      "puck_control": 42,
+      "checking": 69,
+      "defense": 64,
+      "endurance": 60
+     },
+     "number": 25
+    },
+    {
+     "name": "Eli Vandal",
+     "pos": "RW",
+     "ratings": {
+      "speed": 65,
+      "shot_power": 68,
+      "shot_accuracy": 61,
+      "passing": 61,
+      "puck_control": 54,
+      "checking": 40,
+      "defense": 67,
+      "endurance": 67
+     },
+     "number": 91
+    },
+    {
+     "name": "Theo Lindell",
+     "pos": "C",
+     "ratings": {
+      "speed": 81,
+      "shot_power": 70,
+      "shot_accuracy": 59,
+      "passing": 65,
+      "puck_control": 72,
+      "checking": 58,
+      "defense": 66,
+      "endurance": 54
+     },
+     "number": 60
+    },
+    {
+     "name": "Paul Jarvi",
+     "pos": "LW",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 52,
+      "shot_accuracy": 64,
+      "passing": 64,
+      "puck_control": 40,
+      "checking": 80,
+      "defense": 67,
+      "endurance": 77
+     },
+     "number": 51
+    },
+    {
+     "name": "Eli Rasko",
+     "pos": "RW",
+     "ratings": {
+      "speed": 56,
+      "shot_power": 62,
+      "shot_accuracy": 73,
+      "passing": 78,
+      "puck_control": 69,
+      "checking": 54,
+      "defense": 62,
+      "endurance": 58
+     },
+     "number": 70
+    },
+    {
+     "name": "Cole Kowal",
+     "pos": "C",
+     "ratings": {
+      "speed": 47,
+      "shot_power": 58,
+      "shot_accuracy": 64,
+      "passing": 72,
+      "puck_control": 52,
+      "checking": 62,
+      "defense": 44,
+      "endurance": 44
+     },
+     "number": 68
+    },
+    {
+     "name": "Sven Hedberg",
+     "pos": "LW",
+     "ratings": {
+      "speed": 43,
+      "shot_power": 56,
+      "shot_accuracy": 77,
+      "passing": 56,
+      "puck_control": 63,
+      "checking": 46,
+      "defense": 66,
+      "endurance": 49
+     },
+     "number": 17
+    },
+    {
+     "name": "Mats Kowal",
+     "pos": "RW",
+     "ratings": {
+      "speed": 61,
+      "shot_power": 47,
+      "shot_accuracy": 64,
+      "passing": 67,
+      "puck_control": 70,
+      "checking": 52,
+      "defense": 49,
+      "endurance": 61
+     },
+     "number": 71
+    },
+    {
+     "name": "Eli Kowal",
+     "pos": "LD",
+     "ratings": {
+      "speed": 75,
+      "shot_power": 52,
+      "shot_accuracy": 83,
+      "passing": 62,
+      "puck_control": 49,
+      "checking": 70,
+      "defense": 77,
+      "endurance": 60
+     },
+     "number": 66
+    },
+    {
+     "name": "Rolf Oakley",
+     "pos": "RD",
+     "ratings": {
+      "speed": 71,
+      "shot_power": 68,
+      "shot_accuracy": 80,
+      "passing": 85,
+      "puck_control": 83,
+      "checking": 68,
+      "defense": 64,
+      "endurance": 76
+     },
+     "number": 57
+    },
+    {
+     "name": "Cole Delorme",
+     "pos": "LD",
+     "ratings": {
+      "speed": 66,
+      "shot_power": 85,
+      "shot_accuracy": 40,
+      "passing": 65,
+      "puck_control": 72,
+      "checking": 63,
+      "defense": 63,
+      "endurance": 64
+     },
+     "number": 10
+    },
+    {
+     "name": "Cal Jansky",
+     "pos": "RD",
+     "ratings": {
+      "speed": 60,
+      "shot_power": 77,
+      "shot_accuracy": 49,
+      "passing": 84,
+      "puck_control": 63,
+      "checking": 79,
+      "defense": 72,
+      "endurance": 71
+     },
+     "number": 52
+    },
+    {
+     "name": "Emil Norberg",
+     "pos": "LD",
+     "ratings": {
+      "speed": 65,
+      "shot_power": 46,
+      "shot_accuracy": 65,
+      "passing": 55,
+      "puck_control": 63,
+      "checking": 68,
+      "defense": 77,
+      "endurance": 51
+     },
+     "number": 72
+    },
+    {
+     "name": "Zach Cloutier",
+     "pos": "RD",
+     "ratings": {
+      "speed": 55,
+      "shot_power": 42,
+      "shot_accuracy": 49,
+      "passing": 57,
+      "puck_control": 47,
+      "checking": 55,
+      "defense": 70,
+      "endurance": 64
+     },
+     "number": 36
+    },
+    {
+     "name": "Sam Strand",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 78,
+      "positioning": 75,
+      "glove": 68,
+      "blocker": 83,
+      "rebound_control": 68,
+      "endurance": 66
+     },
+     "number": 35
+    },
+    {
+     "name": "Zach Zeller",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 71,
+      "positioning": 53,
+      "glove": 71,
+      "blocker": 85,
+      "rebound_control": 51,
+      "endurance": 54
+     },
+     "number": 40
+    }
+   ]
+  },
+  {
+   "id": "pit",
+   "city": "Pittsburgh",
+   "name": "Penguins",
+   "abbr": "PIT",
+   "colors": {
+    "home": [
+     20,
+     20,
+     20
+    ],
+    "trim": [
+     252,
+     181,
+     20
+    ],
+    "accent": [
+     20,
+     20,
+     20
+    ]
+   },
+   "players": [
+    {
+     "name": "Kyle Farrow",
+     "pos": "C",
+     "ratings": {
+      "speed": 85,
+      "shot_power": 62,
+      "shot_accuracy": 77,
+      "passing": 73,
+      "puck_control": 77,
+      "checking": 73,
+      "defense": 61,
+      "endurance": 88
+     },
+     "number": 19
+    },
+    {
+     "name": "Ivan Orlov",
+     "pos": "LW",
+     "ratings": {
+      "speed": 87,
+      "shot_power": 70,
+      "shot_accuracy": 78,
+      "passing": 81,
+      "puck_control": 77,
+      "checking": 69,
+      "defense": 65,
+      "endurance": 69
+     },
+     "number": 32
+    },
+    {
+     "name": "Ty Farrow",
+     "pos": "RW",
+     "ratings": {
+      "speed": 80,
+      "shot_power": 76,
+      "shot_accuracy": 79,
+      "passing": 84,
+      "puck_control": 84,
+      "checking": 66,
+      "defense": 58,
+      "endurance": 80
+     },
+     "number": 97
+    },
+    {
+     "name": "Zach Iverson",
+     "pos": "C",
+     "ratings": {
+      "speed": 77,
+      "shot_power": 73,
+      "shot_accuracy": 54,
+      "passing": 86,
+      "puck_control": 84,
+      "checking": 68,
+      "defense": 59,
+      "endurance": 63
+     },
+     "number": 95
+    },
+    {
+     "name": "Wes Vandal",
+     "pos": "LW",
+     "ratings": {
+      "speed": 77,
+      "shot_power": 61,
+      "shot_accuracy": 71,
+      "passing": 68,
+      "puck_control": 72,
+      "checking": 82,
+      "defense": 69,
+      "endurance": 87
+     },
+     "number": 56
+    },
+    {
+     "name": "Hugo Brunell",
+     "pos": "RW",
+     "ratings": {
+      "speed": 66,
+      "shot_power": 61,
+      "shot_accuracy": 72,
+      "passing": 81,
+      "puck_control": 64,
+      "checking": 73,
+      "defense": 78,
+      "endurance": 59
+     },
+     "number": 77
+    },
+    {
+     "name": "Ivan Dufresne",
+     "pos": "C",
+     "ratings": {
+      "speed": 61,
+      "shot_power": 69,
+      "shot_accuracy": 57,
+      "passing": 61,
+      "puck_control": 75,
+      "checking": 50,
+      "defense": 70,
+      "endurance": 57
+     },
+     "number": 43
+    },
+    {
+     "name": "Gus Kowal",
+     "pos": "LW",
+     "ratings": {
+      "speed": 63,
+      "shot_power": 64,
+      "shot_accuracy": 99,
+      "passing": 57,
+      "puck_control": 63,
+      "checking": 52,
+      "defense": 54,
+      "endurance": 69
+     },
+     "number": 8
+    },
+    {
+     "name": "Paul Paquin",
+     "pos": "RW",
+     "ratings": {
+      "speed": 54,
+      "shot_power": 53,
+      "shot_accuracy": 71,
+      "passing": 54,
+      "puck_control": 78,
+      "checking": 58,
+      "defense": 60,
+      "endurance": 61
+     },
+     "number": 29
+    },
+    {
+     "name": "Lars Corrigan",
+     "pos": "C",
+     "ratings": {
+      "speed": 55,
+      "shot_power": 80,
+      "shot_accuracy": 50,
+      "passing": 40,
+      "puck_control": 52,
+      "checking": 52,
+      "defense": 40,
+      "endurance": 62
+     },
+     "number": 46
+    },
+    {
+     "name": "Ivan Iverson",
+     "pos": "LW",
+     "ratings": {
+      "speed": 51,
+      "shot_power": 63,
+      "shot_accuracy": 58,
+      "passing": 51,
+      "puck_control": 68,
+      "checking": 52,
+      "defense": 40,
+      "endurance": 61
+     },
+     "number": 41
+    },
+    {
+     "name": "Bo Haldane",
+     "pos": "RW",
+     "ratings": {
+      "speed": 55,
+      "shot_power": 44,
+      "shot_accuracy": 63,
+      "passing": 56,
+      "puck_control": 67,
+      "checking": 49,
+      "defense": 53,
+      "endurance": 51
+     },
+     "number": 15
+    },
+    {
+     "name": "Theo Engstrom",
+     "pos": "LD",
+     "ratings": {
+      "speed": 78,
+      "shot_power": 72,
+      "shot_accuracy": 50,
+      "passing": 50,
+      "puck_control": 70,
+      "checking": 79,
+      "defense": 72,
+      "endurance": 60
+     },
+     "number": 70
+    },
+    {
+     "name": "Mats Strand",
+     "pos": "RD",
+     "ratings": {
+      "speed": 61,
+      "shot_power": 70,
+      "shot_accuracy": 58,
+      "passing": 84,
+      "puck_control": 67,
+      "checking": 71,
+      "defense": 90,
+      "endurance": 81
+     },
+     "number": 93
+    },
+    {
+     "name": "Paul Vasko",
+     "pos": "LD",
+     "ratings": {
+      "speed": 55,
+      "shot_power": 71,
+      "shot_accuracy": 56,
+      "passing": 86,
+      "puck_control": 40,
+      "checking": 73,
+      "defense": 62,
+      "endurance": 77
+     },
+     "number": 85
+    },
+    {
+     "name": "Zach Jansky",
+     "pos": "RD",
+     "ratings": {
+      "speed": 66,
+      "shot_power": 47,
+      "shot_accuracy": 59,
+      "passing": 84,
+      "puck_control": 58,
+      "checking": 50,
+      "defense": 72,
+      "endurance": 52
+     },
+     "number": 64
+    },
+    {
+     "name": "Eli Iverson",
+     "pos": "LD",
+     "ratings": {
+      "speed": 52,
+      "shot_power": 53,
+      "shot_accuracy": 74,
+      "passing": 62,
+      "puck_control": 68,
+      "checking": 68,
+      "defense": 75,
+      "endurance": 67
+     },
+     "number": 80
+    },
+    {
+     "name": "Nick Orlov",
+     "pos": "RD",
+     "ratings": {
+      "speed": 56,
+      "shot_power": 69,
+      "shot_accuracy": 40,
+      "passing": 74,
+      "puck_control": 72,
+      "checking": 66,
+      "defense": 74,
+      "endurance": 41
+     },
+     "number": 13
+    },
+    {
+     "name": "Mats Rasko",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 84,
+      "positioning": 77,
+      "glove": 70,
+      "blocker": 71,
+      "rebound_control": 89,
+      "endurance": 84
+     },
+     "number": 31
+    },
+    {
+     "name": "Bo Whitlock",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 59,
+      "positioning": 73,
+      "glove": 65,
+      "blocker": 69,
+      "rebound_control": 48,
+      "endurance": 57
+     },
+     "number": 40
+    }
+   ]
+  },
+  {
+   "id": "sjs",
+   "city": "San Jose",
+   "name": "Sharks",
+   "abbr": "SJS",
+   "colors": {
+    "home": [
+     0,
+     109,
+     117
+    ],
+    "trim": [
+     20,
+     20,
+     20
+    ],
+    "accent": [
+     20,
+     20,
+     20
+    ]
+   },
+   "players": [
+    {
+     "name": "Rolf Yarrow",
+     "pos": "C",
+     "ratings": {
+      "speed": 80,
+      "shot_power": 82,
+      "shot_accuracy": 84,
+      "passing": 88,
+      "puck_control": 90,
+      "checking": 74,
+      "defense": 73,
+      "endurance": 70
+     },
+     "number": 65
+    },
+    {
+     "name": "Hugo Barrow",
+     "pos": "LW",
+     "ratings": {
+      "speed": 99,
+      "shot_power": 74,
+      "shot_accuracy": 70,
+      "passing": 87,
+      "puck_control": 78,
+      "checking": 71,
+      "defense": 89,
+      "endurance": 77
+     },
+     "number": 59
+    },
+    {
+     "name": "Jon Thibault",
+     "pos": "RW",
+     "ratings": {
+      "speed": 72,
+      "shot_power": 66,
+      "shot_accuracy": 73,
+      "passing": 75,
+      "puck_control": 83,
+      "checking": 61,
+      "defense": 81,
+      "endurance": 83
+     },
+     "number": 73
+    },
+    {
+     "name": "Emil Delorme",
+     "pos": "C",
+     "ratings": {
+      "speed": 76,
+      "shot_power": 80,
+      "shot_accuracy": 93,
+      "passing": 73,
+      "puck_control": 78,
+      "checking": 86,
+      "defense": 82,
+      "endurance": 58
+     },
+     "number": 51
+    },
+    {
+     "name": "Gabe Rasko",
+     "pos": "LW",
+     "ratings": {
+      "speed": 88,
+      "shot_power": 61,
+      "shot_accuracy": 96,
+      "passing": 68,
+      "puck_control": 82,
+      "checking": 72,
+      "defense": 80,
+      "endurance": 67
+     },
+     "number": 36
+    },
+    {
+     "name": "Gabe Brunell",
+     "pos": "RW",
+     "ratings": {
+      "speed": 56,
+      "shot_power": 71,
+      "shot_accuracy": 73,
+      "passing": 53,
+      "puck_control": 63,
+      "checking": 80,
+      "defense": 64,
+      "endurance": 57
+     },
+     "number": 17
+    },
+    {
+     "name": "Lars Falk",
+     "pos": "C",
+     "ratings": {
+      "speed": 76,
+      "shot_power": 58,
+      "shot_accuracy": 69,
+      "passing": 57,
+      "puck_control": 73,
+      "checking": 85,
+      "defense": 75,
+      "endurance": 58
+     },
+     "number": 26
+    },
+    {
+     "name": "Alex Jarvi",
+     "pos": "LW",
+     "ratings": {
+      "speed": 71,
+      "shot_power": 66,
+      "shot_accuracy": 82,
+      "passing": 71,
+      "puck_control": 62,
+      "checking": 70,
+      "defense": 62,
+      "endurance": 54
+     },
+     "number": 71
+    },
+    {
+     "name": "Emil Holloway",
+     "pos": "RW",
+     "ratings": {
+      "speed": 74,
+      "shot_power": 55,
+      "shot_accuracy": 72,
+      "passing": 56,
+      "puck_control": 72,
+      "checking": 60,
+      "defense": 54,
+      "endurance": 67
+     },
+     "number": 15
+    },
+    {
+     "name": "Gus Thibault",
+     "pos": "C",
+     "ratings": {
+      "speed": 54,
+      "shot_power": 66,
+      "shot_accuracy": 69,
+      "passing": 79,
+      "puck_control": 68,
+      "checking": 55,
+      "defense": 62,
+      "endurance": 61
+     },
+     "number": 76
+    },
+    {
+     "name": "Lars Delorme",
+     "pos": "LW",
+     "ratings": {
+      "speed": 61,
+      "shot_power": 53,
+      "shot_accuracy": 77,
+      "passing": 72,
+      "puck_control": 65,
+      "checking": 65,
+      "defense": 65,
+      "endurance": 82
+     },
+     "number": 9
+    },
+    {
+     "name": "Hugo Renfrew",
+     "pos": "RW",
+     "ratings": {
+      "speed": 80,
+      "shot_power": 45,
+      "shot_accuracy": 66,
+      "passing": 69,
+      "puck_control": 79,
+      "checking": 50,
+      "defense": 57,
+      "endurance": 64
+     },
+     "number": 74
+    },
+    {
+     "name": "Liam Orlov",
+     "pos": "LD",
+     "ratings": {
+      "speed": 95,
+      "shot_power": 90,
+      "shot_accuracy": 62,
+      "passing": 81,
+      "puck_control": 74,
+      "checking": 67,
+      "defense": 95,
+      "endurance": 60
+     },
+     "number": 94
+    },
+    {
+     "name": "Sven Delorme",
+     "pos": "RD",
+     "ratings": {
+      "speed": 60,
+      "shot_power": 80,
+      "shot_accuracy": 75,
+      "passing": 80,
+      "puck_control": 79,
+      "checking": 79,
+      "defense": 79,
+      "endurance": 80
+     },
+     "number": 7
+    },
+    {
+     "name": "Ivan Gillis",
+     "pos": "LD",
+     "ratings": {
+      "speed": 56,
+      "shot_power": 52,
+      "shot_accuracy": 52,
+      "passing": 67,
+      "puck_control": 70,
+      "checking": 86,
+      "defense": 71,
+      "endurance": 61
+     },
+     "number": 43
+    },
+    {
+     "name": "Dane Haldane",
+     "pos": "RD",
+     "ratings": {
+      "speed": 61,
+      "shot_power": 59,
+      "shot_accuracy": 53,
+      "passing": 69,
+      "puck_control": 64,
+      "checking": 77,
+      "defense": 88,
+      "endurance": 73
+     },
+     "number": 72
+    },
+    {
+     "name": "Hugo Tolliver",
+     "pos": "LD",
+     "ratings": {
+      "speed": 58,
+      "shot_power": 50,
+      "shot_accuracy": 59,
+      "passing": 69,
+      "puck_control": 67,
+      "checking": 71,
+      "defense": 82,
+      "endurance": 55
+     },
+     "number": 14
+    },
+    {
+     "name": "Gus Quist",
+     "pos": "RD",
+     "ratings": {
+      "speed": 54,
+      "shot_power": 64,
+      "shot_accuracy": 50,
+      "passing": 61,
+      "puck_control": 64,
+      "checking": 82,
+      "defense": 78,
+      "endurance": 58
+     },
+     "number": 4
+    },
+    {
+     "name": "Vic Brisbois",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 85,
+      "positioning": 79,
+      "glove": 70,
+      "blocker": 90,
+      "rebound_control": 91,
+      "endurance": 74
+     },
+     "number": 1
+    },
+    {
+     "name": "Milo Iverson",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 73,
+      "positioning": 79,
+      "glove": 72,
+      "blocker": 72,
+      "rebound_control": 60,
+      "endurance": 76
+     },
+     "number": 34
+    }
+   ]
+  },
+  {
+   "id": "sea",
+   "city": "Seattle",
+   "name": "Kraken",
+   "abbr": "SEA",
+   "colors": {
+    "home": [
+     0,
+     22,
+     40
+    ],
+    "trim": [
+     153,
+     217,
+     217
+    ],
+    "accent": [
+     0,
+     22,
+     40
+    ]
+   },
+   "players": [
+    {
+     "name": "Gabe Ahlberg",
+     "pos": "C",
+     "ratings": {
+      "speed": 60,
+      "shot_power": 72,
+      "shot_accuracy": 75,
+      "passing": 69,
+      "puck_control": 81,
+      "checking": 47,
+      "defense": 72,
+      "endurance": 71
+     },
+     "number": 16
+    },
+    {
+     "name": "Hugo Iverson",
+     "pos": "LW",
+     "ratings": {
+      "speed": 52,
+      "shot_power": 76,
+      "shot_accuracy": 57,
+      "passing": 63,
+      "puck_control": 79,
+      "checking": 66,
+      "defense": 81,
+      "endurance": 89
+     },
+     "number": 79
+    },
+    {
+     "name": "Wes Renfrew",
+     "pos": "RW",
+     "ratings": {
+      "speed": 83,
+      "shot_power": 52,
+      "shot_accuracy": 81,
+      "passing": 60,
+      "puck_control": 79,
+      "checking": 70,
+      "defense": 80,
+      "endurance": 69
+     },
+     "number": 67
+    },
+    {
+     "name": "Vic Westergard",
+     "pos": "C",
+     "ratings": {
+      "speed": 63,
+      "shot_power": 58,
+      "shot_accuracy": 50,
+      "passing": 70,
+      "puck_control": 94,
+      "checking": 67,
+      "defense": 73,
+      "endurance": 74
+     },
+     "number": 38
+    },
+    {
+     "name": "Ben Ekholt",
+     "pos": "LW",
+     "ratings": {
+      "speed": 49,
+      "shot_power": 58,
+      "shot_accuracy": 66,
+      "passing": 67,
+      "puck_control": 73,
+      "checking": 61,
+      "defense": 53,
+      "endurance": 40
+     },
+     "number": 9
+    },
+    {
+     "name": "Lars Yarrow",
+     "pos": "RW",
+     "ratings": {
+      "speed": 84,
+      "shot_power": 67,
+      "shot_accuracy": 61,
+      "passing": 57,
+      "puck_control": 64,
+      "checking": 83,
+      "defense": 63,
+      "endurance": 63
+     },
+     "number": 32
+    },
+    {
+     "name": "Liam Holloway",
+     "pos": "C",
+     "ratings": {
+      "speed": 60,
+      "shot_power": 61,
+      "shot_accuracy": 81,
+      "passing": 54,
+      "puck_control": 48,
+      "checking": 76,
+      "defense": 58,
+      "endurance": 65
+     },
+     "number": 72
+    },
+    {
+     "name": "Alex Rasko",
+     "pos": "LW",
+     "ratings": {
+      "speed": 85,
+      "shot_power": 40,
+      "shot_accuracy": 82,
+      "passing": 60,
+      "puck_control": 72,
+      "checking": 55,
+      "defense": 46,
+      "endurance": 47
+     },
+     "number": 97
+    },
+    {
+     "name": "Hank Caskey",
+     "pos": "RW",
+     "ratings": {
+      "speed": 61,
+      "shot_power": 64,
+      "shot_accuracy": 64,
+      "passing": 61,
+      "puck_control": 61,
+      "checking": 78,
+      "defense": 64,
+      "endurance": 71
+     },
+     "number": 75
+    },
+    {
+     "name": "Paul Quist",
+     "pos": "C",
+     "ratings": {
+      "speed": 51,
+      "shot_power": 60,
+      "shot_accuracy": 53,
+      "passing": 63,
+      "puck_control": 62,
+      "checking": 63,
+      "defense": 60,
+      "endurance": 60
+     },
+     "number": 3
+    },
+    {
+     "name": "Rolf Jarvi",
+     "pos": "LW",
+     "ratings": {
+      "speed": 40,
+      "shot_power": 71,
+      "shot_accuracy": 61,
+      "passing": 58,
+      "puck_control": 81,
+      "checking": 59,
+      "defense": 43,
+      "endurance": 61
+     },
+     "number": 23
+    },
+    {
+     "name": "Jake Strand",
+     "pos": "RW",
+     "ratings": {
+      "speed": 65,
+      "shot_power": 59,
+      "shot_accuracy": 40,
+      "passing": 50,
+      "puck_control": 51,
+      "checking": 67,
+      "defense": 53,
+      "endurance": 42
+     },
+     "number": 17
+    },
+    {
+     "name": "Eli Quist",
+     "pos": "LD",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 80,
+      "shot_accuracy": 57,
+      "passing": 87,
+      "puck_control": 87,
+      "checking": 63,
+      "defense": 73,
+      "endurance": 59
+     },
+     "number": 22
+    },
+    {
+     "name": "Vic Jansky",
+     "pos": "RD",
+     "ratings": {
+      "speed": 88,
+      "shot_power": 98,
+      "shot_accuracy": 60,
+      "passing": 67,
+      "puck_control": 60,
+      "checking": 72,
+      "defense": 86,
+      "endurance": 56
+     },
+     "number": 77
+    },
+    {
+     "name": "Paul Iverson",
+     "pos": "LD",
+     "ratings": {
+      "speed": 59,
+      "shot_power": 58,
+      "shot_accuracy": 57,
+      "passing": 53,
+      "puck_control": 66,
+      "checking": 79,
+      "defense": 82,
+      "endurance": 60
+     },
+     "number": 4
+    },
+    {
+     "name": "Pete Zeller",
+     "pos": "RD",
+     "ratings": {
+      "speed": 50,
+      "shot_power": 71,
+      "shot_accuracy": 49,
+      "passing": 68,
+      "puck_control": 71,
+      "checking": 49,
+      "defense": 79,
+      "endurance": 55
+     },
+     "number": 48
+    },
+    {
+     "name": "Hugo Orlov",
+     "pos": "LD",
+     "ratings": {
+      "speed": 50,
+      "shot_power": 78,
+      "shot_accuracy": 61,
+      "passing": 52,
+      "puck_control": 71,
+      "checking": 73,
+      "defense": 69,
+      "endurance": 47
+     },
+     "number": 45
+    },
+    {
+     "name": "Lars Gillis",
+     "pos": "RD",
+     "ratings": {
+      "speed": 63,
+      "shot_power": 70,
+      "shot_accuracy": 61,
+      "passing": 58,
+      "puck_control": 41,
+      "checking": 80,
+      "defense": 67,
+      "endurance": 50
+     },
+     "number": 37
+    },
+    {
+     "name": "Liam Farrow",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 67,
+      "positioning": 70,
+      "glove": 85,
+      "blocker": 83,
+      "rebound_control": 59,
+      "endurance": 62
+     },
+     "number": 30
+    },
+    {
+     "name": "Kurt Kessling",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 73,
+      "positioning": 53,
+      "glove": 56,
+      "blocker": 59,
+      "rebound_control": 68,
+      "endurance": 62
+     },
+     "number": 33
+    }
+   ]
+  },
+  {
+   "id": "stl",
+   "city": "St. Louis",
+   "name": "Blues",
+   "abbr": "STL",
+   "colors": {
+    "home": [
+     0,
+     47,
+     135
+    ],
+    "trim": [
+     252,
+     181,
+     20
+    ],
+    "accent": [
+     0,
+     47,
+     135
+    ]
+   },
+   "players": [
+    {
+     "name": "Paul Zeller",
+     "pos": "C",
+     "ratings": {
+      "speed": 49,
+      "shot_power": 52,
+      "shot_accuracy": 85,
+      "passing": 73,
+      "puck_control": 86,
+      "checking": 73,
+      "defense": 85,
+      "endurance": 67
+     },
+     "number": 76
+    },
+    {
+     "name": "Finn Thibault",
+     "pos": "LW",
+     "ratings": {
+      "speed": 85,
+      "shot_power": 77,
+      "shot_accuracy": 57,
+      "passing": 73,
+      "puck_control": 66,
+      "checking": 63,
+      "defense": 65,
+      "endurance": 59
+     },
+     "number": 24
+    },
+    {
+     "name": "Wes Thibault",
+     "pos": "RW",
+     "ratings": {
+      "speed": 63,
+      "shot_power": 72,
+      "shot_accuracy": 76,
+      "passing": 86,
+      "puck_control": 83,
+      "checking": 70,
+      "defense": 71,
+      "endurance": 90
+     },
+     "number": 11
+    },
+    {
+     "name": "Quinn Brunell",
+     "pos": "C",
+     "ratings": {
+      "speed": 52,
+      "shot_power": 69,
+      "shot_accuracy": 78,
+      "passing": 53,
+      "puck_control": 58,
+      "checking": 73,
+      "defense": 83,
+      "endurance": 67
+     },
+     "number": 10
+    },
+    {
+     "name": "Cal Holloway",
+     "pos": "LW",
+     "ratings": {
+      "speed": 90,
+      "shot_power": 83,
+      "shot_accuracy": 98,
+      "passing": 68,
+      "puck_control": 83,
+      "checking": 64,
+      "defense": 60,
+      "endurance": 67
+     },
+     "number": 8
+    },
+    {
+     "name": "Milo Hedberg",
+     "pos": "RW",
+     "ratings": {
+      "speed": 70,
+      "shot_power": 61,
+      "shot_accuracy": 79,
+      "passing": 74,
+      "puck_control": 80,
+      "checking": 56,
+      "defense": 78,
+      "endurance": 82
+     },
+     "number": 73
+    },
+    {
+     "name": "Nils Paquin",
+     "pos": "C",
+     "ratings": {
+      "speed": 61,
+      "shot_power": 58,
+      "shot_accuracy": 64,
+      "passing": 61,
+      "puck_control": 70,
+      "checking": 54,
+      "defense": 73,
+      "endurance": 72
+     },
+     "number": 97
+    },
+    {
+     "name": "Ivan Farrow",
+     "pos": "LW",
+     "ratings": {
+      "speed": 65,
+      "shot_power": 44,
+      "shot_accuracy": 79,
+      "passing": 55,
+      "puck_control": 65,
+      "checking": 63,
+      "defense": 45,
+      "endurance": 70
+     },
+     "number": 96
+    },
+    {
+     "name": "Cole Holloway",
+     "pos": "RW",
+     "ratings": {
+      "speed": 51,
+      "shot_power": 71,
+      "shot_accuracy": 45,
+      "passing": 69,
+      "puck_control": 68,
+      "checking": 72,
+      "defense": 55,
+      "endurance": 64
+     },
+     "number": 37
+    },
+    {
+     "name": "Rolf Holloway",
+     "pos": "C",
+     "ratings": {
+      "speed": 67,
+      "shot_power": 56,
+      "shot_accuracy": 62,
+      "passing": 49,
+      "puck_control": 61,
+      "checking": 60,
+      "defense": 62,
+      "endurance": 59
+     },
+     "number": 81
+    },
+    {
+     "name": "Ivan Whitlock",
+     "pos": "LW",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 50,
+      "shot_accuracy": 67,
+      "passing": 54,
+      "puck_control": 55,
+      "checking": 65,
+      "defense": 60,
+      "endurance": 68
+     },
+     "number": 17
+    },
+    {
+     "name": "Owen Farrow",
+     "pos": "RW",
+     "ratings": {
+      "speed": 56,
+      "shot_power": 62,
+      "shot_accuracy": 53,
+      "passing": 62,
+      "puck_control": 75,
+      "checking": 66,
+      "defense": 52,
+      "endurance": 68
+     },
+     "number": 47
+    },
+    {
+     "name": "Gabe Fenwick",
+     "pos": "LD",
+     "ratings": {
+      "speed": 63,
+      "shot_power": 65,
+      "shot_accuracy": 51,
+      "passing": 83,
+      "puck_control": 73,
+      "checking": 70,
+      "defense": 76,
+      "endurance": 76
+     },
+     "number": 61
+    },
+    {
+     "name": "Drew Sorenson",
+     "pos": "RD",
+     "ratings": {
+      "speed": 63,
+      "shot_power": 82,
+      "shot_accuracy": 71,
+      "passing": 72,
+      "puck_control": 75,
+      "checking": 90,
+      "defense": 84,
+      "endurance": 78
+     },
+     "number": 84
+    },
+    {
+     "name": "Pete Sorenson",
+     "pos": "LD",
+     "ratings": {
+      "speed": 68,
+      "shot_power": 75,
+      "shot_accuracy": 74,
+      "passing": 66,
+      "puck_control": 58,
+      "checking": 63,
+      "defense": 67,
+      "endurance": 70
+     },
+     "number": 52
+    },
+    {
+     "name": "Sven Brunell",
+     "pos": "RD",
+     "ratings": {
+      "speed": 65,
+      "shot_power": 55,
+      "shot_accuracy": 71,
+      "passing": 51,
+      "puck_control": 67,
+      "checking": 61,
+      "defense": 80,
+      "endurance": 80
+     },
+     "number": 56
+    },
+    {
+     "name": "Drew Delorme",
+     "pos": "LD",
+     "ratings": {
+      "speed": 70,
+      "shot_power": 66,
+      "shot_accuracy": 56,
+      "passing": 72,
+      "puck_control": 59,
+      "checking": 70,
+      "defense": 73,
+      "endurance": 59
+     },
+     "number": 57
+    },
+    {
+     "name": "Dane Iverson",
+     "pos": "RD",
+     "ratings": {
+      "speed": 55,
+      "shot_power": 76,
+      "shot_accuracy": 66,
+      "passing": 45,
+      "puck_control": 68,
+      "checking": 62,
+      "defense": 70,
+      "endurance": 61
+     },
+     "number": 13
+    },
+    {
+     "name": "Jon Lundqvar",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 80,
+      "positioning": 84,
+      "glove": 68,
+      "blocker": 82,
+      "rebound_control": 78,
+      "endurance": 68
+     },
+     "number": 35
+    },
+    {
+     "name": "Paul Haldane",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 72,
+      "positioning": 72,
+      "glove": 63,
+      "blocker": 89,
+      "rebound_control": 65,
+      "endurance": 66
+     },
+     "number": 34
+    }
+   ]
+  },
+  {
+   "id": "tbl",
+   "city": "Tampa Bay",
+   "name": "Lightning",
+   "abbr": "TBL",
+   "colors": {
+    "home": [
+     0,
+     40,
+     104
+    ],
+    "trim": [
+     250,
+     250,
+     250
+    ],
+    "accent": [
+     0,
+     40,
+     104
+    ]
+   },
+   "players": [
+    {
+     "name": "Sven Nyquist",
+     "pos": "C",
+     "ratings": {
+      "speed": 68,
+      "shot_power": 63,
+      "shot_accuracy": 54,
+      "passing": 76,
+      "puck_control": 90,
+      "checking": 51,
+      "defense": 70,
+      "endurance": 64
+     },
+     "number": 5
+    },
+    {
+     "name": "Wes Pellerin",
+     "pos": "LW",
+     "ratings": {
+      "speed": 79,
+      "shot_power": 61,
+      "shot_accuracy": 80,
+      "passing": 71,
+      "puck_control": 57,
+      "checking": 74,
+      "defense": 72,
+      "endurance": 52
+     },
+     "number": 23
+    },
+    {
+     "name": "Ben Hedberg",
+     "pos": "RW",
+     "ratings": {
+      "speed": 76,
+      "shot_power": 60,
+      "shot_accuracy": 76,
+      "passing": 66,
+      "puck_control": 67,
+      "checking": 67,
+      "defense": 67,
+      "endurance": 69
+     },
+     "number": 53
+    },
+    {
+     "name": "Nils Dufresne",
+     "pos": "C",
+     "ratings": {
+      "speed": 55,
+      "shot_power": 56,
+      "shot_accuracy": 69,
+      "passing": 63,
+      "puck_control": 66,
+      "checking": 49,
+      "defense": 50,
+      "endurance": 68
+     },
+     "number": 4
+    },
+    {
+     "name": "Ty Whitlock",
+     "pos": "LW",
+     "ratings": {
+      "speed": 51,
+      "shot_power": 62,
+      "shot_accuracy": 59,
+      "passing": 70,
+      "puck_control": 61,
+      "checking": 64,
+      "defense": 67,
+      "endurance": 76
+     },
+     "number": 26
+    },
+    {
+     "name": "Jake Engstrom",
+     "pos": "RW",
+     "ratings": {
+      "speed": 70,
+      "shot_power": 53,
+      "shot_accuracy": 61,
+      "passing": 40,
+      "puck_control": 57,
+      "checking": 69,
+      "defense": 62,
+      "endurance": 62
+     },
+     "number": 12
+    },
+    {
+     "name": "Sam Brunell",
+     "pos": "C",
+     "ratings": {
+      "speed": 53,
+      "shot_power": 57,
+      "shot_accuracy": 57,
+      "passing": 59,
+      "puck_control": 60,
+      "checking": 52,
+      "defense": 48,
+      "endurance": 69
+     },
+     "number": 54
+    },
+    {
+     "name": "Quinn Grummet",
+     "pos": "LW",
+     "ratings": {
+      "speed": 67,
+      "shot_power": 60,
+      "shot_accuracy": 75,
+      "passing": 51,
+      "puck_control": 63,
+      "checking": 63,
+      "defense": 48,
+      "endurance": 40
+     },
+     "number": 35
+    },
+    {
+     "name": "Hugo Falk",
+     "pos": "RW",
+     "ratings": {
+      "speed": 50,
+      "shot_power": 61,
+      "shot_accuracy": 74,
+      "passing": 65,
+      "puck_control": 61,
+      "checking": 84,
+      "defense": 59,
+      "endurance": 59
+     },
+     "number": 17
+    },
+    {
+     "name": "Gabe Engstrom",
+     "pos": "C",
+     "ratings": {
+      "speed": 73,
+      "shot_power": 54,
+      "shot_accuracy": 66,
+      "passing": 58,
+      "puck_control": 60,
+      "checking": 51,
+      "defense": 40,
+      "endurance": 57
+     },
+     "number": 77
+    },
+    {
+     "name": "Reid Nyquist",
+     "pos": "LW",
+     "ratings": {
+      "speed": 57,
+      "shot_power": 58,
+      "shot_accuracy": 66,
+      "passing": 54,
+      "puck_control": 49,
+      "checking": 68,
+      "defense": 60,
+      "endurance": 58
+     },
+     "number": 64
+    },
+    {
+     "name": "Cole Rasko",
+     "pos": "RW",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 49,
+      "shot_accuracy": 46,
+      "passing": 66,
+      "puck_control": 51,
+      "checking": 53,
+      "defense": 56,
+      "endurance": 63
+     },
+     "number": 3
+    },
+    {
+     "name": "Reid Gillis",
+     "pos": "LD",
+     "ratings": {
+      "speed": 67,
+      "shot_power": 42,
+      "shot_accuracy": 70,
+      "passing": 67,
+      "puck_control": 69,
+      "checking": 70,
+      "defense": 68,
+      "endurance": 51
+     },
+     "number": 8
+    },
+    {
+     "name": "Gus Ulven",
+     "pos": "RD",
+     "ratings": {
+      "speed": 72,
+      "shot_power": 59,
+      "shot_accuracy": 57,
+      "passing": 82,
+      "puck_control": 82,
+      "checking": 74,
+      "defense": 64,
+      "endurance": 75
+     },
+     "number": 69
+    },
+    {
+     "name": "Zach Westergard",
+     "pos": "LD",
+     "ratings": {
+      "speed": 56,
+      "shot_power": 67,
+      "shot_accuracy": 56,
+      "passing": 59,
+      "puck_control": 62,
+      "checking": 57,
+      "defense": 82,
+      "endurance": 70
+     },
+     "number": 39
+    },
+    {
+     "name": "Eli Engstrom",
+     "pos": "RD",
+     "ratings": {
+      "speed": 43,
+      "shot_power": 62,
+      "shot_accuracy": 44,
+      "passing": 82,
+      "puck_control": 72,
+      "checking": 68,
+      "defense": 71,
+      "endurance": 57
+     },
+     "number": 24
+    },
+    {
+     "name": "Hank Farrow",
+     "pos": "LD",
+     "ratings": {
+      "speed": 46,
+      "shot_power": 50,
+      "shot_accuracy": 55,
+      "passing": 55,
+      "puck_control": 61,
+      "checking": 59,
+      "defense": 65,
+      "endurance": 59
+     },
+     "number": 9
+    },
+    {
+     "name": "Otto Kessling",
+     "pos": "RD",
+     "ratings": {
+      "speed": 65,
+      "shot_power": 50,
+      "shot_accuracy": 50,
+      "passing": 55,
+      "puck_control": 68,
+      "checking": 70,
+      "defense": 54,
+      "endurance": 51
+     },
+     "number": 57
+    },
+    {
+     "name": "Kyle Barrow",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 85,
+      "positioning": 64,
+      "glove": 75,
+      "blocker": 79,
+      "rebound_control": 82,
+      "endurance": 80
+     },
+     "number": 1
+    },
+    {
+     "name": "Sven Marchand",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 61,
+      "positioning": 58,
+      "glove": 78,
+      "blocker": 53,
+      "rebound_control": 63,
+      "endurance": 66
+     },
+     "number": 29
+    }
+   ]
+  },
+  {
+   "id": "tor",
+   "city": "Toronto",
+   "name": "Maple Leafs",
+   "abbr": "TOR",
+   "colors": {
+    "home": [
+     0,
+     32,
+     91
+    ],
+    "trim": [
+     250,
+     250,
+     250
+    ],
+    "accent": [
+     0,
+     32,
+     91
+    ]
+   },
+   "players": [
+    {
+     "name": "Lars Lundqvar",
+     "pos": "C",
+     "ratings": {
+      "speed": 68,
+      "shot_power": 73,
+      "shot_accuracy": 80,
+      "passing": 82,
+      "puck_control": 84,
+      "checking": 59,
+      "defense": 72,
+      "endurance": 73
+     },
+     "number": 98
+    },
+    {
+     "name": "Emil Barrow",
+     "pos": "LW",
+     "ratings": {
+      "speed": 80,
+      "shot_power": 78,
+      "shot_accuracy": 74,
+      "passing": 69,
+      "puck_control": 65,
+      "checking": 55,
+      "defense": 71,
+      "endurance": 89
+     },
+     "number": 29
+    },
+    {
+     "name": "Rolf Cloutier",
+     "pos": "RW",
+     "ratings": {
+      "speed": 84,
+      "shot_power": 87,
+      "shot_accuracy": 73,
+      "passing": 81,
+      "puck_control": 71,
+      "checking": 91,
+      "defense": 72,
+      "endurance": 58
+     },
+     "number": 69
+    },
+    {
+     "name": "Pete Farrow",
+     "pos": "C",
+     "ratings": {
+      "speed": 55,
+      "shot_power": 80,
+      "shot_accuracy": 87,
+      "passing": 55,
+      "puck_control": 63,
+      "checking": 77,
+      "defense": 77,
+      "endurance": 56
+     },
+     "number": 66
+    },
+    {
+     "name": "Owen Vasko",
+     "pos": "LW",
+     "ratings": {
+      "speed": 68,
+      "shot_power": 43,
+      "shot_accuracy": 77,
+      "passing": 74,
+      "puck_control": 86,
+      "checking": 74,
+      "defense": 78,
+      "endurance": 53
+     },
+     "number": 40
+    },
+    {
+     "name": "Eli Delorme",
+     "pos": "RW",
+     "ratings": {
+      "speed": 57,
+      "shot_power": 56,
+      "shot_accuracy": 81,
+      "passing": 83,
+      "puck_control": 84,
+      "checking": 78,
+      "defense": 59,
+      "endurance": 69
+     },
+     "number": 11
+    },
+    {
+     "name": "Ben Nyquist",
+     "pos": "C",
+     "ratings": {
+      "speed": 62,
+      "shot_power": 56,
+      "shot_accuracy": 78,
+      "passing": 71,
+      "puck_control": 71,
+      "checking": 60,
+      "defense": 59,
+      "endurance": 65
+     },
+     "number": 48
+    },
+    {
+     "name": "Drew Marchand",
+     "pos": "LW",
+     "ratings": {
+      "speed": 76,
+      "shot_power": 68,
+      "shot_accuracy": 75,
+      "passing": 56,
+      "puck_control": 63,
+      "checking": 63,
+      "defense": 70,
+      "endurance": 74
+     },
+     "number": 2
+    },
+    {
+     "name": "Eli Marchand",
+     "pos": "RW",
+     "ratings": {
+      "speed": 63,
+      "shot_power": 60,
+      "shot_accuracy": 94,
+      "passing": 57,
+      "puck_control": 58,
+      "checking": 60,
+      "defense": 51,
+      "endurance": 77
+     },
+     "number": 22
+    },
+    {
+     "name": "Otto Barrow",
+     "pos": "C",
+     "ratings": {
+      "speed": 58,
+      "shot_power": 54,
+      "shot_accuracy": 65,
+      "passing": 50,
+      "puck_control": 70,
+      "checking": 54,
+      "defense": 54,
+      "endurance": 53
+     },
+     "number": 70
+    },
+    {
+     "name": "Wes Farrow",
+     "pos": "LW",
+     "ratings": {
+      "speed": 57,
+      "shot_power": 57,
+      "shot_accuracy": 65,
+      "passing": 62,
+      "puck_control": 43,
+      "checking": 62,
+      "defense": 69,
+      "endurance": 57
+     },
+     "number": 55
+    },
+    {
+     "name": "Ivan Holloway",
+     "pos": "RW",
+     "ratings": {
+      "speed": 43,
+      "shot_power": 66,
+      "shot_accuracy": 74,
+      "passing": 61,
+      "puck_control": 53,
+      "checking": 41,
+      "defense": 60,
+      "endurance": 75
+     },
+     "number": 14
+    },
+    {
+     "name": "Liam Rasko",
+     "pos": "LD",
+     "ratings": {
+      "speed": 91,
+      "shot_power": 81,
+      "shot_accuracy": 69,
+      "passing": 79,
+      "puck_control": 75,
+      "checking": 46,
+      "defense": 82,
+      "endurance": 74
+     },
+     "number": 57
+    },
+    {
+     "name": "Nils Falk",
+     "pos": "RD",
+     "ratings": {
+      "speed": 79,
+      "shot_power": 62,
+      "shot_accuracy": 72,
+      "passing": 75,
+      "puck_control": 88,
+      "checking": 86,
+      "defense": 88,
+      "endurance": 82
+     },
+     "number": 74
+    },
+    {
+     "name": "Liam Jansky",
+     "pos": "LD",
+     "ratings": {
+      "speed": 60,
+      "shot_power": 80,
+      "shot_accuracy": 73,
+      "passing": 65,
+      "puck_control": 60,
+      "checking": 81,
+      "defense": 58,
+      "endurance": 69
+     },
+     "number": 93
+    },
+    {
+     "name": "Nils Holloway",
+     "pos": "RD",
+     "ratings": {
+      "speed": 75,
+      "shot_power": 71,
+      "shot_accuracy": 57,
+      "passing": 83,
+      "puck_control": 51,
+      "checking": 67,
+      "defense": 87,
+      "endurance": 56
+     },
+     "number": 33
+    },
+    {
+     "name": "Liam Zeller",
+     "pos": "LD",
+     "ratings": {
+      "speed": 76,
+      "shot_power": 60,
+      "shot_accuracy": 69,
+      "passing": 56,
+      "puck_control": 62,
+      "checking": 60,
+      "defense": 70,
+      "endurance": 50
+     },
+     "number": 80
+    },
+    {
+     "name": "Lars Lindell",
+     "pos": "RD",
+     "ratings": {
+      "speed": 50,
+      "shot_power": 67,
+      "shot_accuracy": 63,
+      "passing": 52,
+      "puck_control": 61,
+      "checking": 40,
+      "defense": 79,
+      "endurance": 62
+     },
+     "number": 6
+    },
+    {
+     "name": "Cole Yarrow",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 75,
+      "positioning": 83,
+      "glove": 64,
+      "blocker": 69,
+      "rebound_control": 71,
+      "endurance": 73
+     },
+     "number": 35
+    },
+    {
+     "name": "Bo Lindell",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 65,
+      "positioning": 67,
+      "glove": 80,
+      "blocker": 70,
+      "rebound_control": 79,
+      "endurance": 65
+     },
+     "number": 34
+    }
+   ]
+  },
+  {
+   "id": "uta",
+   "city": "Utah",
+   "name": "Mammoth",
+   "abbr": "UTA",
+   "colors": {
+    "home": [
+     20,
+     20,
+     20
+    ],
+    "trim": [
+     105,
+     179,
+     231
+    ],
+    "accent": [
+     20,
+     20,
+     20
+    ]
+   },
+   "players": [
+    {
+     "name": "Eli Jansky",
+     "pos": "C",
+     "ratings": {
+      "speed": 57,
+      "shot_power": 51,
+      "shot_accuracy": 79,
+      "passing": 75,
+      "puck_control": 68,
+      "checking": 62,
+      "defense": 83,
+      "endurance": 84
+     },
+     "number": 91
+    },
+    {
+     "name": "Ty Tolliver",
+     "pos": "LW",
+     "ratings": {
+      "speed": 97,
+      "shot_power": 66,
+      "shot_accuracy": 90,
+      "passing": 68,
+      "puck_control": 76,
+      "checking": 78,
+      "defense": 68,
+      "endurance": 86
+     },
+     "number": 86
+    },
+    {
+     "name": "Vic Paquin",
+     "pos": "RW",
+     "ratings": {
+      "speed": 75,
+      "shot_power": 54,
+      "shot_accuracy": 77,
+      "passing": 80,
+      "puck_control": 93,
+      "checking": 69,
+      "defense": 79,
+      "endurance": 55
+     },
+     "number": 71
+    },
+    {
+     "name": "Nick Jarvi",
+     "pos": "C",
+     "ratings": {
+      "speed": 65,
+      "shot_power": 54,
+      "shot_accuracy": 74,
+      "passing": 64,
+      "puck_control": 75,
+      "checking": 68,
+      "defense": 58,
+      "endurance": 69
+     },
+     "number": 90
+    },
+    {
+     "name": "Bo Kowal",
+     "pos": "LW",
+     "ratings": {
+      "speed": 67,
+      "shot_power": 75,
+      "shot_accuracy": 77,
+      "passing": 72,
+      "puck_control": 89,
+      "checking": 67,
+      "defense": 63,
+      "endurance": 68
+     },
+     "number": 41
+    },
+    {
+     "name": "Ben Lindell",
+     "pos": "RW",
+     "ratings": {
+      "speed": 75,
+      "shot_power": 81,
+      "shot_accuracy": 73,
+      "passing": 58,
+      "puck_control": 50,
+      "checking": 70,
+      "defense": 77,
+      "endurance": 62
+     },
+     "number": 64
+    },
+    {
+     "name": "Gus Caskey",
+     "pos": "C",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 80,
+      "shot_accuracy": 71,
+      "passing": 73,
+      "puck_control": 83,
+      "checking": 73,
+      "defense": 75,
+      "endurance": 69
+     },
+     "number": 8
+    },
+    {
+     "name": "Hank Strand",
+     "pos": "LW",
+     "ratings": {
+      "speed": 43,
+      "shot_power": 42,
+      "shot_accuracy": 82,
+      "passing": 57,
+      "puck_control": 61,
+      "checking": 61,
+      "defense": 67,
+      "endurance": 68
+     },
+     "number": 46
+    },
+    {
+     "name": "Theo Orlov",
+     "pos": "RW",
+     "ratings": {
+      "speed": 70,
+      "shot_power": 66,
+      "shot_accuracy": 76,
+      "passing": 56,
+      "puck_control": 75,
+      "checking": 62,
+      "defense": 67,
+      "endurance": 50
+     },
+     "number": 82
+    },
+    {
+     "name": "Lars Whitlock",
+     "pos": "C",
+     "ratings": {
+      "speed": 63,
+      "shot_power": 74,
+      "shot_accuracy": 59,
+      "passing": 60,
+      "puck_control": 77,
+      "checking": 63,
+      "defense": 59,
+      "endurance": 51
+     },
+     "number": 24
+    },
+    {
+     "name": "Lars Iverson",
+     "pos": "LW",
+     "ratings": {
+      "speed": 66,
+      "shot_power": 67,
+      "shot_accuracy": 73,
+      "passing": 47,
+      "puck_control": 60,
+      "checking": 54,
+      "defense": 55,
+      "endurance": 62
+     },
+     "number": 36
+    },
+    {
+     "name": "Sven Vandal",
+     "pos": "RW",
+     "ratings": {
+      "speed": 61,
+      "shot_power": 53,
+      "shot_accuracy": 44,
+      "passing": 54,
+      "puck_control": 51,
+      "checking": 40,
+      "defense": 65,
+      "endurance": 60
+     },
+     "number": 49
+    },
+    {
+     "name": "Hugo Jansky",
+     "pos": "LD",
+     "ratings": {
+      "speed": 72,
+      "shot_power": 73,
+      "shot_accuracy": 59,
+      "passing": 71,
+      "puck_control": 68,
+      "checking": 83,
+      "defense": 81,
+      "endurance": 78
+     },
+     "number": 85
+    },
+    {
+     "name": "Ivan Kessling",
+     "pos": "RD",
+     "ratings": {
+      "speed": 50,
+      "shot_power": 80,
+      "shot_accuracy": 59,
+      "passing": 65,
+      "puck_control": 62,
+      "checking": 75,
+      "defense": 99,
+      "endurance": 83
+     },
+     "number": 9
+    },
+    {
+     "name": "Lars Rasko",
+     "pos": "LD",
+     "ratings": {
+      "speed": 70,
+      "shot_power": 50,
+      "shot_accuracy": 70,
+      "passing": 68,
+      "puck_control": 65,
+      "checking": 94,
+      "defense": 78,
+      "endurance": 73
+     },
+     "number": 65
+    },
+    {
+     "name": "Bo Jansky",
+     "pos": "RD",
+     "ratings": {
+      "speed": 82,
+      "shot_power": 62,
+      "shot_accuracy": 46,
+      "passing": 80,
+      "puck_control": 56,
+      "checking": 84,
+      "defense": 83,
+      "endurance": 58
+     },
+     "number": 80
+    },
+    {
+     "name": "Rolf Mercier",
+     "pos": "LD",
+     "ratings": {
+      "speed": 63,
+      "shot_power": 50,
+      "shot_accuracy": 40,
+      "passing": 75,
+      "puck_control": 74,
+      "checking": 55,
+      "defense": 53,
+      "endurance": 42
+     },
+     "number": 59
+    },
+    {
+     "name": "Sven Whitlock",
+     "pos": "RD",
+     "ratings": {
+      "speed": 61,
+      "shot_power": 78,
+      "shot_accuracy": 51,
+      "passing": 61,
+      "puck_control": 54,
+      "checking": 55,
+      "defense": 50,
+      "endurance": 43
+     },
+     "number": 78
+    },
+    {
+     "name": "Lars Tolliver",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 76,
+      "positioning": 74,
+      "glove": 66,
+      "blocker": 89,
+      "rebound_control": 95,
+      "endurance": 72
+     },
+     "number": 35
+    },
+    {
+     "name": "Vic Strand",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 69,
+      "positioning": 73,
+      "glove": 75,
+      "blocker": 71,
+      "rebound_control": 61,
+      "endurance": 70
+     },
+     "number": 40
+    }
+   ]
+  },
+  {
+   "id": "van",
+   "city": "Vancouver",
+   "name": "Canucks",
+   "abbr": "VAN",
+   "colors": {
+    "home": [
+     0,
+     32,
+     91
+    ],
+    "trim": [
+     0,
+     132,
+     61
+    ],
+    "accent": [
+     0,
+     32,
+     91
+    ]
+   },
+   "players": [
+    {
+     "name": "Lars Dufresne",
+     "pos": "C",
+     "ratings": {
+      "speed": 91,
+      "shot_power": 72,
+      "shot_accuracy": 54,
+      "passing": 62,
+      "puck_control": 77,
+      "checking": 89,
+      "defense": 89,
+      "endurance": 71
+     },
+     "number": 37
+    },
+    {
+     "name": "Jake Yarrow",
+     "pos": "LW",
+     "ratings": {
+      "speed": 83,
+      "shot_power": 67,
+      "shot_accuracy": 78,
+      "passing": 77,
+      "puck_control": 88,
+      "checking": 73,
+      "defense": 69,
+      "endurance": 78
+     },
+     "number": 62
+    },
+    {
+     "name": "Dane Nyquist",
+     "pos": "RW",
+     "ratings": {
+      "speed": 83,
+      "shot_power": 88,
+      "shot_accuracy": 77,
+      "passing": 73,
+      "puck_control": 95,
+      "checking": 70,
+      "defense": 61,
+      "endurance": 84
+     },
+     "number": 38
+    },
+    {
+     "name": "Zach Yarrow",
+     "pos": "C",
+     "ratings": {
+      "speed": 85,
+      "shot_power": 75,
+      "shot_accuracy": 67,
+      "passing": 80,
+      "puck_control": 76,
+      "checking": 79,
+      "defense": 64,
+      "endurance": 66
+     },
+     "number": 63
+    },
+    {
+     "name": "Hank Haldane",
+     "pos": "LW",
+     "ratings": {
+      "speed": 61,
+      "shot_power": 63,
+      "shot_accuracy": 82,
+      "passing": 76,
+      "puck_control": 72,
+      "checking": 76,
+      "defense": 88,
+      "endurance": 86
+     },
+     "number": 46
+    },
+    {
+     "name": "Bo Barrow",
+     "pos": "RW",
+     "ratings": {
+      "speed": 63,
+      "shot_power": 79,
+      "shot_accuracy": 79,
+      "passing": 60,
+      "puck_control": 80,
+      "checking": 66,
+      "defense": 74,
+      "endurance": 73
+     },
+     "number": 93
+    },
+    {
+     "name": "Wes Grummet",
+     "pos": "C",
+     "ratings": {
+      "speed": 58,
+      "shot_power": 58,
+      "shot_accuracy": 66,
+      "passing": 48,
+      "puck_control": 64,
+      "checking": 69,
+      "defense": 75,
+      "endurance": 79
+     },
+     "number": 39
+    },
+    {
+     "name": "Eli Ekholt",
+     "pos": "LW",
+     "ratings": {
+      "speed": 51,
+      "shot_power": 66,
+      "shot_accuracy": 66,
+      "passing": 61,
+      "puck_control": 82,
+      "checking": 49,
+      "defense": 74,
+      "endurance": 59
+     },
+     "number": 11
+    },
+    {
+     "name": "Rolf Dufresne",
+     "pos": "RW",
+     "ratings": {
+      "speed": 56,
+      "shot_power": 51,
+      "shot_accuracy": 58,
+      "passing": 71,
+      "puck_control": 75,
+      "checking": 66,
+      "defense": 43,
+      "endurance": 55
+     },
+     "number": 76
+    },
+    {
+     "name": "Liam Dunmore",
+     "pos": "C",
+     "ratings": {
+      "speed": 77,
+      "shot_power": 71,
+      "shot_accuracy": 75,
+      "passing": 59,
+      "puck_control": 74,
+      "checking": 54,
+      "defense": 52,
+      "endurance": 54
+     },
+     "number": 95
+    },
+    {
+     "name": "Ty Iverson",
+     "pos": "LW",
+     "ratings": {
+      "speed": 60,
+      "shot_power": 62,
+      "shot_accuracy": 64,
+      "passing": 51,
+      "puck_control": 57,
+      "checking": 65,
+      "defense": 41,
+      "endurance": 51
+     },
+     "number": 17
+    },
+    {
+     "name": "Paul Ulven",
+     "pos": "RW",
+     "ratings": {
+      "speed": 54,
+      "shot_power": 65,
+      "shot_accuracy": 67,
+      "passing": 62,
+      "puck_control": 79,
+      "checking": 61,
+      "defense": 72,
+      "endurance": 82
+     },
+     "number": 41
+    },
+    {
+     "name": "Nick Thibault",
+     "pos": "LD",
+     "ratings": {
+      "speed": 73,
+      "shot_power": 66,
+      "shot_accuracy": 42,
+      "passing": 86,
+      "puck_control": 67,
+      "checking": 77,
+      "defense": 62,
+      "endurance": 74
+     },
+     "number": 53
+    },
+    {
+     "name": "Alex Grummet",
+     "pos": "RD",
+     "ratings": {
+      "speed": 87,
+      "shot_power": 79,
+      "shot_accuracy": 56,
+      "passing": 72,
+      "puck_control": 71,
+      "checking": 74,
+      "defense": 93,
+      "endurance": 62
+     },
+     "number": 15
+    },
+    {
+     "name": "Mats Ahlberg",
+     "pos": "LD",
+     "ratings": {
+      "speed": 65,
+      "shot_power": 67,
+      "shot_accuracy": 67,
+      "passing": 77,
+      "puck_control": 75,
+      "checking": 80,
+      "defense": 64,
+      "endurance": 66
+     },
+     "number": 54
+    },
+    {
+     "name": "Vic Gillis",
+     "pos": "RD",
+     "ratings": {
+      "speed": 91,
+      "shot_power": 85,
+      "shot_accuracy": 52,
+      "passing": 99,
+      "puck_control": 63,
+      "checking": 67,
+      "defense": 57,
+      "endurance": 79
+     },
+     "number": 61
+    },
+    {
+     "name": "Abe Lindell",
+     "pos": "LD",
+     "ratings": {
+      "speed": 59,
+      "shot_power": 75,
+      "shot_accuracy": 43,
+      "passing": 65,
+      "puck_control": 63,
+      "checking": 76,
+      "defense": 69,
+      "endurance": 52
+     },
+     "number": 71
+    },
+    {
+     "name": "Liam Kowal",
+     "pos": "RD",
+     "ratings": {
+      "speed": 75,
+      "shot_power": 60,
+      "shot_accuracy": 48,
+      "passing": 65,
+      "puck_control": 45,
+      "checking": 83,
+      "defense": 71,
+      "endurance": 55
+     },
+     "number": 92
+    },
+    {
+     "name": "Vic Ahlberg",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 83,
+      "positioning": 92,
+      "glove": 87,
+      "blocker": 82,
+      "rebound_control": 80,
+      "endurance": 70
+     },
+     "number": 1
+    },
+    {
+     "name": "Pete Nyquist",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 65,
+      "positioning": 67,
+      "glove": 80,
+      "blocker": 56,
+      "rebound_control": 70,
+      "endurance": 73
+     },
+     "number": 40
+    }
+   ]
+  },
+  {
+   "id": "vgk",
+   "city": "Vegas",
+   "name": "Golden Knights",
+   "abbr": "VGK",
+   "colors": {
+    "home": [
+     51,
+     63,
+     72
+    ],
+    "trim": [
+     185,
+     151,
+     91
+    ],
+    "accent": [
+     20,
+     20,
+     20
+    ]
+   },
+   "players": [
+    {
+     "name": "Sam Ekholt",
+     "pos": "C",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 81,
+      "shot_accuracy": 82,
+      "passing": 86,
+      "puck_control": 75,
+      "checking": 70,
+      "defense": 68,
+      "endurance": 84
+     },
+     "number": 77
+    },
+    {
+     "name": "Hugo Vasko",
+     "pos": "LW",
+     "ratings": {
+      "speed": 85,
+      "shot_power": 67,
+      "shot_accuracy": 86,
+      "passing": 82,
+      "puck_control": 90,
+      "checking": 78,
+      "defense": 75,
+      "endurance": 59
+     },
+     "number": 82
+    },
+    {
+     "name": "Gabe Yarrow",
+     "pos": "RW",
+     "ratings": {
+      "speed": 65,
+      "shot_power": 59,
+      "shot_accuracy": 79,
+      "passing": 99,
+      "puck_control": 88,
+      "checking": 76,
+      "defense": 68,
+      "endurance": 74
+     },
+     "number": 28
+    },
+    {
+     "name": "Drew Jansky",
+     "pos": "C",
+     "ratings": {
+      "speed": 78,
+      "shot_power": 81,
+      "shot_accuracy": 84,
+      "passing": 62,
+      "puck_control": 94,
+      "checking": 51,
+      "defense": 61,
+      "endurance": 78
+     },
+     "number": 12
+    },
+    {
+     "name": "Bo Cloutier",
+     "pos": "LW",
+     "ratings": {
+      "speed": 74,
+      "shot_power": 71,
+      "shot_accuracy": 64,
+      "passing": 58,
+      "puck_control": 89,
+      "checking": 62,
+      "defense": 63,
+      "endurance": 54
+     },
+     "number": 9
+    },
+    {
+     "name": "Wes Dunmore",
+     "pos": "RW",
+     "ratings": {
+      "speed": 54,
+      "shot_power": 71,
+      "shot_accuracy": 52,
+      "passing": 80,
+      "puck_control": 73,
+      "checking": 56,
+      "defense": 67,
+      "endurance": 59
+     },
+     "number": 52
+    },
+    {
+     "name": "Liam Brisbois",
+     "pos": "C",
+     "ratings": {
+      "speed": 75,
+      "shot_power": 50,
+      "shot_accuracy": 60,
+      "passing": 69,
+      "puck_control": 67,
+      "checking": 60,
+      "defense": 76,
+      "endurance": 62
+     },
+     "number": 87
+    },
+    {
+     "name": "Hank Iverson",
+     "pos": "LW",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 61,
+      "shot_accuracy": 73,
+      "passing": 77,
+      "puck_control": 76,
+      "checking": 58,
+      "defense": 73,
+      "endurance": 72
+     },
+     "number": 34
+    },
+    {
+     "name": "Lars Strand",
+     "pos": "RW",
+     "ratings": {
+      "speed": 54,
+      "shot_power": 61,
+      "shot_accuracy": 69,
+      "passing": 65,
+      "puck_control": 57,
+      "checking": 52,
+      "defense": 80,
+      "endurance": 63
+     },
+     "number": 79
+    },
+    {
+     "name": "Jake Ulven",
+     "pos": "C",
+     "ratings": {
+      "speed": 49,
+      "shot_power": 52,
+      "shot_accuracy": 69,
+      "passing": 56,
+      "puck_control": 61,
+      "checking": 51,
+      "defense": 62,
+      "endurance": 51
+     },
+     "number": 72
+    },
+    {
+     "name": "Abe Jarvi",
+     "pos": "LW",
+     "ratings": {
+      "speed": 49,
+      "shot_power": 58,
+      "shot_accuracy": 57,
+      "passing": 53,
+      "puck_control": 43,
+      "checking": 65,
+      "defense": 65,
+      "endurance": 62
+     },
+     "number": 16
+    },
+    {
+     "name": "Hugo Gagnon",
+     "pos": "RW",
+     "ratings": {
+      "speed": 55,
+      "shot_power": 54,
+      "shot_accuracy": 51,
+      "passing": 48,
+      "puck_control": 60,
+      "checking": 56,
+      "defense": 73,
+      "endurance": 49
+     },
+     "number": 96
+    },
+    {
+     "name": "Nick Engstrom",
+     "pos": "LD",
+     "ratings": {
+      "speed": 55,
+      "shot_power": 63,
+      "shot_accuracy": 63,
+      "passing": 79,
+      "puck_control": 80,
+      "checking": 90,
+      "defense": 89,
+      "endurance": 78
+     },
+     "number": 24
+    },
+    {
+     "name": "Finn Kowal",
+     "pos": "RD",
+     "ratings": {
+      "speed": 61,
+      "shot_power": 66,
+      "shot_accuracy": 61,
+      "passing": 70,
+      "puck_control": 71,
+      "checking": 70,
+      "defense": 95,
+      "endurance": 82
+     },
+     "number": 55
+    },
+    {
+     "name": "Cal Orlov",
+     "pos": "LD",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 52,
+      "shot_accuracy": 66,
+      "passing": 57,
+      "puck_control": 57,
+      "checking": 75,
+      "defense": 79,
+      "endurance": 78
+     },
+     "number": 71
+    },
+    {
+     "name": "Kurt Paquin",
+     "pos": "RD",
+     "ratings": {
+      "speed": 55,
+      "shot_power": 60,
+      "shot_accuracy": 65,
+      "passing": 68,
+      "puck_control": 85,
+      "checking": 85,
+      "defense": 66,
+      "endurance": 73
+     },
+     "number": 14
+    },
+    {
+     "name": "Zach Brunell",
+     "pos": "LD",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 50,
+      "shot_accuracy": 71,
+      "passing": 71,
+      "puck_control": 74,
+      "checking": 75,
+      "defense": 75,
+      "endurance": 51
+     },
+     "number": 39
+    },
+    {
+     "name": "Gabe Brisbois",
+     "pos": "RD",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 52,
+      "shot_accuracy": 59,
+      "passing": 51,
+      "puck_control": 52,
+      "checking": 63,
+      "defense": 66,
+      "endurance": 56
+     },
+     "number": 50
+    },
+    {
+     "name": "Nils Jarvi",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 65,
+      "positioning": 84,
+      "glove": 84,
+      "blocker": 89,
+      "rebound_control": 75,
+      "endurance": 82
+     },
+     "number": 31
+    },
+    {
+     "name": "Rolf Kessling",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 72,
+      "positioning": 72,
+      "glove": 66,
+      "blocker": 74,
+      "rebound_control": 87,
+      "endurance": 53
+     },
+     "number": 33
+    }
+   ]
+  },
+  {
+   "id": "wsh",
+   "city": "Washington",
+   "name": "Capitals",
+   "abbr": "WSH",
+   "colors": {
+    "home": [
+     200,
+     16,
+     46
+    ],
+    "trim": [
+     4,
+     30,
+     66
+    ],
+    "accent": [
+     4,
+     30,
+     66
+    ]
+   },
+   "players": [
+    {
+     "name": "Hank Jansky",
+     "pos": "C",
+     "ratings": {
+      "speed": 83,
+      "shot_power": 64,
+      "shot_accuracy": 71,
+      "passing": 67,
+      "puck_control": 70,
+      "checking": 75,
+      "defense": 88,
+      "endurance": 77
+     },
+     "number": 39
+    },
+    {
+     "name": "Nick Kessling",
+     "pos": "LW",
+     "ratings": {
+      "speed": 66,
+      "shot_power": 83,
+      "shot_accuracy": 59,
+      "passing": 71,
+      "puck_control": 72,
+      "checking": 65,
+      "defense": 66,
+      "endurance": 76
+     },
+     "number": 37
+    },
+    {
+     "name": "Bo Vandal",
+     "pos": "RW",
+     "ratings": {
+      "speed": 66,
+      "shot_power": 78,
+      "shot_accuracy": 74,
+      "passing": 77,
+      "puck_control": 61,
+      "checking": 63,
+      "defense": 63,
+      "endurance": 53
+     },
+     "number": 26
+    },
+    {
+     "name": "Milo Kowal",
+     "pos": "C",
+     "ratings": {
+      "speed": 61,
+      "shot_power": 53,
+      "shot_accuracy": 99,
+      "passing": 53,
+      "puck_control": 65,
+      "checking": 73,
+      "defense": 77,
+      "endurance": 81
+     },
+     "number": 41
+    },
+    {
+     "name": "Otto Ekholt",
+     "pos": "LW",
+     "ratings": {
+      "speed": 75,
+      "shot_power": 66,
+      "shot_accuracy": 63,
+      "passing": 79,
+      "puck_control": 60,
+      "checking": 79,
+      "defense": 81,
+      "endurance": 85
+     },
+     "number": 70
+    },
+    {
+     "name": "Finn Dunmore",
+     "pos": "RW",
+     "ratings": {
+      "speed": 95,
+      "shot_power": 72,
+      "shot_accuracy": 71,
+      "passing": 72,
+      "puck_control": 79,
+      "checking": 69,
+      "defense": 65,
+      "endurance": 71
+     },
+     "number": 42
+    },
+    {
+     "name": "Ben Vandal",
+     "pos": "C",
+     "ratings": {
+      "speed": 80,
+      "shot_power": 65,
+      "shot_accuracy": 60,
+      "passing": 46,
+      "puck_control": 56,
+      "checking": 67,
+      "defense": 57,
+      "endurance": 85
+     },
+     "number": 87
+    },
+    {
+     "name": "Nick Westergard",
+     "pos": "LW",
+     "ratings": {
+      "speed": 71,
+      "shot_power": 62,
+      "shot_accuracy": 55,
+      "passing": 86,
+      "puck_control": 61,
+      "checking": 58,
+      "defense": 70,
+      "endurance": 69
+     },
+     "number": 5
+    },
+    {
+     "name": "Rolf Engstrom",
+     "pos": "RW",
+     "ratings": {
+      "speed": 50,
+      "shot_power": 68,
+      "shot_accuracy": 75,
+      "passing": 48,
+      "puck_control": 58,
+      "checking": 56,
+      "defense": 82,
+      "endurance": 79
+     },
+     "number": 16
+    },
+    {
+     "name": "Drew Falk",
+     "pos": "C",
+     "ratings": {
+      "speed": 59,
+      "shot_power": 70,
+      "shot_accuracy": 56,
+      "passing": 74,
+      "puck_control": 68,
+      "checking": 67,
+      "defense": 53,
+      "endurance": 56
+     },
+     "number": 60
+    },
+    {
+     "name": "Reid Westergard",
+     "pos": "LW",
+     "ratings": {
+      "speed": 71,
+      "shot_power": 52,
+      "shot_accuracy": 56,
+      "passing": 48,
+      "puck_control": 62,
+      "checking": 59,
+      "defense": 60,
+      "endurance": 55
+     },
+     "number": 63
+    },
+    {
+     "name": "Jon Lindell",
+     "pos": "RW",
+     "ratings": {
+      "speed": 47,
+      "shot_power": 46,
+      "shot_accuracy": 49,
+      "passing": 49,
+      "puck_control": 71,
+      "checking": 64,
+      "defense": 66,
+      "endurance": 48
+     },
+     "number": 15
+    },
+    {
+     "name": "Emil Oakley",
+     "pos": "LD",
+     "ratings": {
+      "speed": 84,
+      "shot_power": 80,
+      "shot_accuracy": 70,
+      "passing": 71,
+      "puck_control": 76,
+      "checking": 73,
+      "defense": 74,
+      "endurance": 64
+     },
+     "number": 57
+    },
+    {
+     "name": "Milo Whitlock",
+     "pos": "RD",
+     "ratings": {
+      "speed": 72,
+      "shot_power": 71,
+      "shot_accuracy": 66,
+      "passing": 56,
+      "puck_control": 76,
+      "checking": 75,
+      "defense": 88,
+      "endurance": 78
+     },
+     "number": 54
+    },
+    {
+     "name": "Drew Gillis",
+     "pos": "LD",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 55,
+      "shot_accuracy": 53,
+      "passing": 69,
+      "puck_control": 68,
+      "checking": 70,
+      "defense": 86,
+      "endurance": 57
+     },
+     "number": 72
+    },
+    {
+     "name": "Jake Orlov",
+     "pos": "RD",
+     "ratings": {
+      "speed": 65,
+      "shot_power": 55,
+      "shot_accuracy": 81,
+      "passing": 61,
+      "puck_control": 67,
+      "checking": 76,
+      "defense": 68,
+      "endurance": 70
+     },
+     "number": 65
+    },
+    {
+     "name": "Gabe Holloway",
+     "pos": "LD",
+     "ratings": {
+      "speed": 72,
+      "shot_power": 66,
+      "shot_accuracy": 59,
+      "passing": 58,
+      "puck_control": 58,
+      "checking": 68,
+      "defense": 70,
+      "endurance": 59
+     },
+     "number": 52
+    },
+    {
+     "name": "Owen Jarvi",
+     "pos": "RD",
+     "ratings": {
+      "speed": 70,
+      "shot_power": 59,
+      "shot_accuracy": 51,
+      "passing": 67,
+      "puck_control": 47,
+      "checking": 60,
+      "defense": 72,
+      "endurance": 49
+     },
+     "number": 27
+    },
+    {
+     "name": "Gabe Oakley",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 88,
+      "positioning": 78,
+      "glove": 71,
+      "blocker": 75,
+      "rebound_control": 64,
+      "endurance": 82
+     },
+     "number": 30
+    },
+    {
+     "name": "Ivan Dunmore",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 79,
+      "positioning": 62,
+      "glove": 56,
+      "blocker": 63,
+      "rebound_control": 60,
+      "endurance": 75
+     },
+     "number": 40
+    }
+   ]
+  },
+  {
+   "id": "wpg",
+   "city": "Winnipeg",
+   "name": "Jets",
+   "abbr": "WPG",
+   "colors": {
+    "home": [
+     4,
+     30,
+     66
+    ],
+    "trim": [
+     172,
+     22,
+     44
+    ],
+    "accent": [
+     4,
+     30,
+     66
+    ]
+   },
+   "players": [
+    {
+     "name": "Cole Barrow",
+     "pos": "C",
+     "ratings": {
+      "speed": 69,
+      "shot_power": 53,
+      "shot_accuracy": 78,
+      "passing": 70,
+      "puck_control": 52,
+      "checking": 64,
+      "defense": 68,
+      "endurance": 75
+     },
+     "number": 2
+    },
+    {
+     "name": "Hugo Strand",
+     "pos": "LW",
+     "ratings": {
+      "speed": 68,
+      "shot_power": 77,
+      "shot_accuracy": 72,
+      "passing": 75,
+      "puck_control": 76,
+      "checking": 70,
+      "defense": 74,
+      "endurance": 59
+     },
+     "number": 75
+    },
+    {
+     "name": "Emil Gagnon",
+     "pos": "RW",
+     "ratings": {
+      "speed": 69,
+      "shot_power": 82,
+      "shot_accuracy": 86,
+      "passing": 51,
+      "puck_control": 87,
+      "checking": 76,
+      "defense": 71,
+      "endurance": 84
+     },
+     "number": 92
+    },
+    {
+     "name": "Quinn Barrow",
+     "pos": "C",
+     "ratings": {
+      "speed": 66,
+      "shot_power": 57,
+      "shot_accuracy": 58,
+      "passing": 73,
+      "puck_control": 70,
+      "checking": 57,
+      "defense": 65,
+      "endurance": 79
+     },
+     "number": 10
+    },
+    {
+     "name": "Rolf Fenwick",
+     "pos": "LW",
+     "ratings": {
+      "speed": 76,
+      "shot_power": 43,
+      "shot_accuracy": 71,
+      "passing": 62,
+      "puck_control": 71,
+      "checking": 72,
+      "defense": 47,
+      "endurance": 60
+     },
+     "number": 58
+    },
+    {
+     "name": "Jon Grummet",
+     "pos": "RW",
+     "ratings": {
+      "speed": 48,
+      "shot_power": 51,
+      "shot_accuracy": 64,
+      "passing": 69,
+      "puck_control": 68,
+      "checking": 60,
+      "defense": 62,
+      "endurance": 60
+     },
+     "number": 59
+    },
+    {
+     "name": "Pete Haldane",
+     "pos": "C",
+     "ratings": {
+      "speed": 46,
+      "shot_power": 55,
+      "shot_accuracy": 47,
+      "passing": 52,
+      "puck_control": 56,
+      "checking": 69,
+      "defense": 51,
+      "endurance": 46
+     },
+     "number": 14
+    },
+    {
+     "name": "Lars Quist",
+     "pos": "LW",
+     "ratings": {
+      "speed": 64,
+      "shot_power": 49,
+      "shot_accuracy": 61,
+      "passing": 47,
+      "puck_control": 68,
+      "checking": 67,
+      "defense": 55,
+      "endurance": 55
+     },
+     "number": 44
+    },
+    {
+     "name": "Eli Sorenson",
+     "pos": "RW",
+     "ratings": {
+      "speed": 60,
+      "shot_power": 48,
+      "shot_accuracy": 60,
+      "passing": 50,
+      "puck_control": 71,
+      "checking": 74,
+      "defense": 55,
+      "endurance": 59
+     },
+     "number": 85
+    },
+    {
+     "name": "Bo Ulven",
+     "pos": "C",
+     "ratings": {
+      "speed": 56,
+      "shot_power": 57,
+      "shot_accuracy": 66,
+      "passing": 46,
+      "puck_control": 58,
+      "checking": 44,
+      "defense": 40,
+      "endurance": 40
+     },
+     "number": 87
+    },
+    {
+     "name": "Wes Brunell",
+     "pos": "LW",
+     "ratings": {
+      "speed": 60,
+      "shot_power": 62,
+      "shot_accuracy": 40,
+      "passing": 48,
+      "puck_control": 64,
+      "checking": 74,
+      "defense": 63,
+      "endurance": 44
+     },
+     "number": 60
+    },
+    {
+     "name": "Abe Westergard",
+     "pos": "RW",
+     "ratings": {
+      "speed": 51,
+      "shot_power": 68,
+      "shot_accuracy": 70,
+      "passing": 53,
+      "puck_control": 49,
+      "checking": 40,
+      "defense": 40,
+      "endurance": 57
+     },
+     "number": 70
+    },
+    {
+     "name": "Jon Mercier",
+     "pos": "LD",
+     "ratings": {
+      "speed": 66,
+      "shot_power": 71,
+      "shot_accuracy": 65,
+      "passing": 46,
+      "puck_control": 57,
+      "checking": 80,
+      "defense": 77,
+      "endurance": 70
+     },
+     "number": 88
+    },
+    {
+     "name": "Kyle Jansky",
+     "pos": "RD",
+     "ratings": {
+      "speed": 54,
+      "shot_power": 77,
+      "shot_accuracy": 69,
+      "passing": 56,
+      "puck_control": 69,
+      "checking": 84,
+      "defense": 92,
+      "endurance": 62
+     },
+     "number": 72
+    },
+    {
+     "name": "Hank Sorenson",
+     "pos": "LD",
+     "ratings": {
+      "speed": 66,
+      "shot_power": 68,
+      "shot_accuracy": 58,
+      "passing": 66,
+      "puck_control": 61,
+      "checking": 82,
+      "defense": 58,
+      "endurance": 56
+     },
+     "number": 22
+    },
+    {
+     "name": "Dane Cloutier",
+     "pos": "RD",
+     "ratings": {
+      "speed": 59,
+      "shot_power": 78,
+      "shot_accuracy": 51,
+      "passing": 67,
+      "puck_control": 68,
+      "checking": 60,
+      "defense": 70,
+      "endurance": 72
+     },
+     "number": 71
+    },
+    {
+     "name": "Eli Dufresne",
+     "pos": "LD",
+     "ratings": {
+      "speed": 56,
+      "shot_power": 46,
+      "shot_accuracy": 44,
+      "passing": 64,
+      "puck_control": 60,
+      "checking": 55,
+      "defense": 63,
+      "endurance": 63
+     },
+     "number": 31
+    },
+    {
+     "name": "Gabe Grummet",
+     "pos": "RD",
+     "ratings": {
+      "speed": 58,
+      "shot_power": 57,
+      "shot_accuracy": 40,
+      "passing": 49,
+      "puck_control": 47,
+      "checking": 55,
+      "defense": 75,
+      "endurance": 70
+     },
+     "number": 33
+    },
+    {
+     "name": "Hugo Westergard",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 69,
+      "positioning": 68,
+      "glove": 51,
+      "blocker": 75,
+      "rebound_control": 80,
+      "endurance": 72
+     },
+     "number": 1
+    },
+    {
+     "name": "Eli Falk",
+     "pos": "G",
+     "ratings": {
+      "reflexes": 54,
+      "positioning": 53,
+      "glove": 59,
+      "blocker": 78,
+      "rebound_control": 57,
+      "endurance": 70
+     },
+     "number": 40
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+# ----- Never published: the ROM and anything derived from it ------------------------------------
+*.bin
+*.gen
+*.md5
+*.State
+*.state
+*.sav
+original/
+work/
+disassembly/
+extracts/
+research/recordings/
+research/states/
+research/madden_ref/
+
+# ----- Third-party tools (emulators, Ghidra, JDK): installed locally, not ours to redistribute -----
+GenesisAnalysis/
+
+# ----- Local environment and generated output ------------------------------------------------------
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+release/
+release_build.log
+game/saves/
+game/logos/
+game/shots_*/
+game/*.log
+*.tmp

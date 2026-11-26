@@ -1,0 +1,31 @@
+file            NHL Hockey 94 (UE) [!].bin
+size            1,048,576 bytes (8 Mbit)
+sha256          ccc0298c118d580863c877abd470c71186ef0a1b60f1e7c6ff1e5a38f48fd053
+console         'SEGA GENESIS'
+copyright       '(C)T-50 1993.JUL'
+domestic name   "NHL Hockey '94"
+overseas name   "NHL Hockey '94"
+serial          'GM T-50656 -00'
+checksum        header $5512  computed $5512  OK
+io support      'J'
+rom range       $000000-$0FFFFF
+ram range       $FF0000-$FFFFFF
+sram            type $F8 battery, odd bytes, $200001-$203FFF
+region          'UE'
+vectors:
+  #00 InitialSSP     $FFFFF6
+  #01 Reset          $000200
+  #02 BusError       $018BFC
+  #03 AddressError   $018BFC
+  #04 IllegalInsn    $018C22
+  #05 ZeroDivide     $018C4C
+  #06 CHK            $FFFFFFFF
+  #07 TRAPV          $FFFFFFFF
+  #08 Privilege      $FFFFFFFF
+  #09 Trace          $FFFFFFFF
+  #10 LineA          $FFFFFFFF
+  #11 LineF          $FFFFFFFF
+  #24 Spurious       $015E6C
+  #26 Level2_EXT     $015E6C
+  #28 Level4_HBlank  $015E6C
+  #30 Level6_VBlank  $0076B2
